@@ -1,0 +1,12 @@
+---
+permalink: /join/
+sitemap: false
+---
+{% comment %}
+  Vanity short URL: from.so/join -> the "Join Us" section of the team page
+  (team.html, rendered from site.data.group.joining).
+
+  No preserve_query: the target already carries a fragment, and appending
+  the visitor's own location.hash would produce a second one.
+{% endcomment %}
+{% include redirect.html to="/team/#join-us" label="link to Join Us on the team page" %}
