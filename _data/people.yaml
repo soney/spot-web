@@ -253,8 +253,8 @@
   links:
     - url: https://scholar.google.com/citations?user=UOv-ce4AAAAJ&hl=en
       description: Google Scholar
-  headshot: images/people/IMG_0816_6ffff75971.JPG
-  focused_headshot: images/people/yan_focused_headshot_7dc466e28a.JPG
+  headshot: images/people/profile_pic_new.jpg
+  focused_headshot: images/people/profile_pic_new.jpg
 - id: zihan_wu
   given_name: Zihan
   family_name: Wu
