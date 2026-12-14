@@ -43,6 +43,8 @@
   icon: bi-stack-overflow
 - url_contains: threads.net
   icon: bi-threads
+- url_contains: calendar.app.google
+  icon: bi-calendar-event
 - url_contains: "mailto:"
   icon: bi-envelope
 - description: CV

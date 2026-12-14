@@ -1,3 +1,24 @@
+- date: "2026-12-14"
+  description: >-
+    [Steve Oney](/team#steve_oney) is now holding open office hours! Anyone is welcome to
+    [book a time](https://calendar.app.google/9wRsB5zdb1etdEAy8) to chat.
+  relevant_people:
+    - steve_oney
+- date: "2026-11-06"
+  description: >-
+    That's a wrap on [UIST 2026](https://uist.acm.org/2026/) in Detroit! Thank you to everyone who made the trip,
+    and to the organizing committee who made it happen. [Steve Oney](/team#steve_oney) served as general chair,
+    and [Ashley](/team#ashley_zhang) presented her paper on visualizing student-AI interaction in code.
+  relevant_people:
+    - steve_oney
+    - ashley_zhang
+    - yan_ru_jhou
+    - yinuo_yang
+    - shamita_rao
+    - maryam_arab
+    - yan_chen
+  relevant_publications:
+    - editrail_understanding_ai_usage_by_visualizing_student_ai_interaction_in_code_2026
 - date: "2026-08-21"
   description: >-
     [Steve Oney](/team#steve_oney) is beginning his term as MSI Program Committee Chair at the

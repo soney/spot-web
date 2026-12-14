@@ -168,11 +168,13 @@ module Jekyll
       # Other identities of the same person elsewhere on the web: the homepage,
       # the ORCID and the http links, minus anything on this site (a from.so
       # homepage is an alias of the page itself, and /people/x/cv/ is a page,
-      # not a person).
+      # not a person). A booking page (office hours) is a service, not an
+      # identity, so it is left out too.
       links = Array(record["links"]).map { |link| link["url"] }
       same_as = ([record["homepage"], orcid] + links).compact.uniq
                                                      .select { |url| url.start_with?("http") }
                                                      .reject { |url| url.start_with?(sd_site.config["url"]) }
+                                                     .reject { |url| url.include?("calendar.app.google") }
       node = {
         "@context" => ("https://schema.org" if full),
         "@type" => "Person",
