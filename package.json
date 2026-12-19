@@ -6,6 +6,7 @@
     "license": "MIT",
     "scripts": {
         "develop": "bundle exec jekyll serve --livereload",
+        "develop:drafts": "bundle exec jekyll serve --livereload --drafts",
         "develop:lan": "bundle exec jekyll serve --livereload --host 0.0.0.0",
         "clean": "rm -rf _site .jekyll-cache .jekyll-metadata"
     }

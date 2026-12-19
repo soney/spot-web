@@ -1,3 +1,27 @@
+- id: teachpilot_instructor_programmable_classifiers_for_scalable_low_cost_ai_feedback_in_programming_courses_2027
+  draft: true
+  title: "TeachPilot: Instructor-Programmable Classifiers for Scalable, Low-Cost AI Feedback in Programming Courses"
+  authors:
+    - ashley_zhang
+    - yue_shen
+    - yan_chen
+    - steve_oney
+  student_authors:
+    - ashley_zhang
+    - yue_shen
+  venue: chi_2027
+- id: a_gaze_informed_simulator_of_constrained_cursor_movement_2027
+  draft: true
+  title: A Gaze-Informed Simulator of Constrained Cursor Movement
+  authors:
+    - xiangyu_zhou
+    - beichen_xue
+    - yue_jiang
+    - steve_oney
+  student_authors:
+    - xiangyu_zhou
+    - beichen_xue
+  venue: chi_2027
 - id: navigating_complexity_how_context_shapes_debugging_strategy_choices_among_expert_developers_2026
   title: "Navigating Complexity: How Context Shapes Debugging Strategy Choices Among Expert Developers"
   doi: 10.1109/TSE.2026.3729587

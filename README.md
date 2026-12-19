@@ -292,6 +292,31 @@ wrongly; they are worth reading even if you have done the task before.
 - [Adding a course you taught](#adding-a-course-you-taught)
 - [Updating a profile picture](#updating-a-profile-picture)
 - [Checking your work](#checking-your-work)
+- [Staging a record before it goes public](#staging-a-record-before-it-goes-public)
+
+### Staging a record before it goes public
+
+Add `draft: true` to any record in a list-shaped `_data/` file — a paper, a
+news item, a person, a venue — to commit it without it appearing anywhere on
+the built site. `_plugins/drafts.rb` removes draft records from `site.data`
+right after Jekyll reads it, before any generator or template runs, so the
+record is absent from every page, the CV (whose `C.n`/`J.n` codes do not count
+it), the JSON-LD, the MCP index, and the generated `/papers/<id>/` pages.
+
+```yaml
+- id: some_paper_2027
+  draft: true
+  title: ...
+```
+
+- **To publish, delete the `draft:` line.** Nothing else changes.
+- **To preview drafts locally,** run `npm run develop:drafts` (Jekyll's own
+  `--drafts` flag), which keeps every record.
+- **Hide everything that points at the draft.** A published news item whose
+  `relevant_publications` names a draft paper renders no chip for it; the build
+  warns about this (`Drafts:` in the log) but does not fail.
+- Each build logs `Drafts: hiding …` with a count, so a forgotten draft is
+  visible in the terminal.
 
 ### Adding a paper
 

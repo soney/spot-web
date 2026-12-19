@@ -1,3 +1,21 @@
+- date: "2026-12-18"
+  draft: true
+  description: >-
+    Two papers from the group were accepted to CHI 2027! [Ashley](/team#ashley_zhang)'s paper introduces
+    TeachPilot, which lets instructors program classifiers that give scalable, low-cost AI feedback in
+    programming courses, and [Xiangyu](/team#xiangyu_zhou)'s paper presents a gaze-informed simulator of
+    constrained cursor movement.
+  relevant_people:
+    - ashley_zhang
+    - xiangyu_zhou
+    - yue_shen
+    - yan_chen
+    - beichen_xue
+    - yue_jiang
+    - steve_oney
+  relevant_publications:
+    - teachpilot_instructor_programmable_classifiers_for_scalable_low_cost_ai_feedback_in_programming_courses_2027
+    - a_gaze_informed_simulator_of_constrained_cursor_movement_2027
 - date: "2026-12-14"
   description: >-
     [Steve Oney](/team#steve_oney) is now holding open office hours! Anyone is welcome to

@@ -14,6 +14,15 @@
 # undated venue silently reorders the publication lists and renumbers the CV.
 # Omitting `published_date` is safe -- the paper page then carries no
 # datePublished, which beats carrying one the site invented.
+- id: chi_2027
+  draft: true
+  short_name: CHI
+  year: 2027
+  location: Pittsburgh, PA, USA
+  full_name: The ACM CHI Conference on Human Factors in Computing Systems
+  conference_start: 5/10
+  homepage: https://chi2027.acm.org
+  type: conference
 - id: uist_2026
   short_name: UIST
   year: 2026

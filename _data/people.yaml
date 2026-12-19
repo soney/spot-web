@@ -766,3 +766,16 @@
   family_name: LaToza
   orcid: 0000-0002-9564-3337
   homepage: https://people.cs.gmu.edu/~tlatoza/
+- id: yue_shen
+  draft: true
+  given_name: Yue
+  family_name: Shen
+- id: beichen_xue
+  draft: true
+  given_name: Beichen
+  family_name: Xue
+- id: yue_jiang
+  draft: true
+  given_name: Yue
+  family_name: Jiang
+  homepage: https://yuejiang-nj.github.io
