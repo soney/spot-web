@@ -46,7 +46,13 @@ module Jekyll
         nav: "research",
         id_field: "pub_id",
         slug: IDENTITY_SLUG,
-        back_url: ->(id) { "/research/#pub-#{id}" },
+        # /research lists only the venue types in publication_list_types, so a
+        # poster or workshop paper has no #pub- row there to land on.
+        back_url: lambda { |id, record, site|
+          venue = Array(site.data["venues"]).find { |v| v.is_a?(Hash) && v["id"] == record["venue"] }
+          listed = Array(site.config["publication_list_types"]).include?(venue && venue["type"])
+          listed ? "/research/#pub-#{id}" : "/research/"
+        },
         back_label: "Back to research",
         include: ->(_record) { true },
         title: ->(record, id) { record["title"] || id }
@@ -58,7 +64,7 @@ module Jekyll
         nav: "team",
         id_field: "person_id",
         slug: IDENTITY_SLUG,
-        back_url: ->(id) { "/team/##{id}" },
+        back_url: ->(id, _record, _site) { "/team/##{id}" },
         back_label: "Back to team",
         include: ->(record) { record["use_local_homepage"] == true },
         # `profile` is the only field that renders on /people/<id>/ and nowhere
@@ -87,7 +93,7 @@ module Jekyll
           slug = record["slug"].to_s.strip
           slug.empty? ? id : slug
         },
-        back_url: ->(_id) { "/writing/" },
+        back_url: ->(_id, _record, _site) { "/writing/" },
         back_label: "Back to writing",
         include: ->(_record) { true },
         title: ->(record, id) { record["title"] || id },
@@ -152,7 +158,7 @@ module Jekyll
       page.data["nav"] = source[:nav]
       page.data["permalink"] = "/#{source[:dir]}/#{slug}/"
       # Rendered in the navbar by _layouts/default.html.
-      page.data["back_url"] = source[:back_url].call(id)
+      page.data["back_url"] = source[:back_url].call(id, record, site)
       page.data["back_label"] = source[:back_label]
       # Read by the meta tags in _layouts/default.html; absent means the layout
       # falls back to the site-wide description.

@@ -57,8 +57,14 @@
     {% assign pub = site.data.publications | where: "id", pub_id | first %}
     {% if pub %}
     <li>
-      <a class="chip" href="{{ '/research#pub-' | append: pub.id | relative_url }}" title="{{ pub.title }}">
-        {% assign venue = site.data.venues | where: "id", pub.venue | first %}
+      {% assign venue = site.data.venues | where: "id", pub.venue | first %}
+      {% comment %}/research only has a #pub- row for the types in publication_list_types.{% endcomment %}
+      {% if venue and site.publication_list_types contains venue.type %}
+      {% assign pub_href = '/research#pub-' | append: pub.id %}
+      {% else %}
+      {% assign pub_href = '/papers/' | append: pub.id | append: '/' %}
+      {% endif %}
+      <a class="chip" href="{{ pub_href | relative_url }}" title="{{ pub.title }}">
         {% if venue and venue.type == 'conference' %}
         <i class="bi bi-file-earmark-text"></i>
         {% else %}

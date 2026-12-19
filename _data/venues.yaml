@@ -240,7 +240,7 @@
   location: Barcelona, Spain
   full_name: The ACM International Conference on Interactive Media Experiences
   conference_start: 6/17
-  homepage: https://imx.acm.org/2020/
+  homepage: https://web.archive.org/web/20200515082321/https://imx.acm.org/2020/
   type: conference
 - id: live_2020
   short_name: LIVE
@@ -481,7 +481,7 @@
   location: Madrid, Spain
   full_name: "Graduate Consortium: VL/HCC"
   conference_start: 9/21
-  homepage: http://www.dei.inf.uc3m.es/vlhcc10/GRADUATE%20CONSORTIUM.html
+  homepage: https://web.archive.org/web/20100917064057/http://dei.inf.uc3m.es/vlhcc10/GRADUATE%20CONSORTIUM.html
   type: doctoralconsortium
 - id: vl_hcc_2009
   short_name: VL/HCC

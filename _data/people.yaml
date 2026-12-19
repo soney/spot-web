@@ -323,13 +323,11 @@
   given_name: Licheng
   family_name: Zhu
   membership: ugrad_ms_student
-  homepage: https://www.linkedin.com/in/lichengzhu
   short_bio: "MSI Researcher. Now: Senior User Experience Researcher at Thompson Reuters"
 - id: yuan_zhou
   given_name: Yuan
   family_name: Zhou
   membership: ugrad_ms_student
-  homepage: https://www.andyzhou.space/
   short_bio: Undergraduate Summer Intern. Georgia Tech M.S.
 - id: hussain_alafaireet
   given_name: Hussain
@@ -351,7 +349,6 @@
   given_name: Natalie
   family_name: Gross
   membership: ugrad_ms_student
-  homepage: https://grosnata.wixsite.com/nataliegross
   short_bio: UMSI, Undergraduate Researcher
 - id: yunjie_guo
   given_name: Yunjie
@@ -437,7 +434,7 @@
   given_name: Joel
   family_name: Brandt
   orcid: 0000-0002-1809-3992
-  homepage: https://research.adobe.com/person/joel-brandt/
+  homepage: https://joelbrandt.com/
 - id: rahul_pandita
   given_name: Rahul
   family_name: Pandita
@@ -475,7 +472,6 @@
   given_name: YoungSeok
   family_name: Yoon
   orcid: 0000-0001-5979-1829
-  homepage: https://research.yyoon.net/
 - id: xin_rong
   given_name: Xin
   family_name: Rong
@@ -499,7 +495,6 @@
 - id: shih_chieh_lin
   given_name: Shih-Chieh
   family_name: Lin
-  homepage: https://web.eecs.umich.edu/~shihclin/
 - id: chang_hong_hsu
   given_name: Chang-Hong
   family_name: Hsu
@@ -511,7 +506,6 @@
 - id: yunqi_zhang
   given_name: Yunqi
   family_name: Zhang
-  homepage: http://web.eecs.umich.edu/~yunqi/
 - id: jason_mars
   given_name: Jason
   family_name: Mars
@@ -590,7 +584,6 @@
 - id: chris_scaffidi
   given_name: Chris
   family_name: Scaffidi
-  homepage: http://web.engr.oregonstate.edu/~scaffidc/
 - id: kerry_chang
   given_name: Kerry
   family_name: Chang
@@ -647,7 +640,6 @@
   given_name: Hrishikesh
   family_name: Rao
   orcid: 0000-0003-0972-3806
-  homepage: https://hrishirao.com/
 - id: sharvari_bondre
   given_name: Sharvari
   family_name: Bondre
@@ -708,7 +700,6 @@
   given_name: Himanshu
   family_name: Zade
   orcid: 0000-0003-1755-7780
-  homepage: http://students.washington.edu/himanz/
 - id: pamela_wisniewski
   given_name: Pamela
   family_name: Wisniewski
