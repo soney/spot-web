@@ -1,5 +1,4 @@
 - id: teachpilot_instructor_programmable_classifiers_for_scalable_low_cost_ai_feedback_in_programming_courses_2027
-  draft: true
   title: "TeachPilot: Instructor-Programmable Classifiers for Scalable, Low-Cost AI Feedback in Programming Courses"
   authors:
     - ashley_zhang
@@ -11,7 +10,6 @@
     - yue_shen
   venue: chi_2027
 - id: a_gaze_informed_simulator_of_constrained_cursor_movement_2027
-  draft: true
   title: A Gaze-Informed Simulator of Constrained Cursor Movement
   authors:
     - xiangyu_zhou

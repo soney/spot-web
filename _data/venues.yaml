@@ -15,7 +15,6 @@
 # Omitting `published_date` is safe -- the paper page then carries no
 # datePublished, which beats carrying one the site invented.
 - id: chi_2027
-  draft: true
   short_name: CHI
   year: 2027
   location: Pittsburgh, PA, USA
