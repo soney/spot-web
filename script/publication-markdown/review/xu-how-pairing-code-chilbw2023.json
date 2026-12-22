@@ -741,6 +741,8 @@
     "line_wrap_hyphens_removed": 67,
     "line_wrap_hyphens_retained": 2
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/xu-how-pairing-code-chilbw2023.json.gz",
   "source_tags_sha256": "f23f5b1f9d99aadcc41fac95a1d7eadffec533d6b03e355cd6ef00805599a844"

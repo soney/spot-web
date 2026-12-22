@@ -4,7 +4,7 @@
   "publication_id": "co_advisor_learning_programming_strategies_in_context_2025",
   "pdf_sha256": "1a28606998b0d723230e699c3539f81d630646be90e720648dc08648c6c908a3",
   "markdown": "publications/arab-co-advisor-vlhcc2025.md",
-  "markdown_sha256": "b212f4d7e673d810e5e5fa2ec5d62150654fa90a0359bcd7517eb6cceaab5390",
+  "markdown_sha256": "451c6eac5a4a8a33cba3c6a9a5ae5eb4c05787180a4749c7b4b60f924eab6d8d",
   "pages": 12,
   "blocks": [
     {
@@ -1559,10 +1559,15 @@
   "code_layout": [],
   "normalization": {
     "line_wrap_hyphens_removed": 186,
-    "line_wrap_hyphens_retained": 43,
+    "line_wrap_hyphens_retained": 44,
     "paragraph_fragments_joined": 6,
     "reviewed_wrap_repairs": 3
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "references_separated": 1
+  },
+  "reviewed_edits": 3,
   "review_notes": [],
   "source_tags": "source-tags/arab-co-advisor-vlhcc2025.json.gz",
   "source_tags_sha256": "34db2c7131576e865aa1fcc070cf51605b518a24d44ba6119f105bcf94b027e0"

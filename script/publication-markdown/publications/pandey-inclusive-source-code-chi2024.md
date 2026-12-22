@@ -980,7 +980,9 @@ This study would not have been possible without our participants. We are gratefu
 
 - \[30\] Joe Hutchinson and Oussama Metatla. 2018. An Initial Investigation into Non-visual Code Structure Overview Through Speech, Non-speech and Spearcons. In Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems (Montreal, QC, Canada) (CHI EA ’18). Association for Computing Machinery, New York, NY, USA, 1–6. [https://doi.org/10.1145/3170427.3188696](<https://doi.org/10.1145/3170427.3188696>)
 
-- \[31\] Tom Love. 1977. An experimental investigation of the effect of program structure on program understanding. ACM SIGSOFT Software Engineering Notes 2, 2 (1977), 105–113. \[32\] Richard J Miara, Joyce A Musselman, Juan A Navarro, and Ben Shneiderman. 1983. Program indentation and comprehensibility. Commun. ACM 26, 11 (1983), 861–867.
+- \[31\] Tom Love. 1977. An experimental investigation of the effect of program structure on program understanding. ACM SIGSOFT Software Engineering Notes 2, 2 (1977), 105–113.
+
+- \[32\] Richard J Miara, Joyce A Musselman, Juan A Navarro, and Ben Shneiderman. 1983. Program indentation and comprehensibility. Commun. ACM 26, 11 (1983), 861–867.
 
 - \[33\] Microsoft. 2020. Accessibility in Visual Studio Code. [https://code.visualstudio.](<https://code.visualstudio.com/docs/editor/accessibility#_screen-readers>) [com/docs/editor/accessibility#\_screen-readers](<https://code.visualstudio.com/docs/editor/accessibility#_screen-readers>)
 
@@ -988,7 +990,9 @@ This study would not have been possible without our participants. We are gratefu
 
 - \[35\] NV Access. 2022. Nonvisual Desktop Access. NV Access. [https://www.nvaccess.](<https://www.nvaccess.org/>) [org/](<https://www.nvaccess.org/>)
 
-- \[36\] Delano Oliveira, Reydne Santos, Fernanda Madeiral, Hidehiko Masuhara, and Fernando Castor. 2023. A systematic literature review on the impact of formatting elements on code legibility. Journal of Systems and Software 203 (2023), 111728. \[37\] Stack Overflow. 2021. Stack overflow developer survey 2021. [https://insights.](<https://insights.stackoverflow.com/survey/2021>) [stackoverflow.com/survey/2021](<https://insights.stackoverflow.com/survey/2021>)
+- \[36\] Delano Oliveira, Reydne Santos, Fernanda Madeiral, Hidehiko Masuhara, and Fernando Castor. 2023. A systematic literature review on the impact of formatting elements on code legibility. Journal of Systems and Software 203 (2023), 111728.
+
+- \[37\] Stack Overflow. 2021. Stack overflow developer survey 2021. [https://insights.](<https://insights.stackoverflow.com/survey/2021>) [stackoverflow.com/survey/2021](<https://insights.stackoverflow.com/survey/2021>)
 
 - \[38\] Stack Overflow. 2022. Stack Overflow Developer Survey 2022. [https://survey.](<https://survey.stackoverflow.co/2022/#technology>) [stackoverflow.co/2022/#technology](<https://survey.stackoverflow.co/2022/#technology>)
 
@@ -1028,7 +1032,9 @@ This study would not have been possible without our participants. We are gratefu
 
 - \[55\] Charles Simonyi. 1999. Hungarian notation.
 
-- \[56\] Ann C. Smith, Justin S. Cook, Joan M. Francioni, Asif Hossain, Mohd Anwar, and M. Fayezur Rahman. 2003. Nonvisual tool for navigating hierarchical structures. In Proceedings of the 6th International ACM SIGACCESS Conference on Computers and Accessibility (Atlanta, GA, USA) (Assets ’04). Association for Computing Machinery, New York, NY, USA, 133–139. [https://doi.org/10.1145/1028630.1028654](<https://doi.org/10.1145/1028630.1028654>) \[57\] Diomidis Spinellis. 2003. Reading, Writing, and Code: The key to writing readable code is developing good coding style. Queue 1, 7 (2003), 84–89.
+- \[56\] Ann C. Smith, Justin S. Cook, Joan M. Francioni, Asif Hossain, Mohd Anwar, and M. Fayezur Rahman. 2003. Nonvisual tool for navigating hierarchical structures. In Proceedings of the 6th International ACM SIGACCESS Conference on Computers and Accessibility (Atlanta, GA, USA) (Assets ’04). Association for Computing Machinery, New York, NY, USA, 133–139. [https://doi.org/10.1145/1028630.1028654](<https://doi.org/10.1145/1028630.1028654>)
+
+- \[57\] Diomidis Spinellis. 2003. Reading, Writing, and Code: The key to writing readable code is developing good coding style. Queue 1, 7 (2003), 84–89.
 
 - \[58\] Andreas Stefik. 2008. On the design of program execution environments for non-sighted computer programmers. Washington State University (2008).
 

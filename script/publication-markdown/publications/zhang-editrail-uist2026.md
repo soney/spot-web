@@ -4,7 +4,7 @@
 
 # Editrail: Understanding AI Usage by Visualizing Student-AI Interaction in Code
 
-[Source PDF](https://from.so/assets/pdfs/zhang-editrail-uist2026.pdf)
+[Source PDF](https://from.so/assets/pdfs/zhang-editrail-uist2026.pdf) · [Publisher page](https://doi.org/10.1145/3830398.3830696)
 
 [Ashley Ge Zhang](<https://orcid.org/0000-0001-5978-3714>) University of Michigan Ann Arbor, Michigan, USA gezh@umich.edu
 
@@ -372,9 +372,13 @@ In this work, we conducted a survey study to examine instructors’ practices, p
 
 - \[11\] James Finnie-Ansley, Paul Denny, Brett A Becker, Andrew Luxton-Reilly, and James Prather. 2022. The robots are coming: Exploring the implications of openai codex on introductory programming. In Proceedings of the 24th Australasian computing education conference. 10–19.
 
-- \[12\] Elena L Glassman, Jeremy Scott, Rishabh Singh, Philip J Guo, and Robert C Miller. 2015. OverCode: Visualizing variation in student solutions to programming problems at scale. ACM Transactions on Computer-Human Interaction (TOCHI) 22, 2 (2015), 1–35. \[13\] Gradescope. 2024. Gradescope: Save Time Grading. [https://www.gradescope.com.](<https://www.gradescope.com>) Accessed: March 29, 2026. Gradescope is a product of Turnitin.
+- \[12\] Elena L Glassman, Jeremy Scott, Rishabh Singh, Philip J Guo, and Robert C Miller. 2015. OverCode: Visualizing variation in student solutions to programming problems at scale. ACM Transactions on Computer-Human Interaction (TOCHI) 22, 2 (2015), 1–35.
 
-- \[14\] Philip J Guo. 2015. Codeopticon: Real-time, one-to-many human tutoring for computer programming. In Proceedings of the 28th Annual ACM Symposium on User Interface Software &amp; Technology. 599–608. \[15\] Mohanad Halaweh. 2023. ChatGPT in education: Strategies for responsible implementation. Contemporary educational technology 15, 2 (2023).
+- \[13\] Gradescope. 2024. Gradescope: Save Time Grading. [https://www.gradescope.com.](<https://www.gradescope.com>) Accessed: March 29, 2026. Gradescope is a product of Turnitin.
+
+- \[14\] Philip J Guo. 2015. Codeopticon: Real-time, one-to-many human tutoring for computer programming. In Proceedings of the 28th Annual ACM Symposium on User Interface Software &amp; Technology. 599–608.
+
+- \[15\] Mohanad Halaweh. 2023. ChatGPT in education: Strategies for responsible implementation. Contemporary educational technology 15, 2 (2023).
 
 - \[16\] Andrew Head, Elena Glassman, Gustavo Soares, Ryo Suzuki, Lucas Figueredo, Loris D’Antoni, and Björn Hartmann. 2017. Writing reusable code feedback at scale with mixed-initiative program synthesis. In Proceedings of the Fourth (2017) ACM Conference on Learning@ Scale. 89–98.
 
@@ -402,9 +406,15 @@ In this work, we conducted a survey study to examine instructors’ practices, p
 
 - \[28\] Qianou Ma, Weirui Peng, Chenyang Yang, Hua Shen, Ken Koedinger, and Tongshuang Wu. 2025. What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use. ACM Trans. Comput.-Hum. Interact. 32, 4, Article 41 (Aug. 2025), 27 pages. [https://doi.org/10.1145/3731756](<https://doi.org/10.1145/3731756>)
 
-- \[29\] Qianou Ma, Hua Shen, Kenneth Koedinger, and Sherry Tongshuang Wu. 2024. How to teach programming in the ai era? using llms as a teachable agent for debugging. In International Conference on Artificial Intelligence in Education. Springer, 265–279. \[30\] Paola Medel and Vahab Pournaghshband. 2017. Eliminating gender bias in computer science education materials. In Proceedings of the 2017 ACM SIGCSE technical symposium on computer science education. 411–416.
+- \[29\] Qianou Ma, Hua Shen, Kenneth Koedinger, and Sherry Tongshuang Wu. 2024. How to teach programming in the ai era? using llms as a teachable agent for debugging. In International Conference on Artificial Intelligence in Education. Springer, 265–279.
 
-- \[31\] Francesc Pedro, Miguel Subosa, Axel Rivas, and Paula Valverde. 2019. Artificial intelligence in education: Challenges and opportunities for sustainable development. (2019). \[32\] Weirui Peng, Yinuo Yang, Zheng Zhang, and Toby Jia-Jun Li. 2025. Glitter: An ai-assisted platform for material-grounded asynchronous discussion in flipped learning. In Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology. 1–22. \[33\] Tung Phung, Victor-Alexandru Pădurean, Anjali Singh, Christopher Brooks, José Cambronero, Sumit Gulwani, Adish Singla, and Gustavo Soares. 2024. Automating human tutor-style programming feedback: Leveraging gpt-4 tutor model for hint generation and gpt-3.5 student model for hint validation. In Proceedings of the 14th learning analytics and knowledge conference. 12–23.
+- \[30\] Paola Medel and Vahab Pournaghshband. 2017. Eliminating gender bias in computer science education materials. In Proceedings of the 2017 ACM SIGCSE technical symposium on computer science education. 411–416.
+
+- \[31\] Francesc Pedro, Miguel Subosa, Axel Rivas, and Paula Valverde. 2019. Artificial intelligence in education: Challenges and opportunities for sustainable development. (2019).
+
+- \[32\] Weirui Peng, Yinuo Yang, Zheng Zhang, and Toby Jia-Jun Li. 2025. Glitter: An ai-assisted platform for material-grounded asynchronous discussion in flipped learning. In Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology. 1–22.
+
+- \[33\] Tung Phung, Victor-Alexandru Pădurean, Anjali Singh, Christopher Brooks, José Cambronero, Sumit Gulwani, Adish Singla, and Gustavo Soares. 2024. Automating human tutor-style programming feedback: Leveraging gpt-4 tutor model for hint generation and gpt-3.5 student model for hint validation. In Proceedings of the 14th learning analytics and knowledge conference. 12–23.
 
 - \[34\] Leo Porter and Daniel Zingaro. 2024. Learn AI-assisted Python programming: with github copilot and ChatGPT. Simon and Schuster.
 

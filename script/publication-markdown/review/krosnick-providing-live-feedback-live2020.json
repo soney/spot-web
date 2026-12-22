@@ -696,6 +696,8 @@
     "line_wrap_hyphens_removed": 46,
     "paragraph_fragments_joined": 4
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-providing-live-feedback-live2020.json.gz",
   "source_tags_sha256": "6a5dda46d557bdd96fc0df9342b78ff82e1ec96b2b43a5f5b4775a761d271f2e"

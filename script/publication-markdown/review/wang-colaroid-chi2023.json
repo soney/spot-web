@@ -4,7 +4,7 @@
   "publication_id": "colaroid_a_literate_programming_approach_for_authoring_explorable_multi_stage_tutorials_2023",
   "pdf_sha256": "c9b8c52104df34856548c4d661c5236631a03ccac303b1536f3bd6652fc4cd9b",
   "markdown": "publications/wang-colaroid-chi2023.md",
-  "markdown_sha256": "3cb5b02213b8ab27785b2b75430a9da14512bcb711fcf68c027c0f850e174d56",
+  "markdown_sha256": "185584ebccb6fbe0c808b2ab0c60634f569909b27aae814f7d1b0752afe0b8ba",
   "pages": 22,
   "blocks": [
     {
@@ -2504,6 +2504,11 @@
     "reviewed_wrap_repairs": 3,
     "script_runs_positioned": 7
   },
+  "cleanup": {
+    "references_separated": 40,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 1,
   "review_notes": [],
   "source_tags": "source-tags/wang-colaroid-chi2023.json.gz",
   "source_tags_sha256": "5702392fe410d2c6d5481cb9f8a9e46a08e6f6a11abf8390b130ee01ffaa952e"

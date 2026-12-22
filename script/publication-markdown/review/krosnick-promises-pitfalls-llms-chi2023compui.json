@@ -4,7 +4,7 @@
   "publication_id": "promises_and_pitfalls_of_using_llms_for_scraping_web_uis_2023",
   "pdf_sha256": "00c4c8f64cd79c5dbfddfc0d0797c515b94ac003158af4b1afb68e0f2b9ad516",
   "markdown": "publications/krosnick-promises-pitfalls-llms-chi2023compui.md",
-  "markdown_sha256": "16abc5565e90a3344d5e333400eeb36f5e378660aea262a5b6662af92fc00921",
+  "markdown_sha256": "6e18ed45277354105526ddc3a277818ffbf48f1f7896e89d38fd183e2e809916",
   "pages": 4,
   "blocks": [
     {
@@ -426,6 +426,10 @@
     "reviewed_wrap_repairs": 3,
     "line_wrap_hyphens_retained": 3
   },
+  "cleanup": {
+    "references_separated": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-promises-pitfalls-llms-chi2023compui.json.gz",
   "source_tags_sha256": "5a368a90d6ffa7716dab06ae6b2cddc6f925183ec21f7cd211637cc366725375"

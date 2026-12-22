@@ -510,6 +510,8 @@
     "reviewed_wrap_repairs": 8,
     "line_wrap_hyphens_retained": 10
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-zoomboard-chi2013.json.gz",
   "source_tags_sha256": "7d422a11e433cbdd265584a5047745b038272696ad66c9c0b3294f1cdb3580ac"

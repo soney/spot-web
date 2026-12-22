@@ -748,6 +748,8 @@
     "script_runs_positioned": 13,
     "line_wrap_hyphens_retained": 1
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-scrapeviz-vlhcc2024.json.gz",
   "source_tags_sha256": "a8f91ab1241c5296927d0f8e3a8ee9b7049ea93d604dad43bc0f1e544e78128a"

@@ -428,9 +428,7 @@ We thank our anonymous reviewers for their feedback and suggestions. We would al
 
 - 19. John HL Hansen, Pongtep Angkititrakul, Jay P Plucienkowski, Stephen Gallant, Umit H Yapanel, Bryan L Pellom, Wayne H Ward, and Ronald A Cole. 2001. " CU-move": analysis &amp; corpus development for interactive in-vehicle speech systems.. In INTERSPEECH. 2023–2026.
 
-- 20. Johann Hauswald, Michael A Laurenzano, Yunqi Zhang, Cheng Li, Austin Rovinski, Arjun Khurana, Ronald G Dreslinski, Trevor Mudge, Vinicius Petrucci, Lingjia Tang, and others. 2015. Sirius: An open end-to-end voice
-
-and vision personal assistant and its implications for future warehouse scale computers. In ACM SIGPLAN Notices, Vol. 50. ACM, 223–238.
+- 20. Johann Hauswald, Michael A Laurenzano, Yunqi Zhang, Cheng Li, Austin Rovinski, Arjun Khurana, Ronald G Dreslinski, Trevor Mudge, Vinicius Petrucci, Lingjia Tang, and others. 2015. Sirius: An open end-to-end voice and vision personal assistant and its implications for future warehouse scale computers. In ACM SIGPLAN Notices, Vol. 50. ACM, 223–238.
 
 - 21. Malte F Jung, David Sirkin, Turgut M Gür, and Martin Steinert. 2015. Displayed uncertainty improves driving experience and behavior: The case of range anxiety in an electric car. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems. ACM, 2201–2210.
 
@@ -464,11 +462,9 @@ and vision personal assistant and its implications for future warehouse scale co
 
 - 35. David Sirkin, Nikolas Martelaro, Mishel Johns, and Wendy Ju. 2017. Toward Measurement of Situation Awareness in Autonomous Vehicles. In Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems. ACM, 405–415.
 
-- 36. David L Strayer, Joel M Cooper, Jonna Turrill, James R Coleman, and Rachel J Hopman. 2017. The smartphone and the driverâ ˘AZs<sup>´</sup> cognitive workload: A comparison of Apple, Google, and MicrosoftâA ˘ Zs<sup>´</sup> intelligent personal assistants. Canadian Journal of Experimental Psychology/Revue canadienne de psychologie expérimentale 71, 2 (2017), 93.
+- 36. David L Strayer, Joel M Cooper, Jonna Turrill, James R Coleman, and Rachel J Hopman. 2017. The smartphone and the driver’s cognitive workload: A comparison of Apple, Google, and Microsoft’s intelligent personal assistants. Canadian Journal of Experimental Psychology/Revue canadienne de psychologie expérimentale 71, 2 (2017), 93.
 
-- 37. Oscar Täckström, Dipanjan Das, Slav Petrov, Ryan McDonald, and Joakim Nivre. 2013. Token and type constraints for cross-lingual part-of-speech tagging.
-
-Transactions of the Association for Computational Linguistics 1 (2013), 1–12.
+- 37. Oscar Täckström, Dipanjan Das, Slav Petrov, Ryan McDonald, and Joakim Nivre. 2013. Token and type constraints for cross-lingual part-of-speech tagging. Transactions of the Association for Computational Linguistics 1 (2013), 1–12.
 
 - 38. Sergej Truschin, Michael Schermann, Suparna Goswami, and Helmut Krcmar. 2014. Designing interfaces for multiple-goal environments: Experimental insights from in-vehicle speech interfaces. ACM Transactions on Computer-Human Interaction (TOCHI) 21, 1 (2014), 7.
 

@@ -4,7 +4,7 @@
   "publication_id": "vrgit_a_version_control_system_for_collaborative_content_creation_in_virtual_reality_2023",
   "pdf_sha256": "5ee9d61558b07eeead186f3a0612823aaa3ceecbcc6cba22524aeb227c6833d9",
   "markdown": "publications/zhang-vrgit-chi2023.md",
-  "markdown_sha256": "012465d4e2fc8ad16982f3b399ce834632e0ac17e492155f37802a63abe0e160",
+  "markdown_sha256": "beab6ab95c86279f9c136b97205eb17b35c2e2565d1c05fad31e89f6badfa1e6",
   "pages": 14,
   "blocks": [
     {
@@ -2093,6 +2093,10 @@
     "line_wrap_hyphens_retained": 18,
     "script_runs_positioned": 7
   },
+  "cleanup": {
+    "sentence_links_narrowed": 85
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-vrgit-chi2023.json.gz",
   "source_tags_sha256": "008c1d6d25d95068ab68d8a475be77374d9b4e01d6d73a7c66824e80ca13ec30"

@@ -4,7 +4,7 @@
   "publication_id": "arboretum_and_arbility_improving_web_accessibility_through_a_shared_browsing_architecture_2018",
   "pdf_sha256": "cb9eb25030c707edcaecfb2a5e066c557f884de7eba9a26a1bc55a4b0ef8575d",
   "markdown": "publications/oney-arboretum-and-arbility-uist2018.md",
-  "markdown_sha256": "1053df0dd4e9b0675a1cc57d6538df71e16de39f54a4c3ce1bf91f3ee5c9713f",
+  "markdown_sha256": "0e59056fdc9f0bb5a0b09a6e93438a85dac9ceacfe9ea6d4e7b09abba335b098",
   "pages": 13,
   "blocks": [
     {
@@ -2059,6 +2059,11 @@
     "reviewed_wrap_repairs": 3,
     "script_runs_positioned": 11
   },
+  "cleanup": {
+    "empty_list_items_removed": 1,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-arboretum-and-arbility-uist2018.json.gz",
   "source_tags_sha256": "320744271a53a6e424d52354600d4a157f12a0c6b4425b40a35aa3125f8beaeb"

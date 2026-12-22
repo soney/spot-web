@@ -4,9 +4,7 @@
 
 # Expressing Interactivity with States and Constraints
 
-[Source PDF](https://from.so/assets/pdfs/oney-expressing-interactivity-states-cmu2015.pdf)
-
-by Stephen William-Lucas Oney
+[Source PDF](https://from.so/assets/pdfs/oney-expressing-interactivity-states-cmu2015.pdf) by Stephen William-Lucas Oney
 
 Submitted in partial fulfillment of the requirements for the degree of Doctor of Philosophy
 
@@ -838,7 +836,27 @@ Figure 1.1 An example ConstraintJS application that uses the Facebook API to ret
 
 <a id="page-20"></a>
 
-- 1 friends = cjs.async(fb\_request("/me/friends")); 2 pics = friends.map(function(friend) { 3 return cjs.async(fb\_request("/" + friend.id 4 + "/picture")); 5 }); 6 7 //display code: 8 {{#fsm friends.state}} 9 {{#state pending }} Loading friends... 10 {{#state rejected}} Error 11 {{#state resolved}} 12 {{#each friends friend i}}{{#fsm pics\[i\].state}} 13 {{#state pending }} &lt;img src = "loading.gif"/&gt; 14 {{#state resolved}} &lt;img src = "{{pics\[i\]}}"/&gt; 15 {{#state rejected}} &lt;img src = "error.gif" /&gt; 16 {{/ fsm }} 17 {{friend.name}} 18 {{/each}} 19 {{/fsm }}
+```
+1  friends = cjs.async(fb_request("/me/friends"));
+2  pics    = friends.map(function(friend) {
+3             return cjs.async(fb_request("/" + friend.id
+4                                             + "/picture"));
+5     });
+6
+7  //display code:
+8  {{#fsm friends.state}}
+9   {{#state pending }} Loading friends...
+10  {{#state rejected}} Error
+11  {{#state resolved}}
+12            {{#each friends friend i}}{{#fsm pics[i].state}}
+13                   {{#state pending }} <img src = "loading.gif"/>
+14                   {{#state resolved}} <img src = "{{pics[i]}}"/>
+15                   {{#state rejected}} <img src = "error.gif"  />
+16            {{/ fsm }}
+17            {{friend.name}}
+18  {{/each}}
+19 {{/fsm }}
+```
 
 Figure 1.2 ConstraintJS code to create the interface shown in Figure 1.1. Here, the Facebook API is called (asynchronously using fb\_request) to fetch a list of friends and a profile picture for each friend. The rest of the code displays the data fetched in the first five lines by specifying which graphics should appear by state. Chapter 3 further describes this example in detail.
 
@@ -1508,7 +1526,35 @@ These templates may also include conditionals (omitting the &lt;script/&gt; tag 
 
 <a id="page-52"></a>
 
-{{#if logged\_in}} &lt;div&gt;Hello {{firstname}} {{lastname }}&lt;/div&gt; {{#else}} &lt;a href="login"&gt;Log in&lt;/a&gt; {{/if}} and iterations through collections: {{#each people person}} &lt;div&gt; Hello {{person.firstname}} {{person.lastname}} &lt;/div&gt; {{/each}} and state diagrams: {{#fsm selected\_lang}} {{#state english}} &lt;div&gt;Hello {{firstname}} {{lastname}}&lt;/div&gt; {{#state french}} &lt;div&gt;Bonjour {{firstname}} {{lastname}}&lt;/div&gt; {{/fsm}}
+```
+{{#if logged_in}}
+  <div>Hello {{firstname}}
+             {{lastname }}</div>
+{{#else}}
+  <a href="login">Log in</a>
+{{/if}}
+```
+
+and iterations through collections:
+
+```
+{{#each people person}}
+      <div>
+          Hello {{person.firstname}} {{person.lastname}}
+      </div>
+{{/each}}
+```
+
+and state diagrams:
+
+```
+{{#fsm selected_lang}}
+  {{#state english}}
+        <div>Hello   {{firstname}} {{lastname}}</div>
+  {{#state french}}
+        <div>Bonjour {{firstname}} {{lastname}}</div>
+{{/fsm}}
+```
 
 #### 3.5.5 Arrays
 
@@ -1968,11 +2014,9 @@ Figure 4.3 shows the resulting JavaScript code after these modifications have be
 49  });
 ```
 
-Figure 4.3 The JavaScript code for drag lock (introduced in Figure 4.1) augmented to allow the user to press ESC to exit from drag lock (lines 42—49), use click rather than double click to exit from
-
 <a id="page-69"></a>
 
-drag lock (lines 36—41 and several lines removed from Figure 4.1), and change the fill color by state (lines 4, 16, 26, and 32). As the line numbers for these changes indicate, augmenting the example in Figure 4.1 requires significantly modifying the previous JavaScript code.
+Figure 4.3 The JavaScript code for drag lock (introduced in Figure 4.1) augmented to allow the user to press ESC to exit from drag lock (lines 42—49), use click rather than double click to exit from drag lock (lines 36—41 and several lines removed from Figure 4.1), and change the fill color by state (lines 4, 16, 26, and 32). As the line numbers for these changes indicate, augmenting the example in Figure 4.1 requires significantly modifying the previous JavaScript code.
 
 Figure 4.4 shows the InterState code after all of these modifications have been made. It adds one more transition to enable ESC to take the user out of drag lock, one more row to specify the fill field by state, and modifies the mouse.dblclick (double click) event to end drag lock to be mouse.click (single click).
 
@@ -2321,7 +2365,7 @@ Given the design goals of InterState, I hypothesized that programmers could more
 
 To evaluate this hypothesis, I conducted a comparative laboratory study with 20 programmers (ages 19-41) with at least one semester of programming experience (in any language). None of the participants had prior exposure to InterState. Participants were sequentially given two interactive behaviors; one implemented in JavaScript using the RaphaelJS drawing and event-handler library (called JS) and another implemented with InterState (called IST).
 
-For one behavior (called B1), participants were given code for a standard drag and drop behavior and were asked to implement the drag-lock behavior described in section 4.3. For the other behavior (called B2), participants were given code for an image carousel that displayed a large “featured” image and a series of thumbnails. The featured image changes when a thumbnail is clicked or auto-advanced after a timeout. I asked participants to change display features of the thumbnails, the auto-advance interval, and to add a progress bar below the featured thumbnail to indicate the auto-advance interval. To control for learning effects and differences in task difficulty, every task was counterbalanced, creating a total of four participant groups (B1 /B2 ; B1 /B2 ; B2 /B1 ; and B2 /B1 ). Participants were given the JS IST IST JS JS IST IST JS same task description regardless of implementation language.
+For one behavior (called B1), participants were given code for a standard drag and drop behavior and were asked to implement the drag-lock behavior described in section 4.3. For the other behavior (called B2), participants were given code for an image carousel that displayed a large “featured” image and a series of thumbnails. The featured image changes when a thumbnail is clicked or auto-advanced after a timeout. I asked participants to change display features of the thumbnails, the auto-advance interval, and to add a progress bar below the featured thumbnail to indicate the auto-advance interval. To control for learning effects and differences in task difficulty, every task was counterbalanced, creating a total of four participant groups (B1<sub>JS</sub>/B2<sub>IST</sub>; B1<sub>IST</sub>/B2<sub>JS</sub>; B2<sub>JS</sub>/B1<sub>IST</sub>; and B2<sub>IST</sub>/B1<sub>JS</sub>). Participants were given the same task description regardless of implementation language.
 
 <table>
   <tbody>
@@ -2413,11 +2457,9 @@ To illustrate InterState’s ability to scale to complex applications, I also im
 
 - A music player and playlist manager that allows users to create and edit playlists. This example takes advantage of InterState’s ability to call JavaScript functions to play music with the HTML5 audio API. This example is representative of behaviors that include many interconnected components; for example, the state of the playlist view depends on which playlist is selected, whether the user is currently playing a song, the current selected song, and the current playing song.
 
-- A version of the classic game “breakout” includes bonuses and power-ups. This example also interfaces with Box2D, a third-party physics engine, for collision detection and reactions. This example is representative of behaviors that have many events but few states; for example, the ball in the breakout game only has two states but different events for when it hits any of the three
-
 <a id="page-93"></a>
 
-walls, the paddle, a block, or goes out of bounds. Figure 4.10 shows the state machine for the behavior of the ball.
+- A version of the classic game “breakout” includes bonuses and power-ups. This example also interfaces with Box2D, a third-party physics engine, for collision detection and reactions. This example is representative of behaviors that have many events but few states; for example, the ball in the breakout game only has two states but different events for when it hits any of the three walls, the paddle, a block, or goes out of bounds. Figure 4.10 shows the state machine for the behavior of the ball.
 
 - A touchscreen map that allows users to pan and zoom a map image using touch and accelerometer events on touchscreen devices. This example illustrates InterState’s ability to express behaviors using multiple input modalities.
 
@@ -2584,11 +2626,9 @@ The contextual object tree that the InterState runtime creates from this basic o
 
 ![Contextual object tree corresponding to the basic tree above. The root contextual dictionary c\_sketch has square and my\_square children. Every contextual dictionary and cell references its underlying basic object and a context path, and cells additionally contain computed values. The inherited my\_square.height exists here even though the basic my\_square object defines no height cell. Changing a basic definition updates the contextual values that depend on it.](../figures/oney-expressing-interactivity-states-cmu2015/figure-029-p098.png)
 
-Figure 4.21 The contextual object tree for the basic object tree shown in Figure 4.20. Unlike the basic object tree, the contextual object tree is computed by the InterState runtime from the basic object tree. As the basic object tree is updated, the InterState runtime automatically updates its contextual object tree. This tree bears some resemblance to the tree in Figure 4.20, but with a few notable differences. First, every contextual cell contains a computed value, which is not present in the basic object tree. Second, every contextual dict and contextual cell
-
 <a id="page-99"></a>
 
-contains a context that defines how values are evaluated. For example, although both c\_sq\_height and c\_mysq\_height are cells whose expression is width, their computed values (15 and 20 respectively) are different because they are evaluated in different contexts.
+Figure 4.21 The contextual object tree for the basic object tree shown in Figure 4.20. Unlike the basic object tree, the contextual object tree is computed by the InterState runtime from the basic object tree. As the basic object tree is updated, the InterState runtime automatically updates its contextual object tree. This tree bears some resemblance to the tree in Figure 4.20, but with a few notable differences. First, every contextual cell contains a computed value, which is not present in the basic object tree. Second, every contextual dict and contextual cell contains a context that defines how values are evaluated. For example, although both c\_sq\_height and c\_mysq\_height are cells whose expression is width, their computed values (15 and 20 respectively) are different because they are evaluated in different contexts.
 
 For simplicity, Figure 4.20 and Figure 4.21 omit the basic and contextual objects for the state machines of square and my\_square. In reality, both objects would have basic and contextual states. The basic state machines for square and my\_square would contain one (start) state. The contextual state machine for c\_my\_square would contain two state machines (its own state machine and one from square), each with one state. The contextual and basic object hierarchies would include one more object between every dict and cell to define the cell for every state in the dict’s state machine (as defined in Figure 4.13, this state machine would only have a start state).
 
@@ -3532,6 +3572,8 @@ Taken as a whole, this dissertation represents an effort to improve the fundamen
 
 - 172. Zhang, K. Visual Languages and Applications. Springer, 2007.
 
+<a id="page-147"></a>
+
 <a id="page-148"></a>
 
 ## Appendix A ConstraintJS Tutorial
@@ -4061,11 +4103,26 @@ To create an object for every item in an array or object, you can use the {{#eac
 ```
 {{#each obj_name}}
      {{@key}}: {{this}}
+{{/each}}
 ```
 
 <a id="page-159"></a>
 
-{{/each}} {{#each arr\_name}} {{@index}}: {{this}} {{/each}} If the length of the array is zero (or the object has no keys) then an {{#else}} block can be used: {{#each arr\_name}} {{@index}}: {{this} {{#else}} &lt;strong&gt;No items!&lt;/strong&gt; {{/each}}
+```
+{{#each arr_name}}
+     {{@index}}: {{this}}
+{{/each}}
+```
+
+If the length of the array is zero (or the object has no keys) then an {{#else}} block can be used:
+
+```
+{{#each arr_name}}
+     {{@index}}: {{this}
+     {{#else}}
+         <strong>No items!</strong>
+{{/each}}
+```
 
 #### A.10.7 Conditions
 
@@ -4081,29 +4138,57 @@ The {{#if}} block helper can vary the content of a template depending on some co
 {{/if}}
 ```
 
-The opposite of an {{#if}} block is {{#unless}}: {{#unless logged\_in}} Not logged in! {{/unless}
+The opposite of an {{#if}} block is {{#unless}}:
+
+```
+{{#unless logged_in}} Not logged in! {{/unless}
+```
 
 #### A.10.8 State
 
-The {{#fsm}} block helper can vary the content of a template depending on an FSM state {{#fsm my\_fsm}} {{#state1}} State1 content {{#state2}} State2 content {{#state3}} State3 content {{/fsm}}
+The {{#fsm}} block helper can vary the content of a template depending on an FSM state
+
+```
+{{#fsm my_fsm}}
+     {{#state1}}
+         State1 content
+     {{#state2}}
+         State2 content
+     {{#state3}}
+         State3 content
+{{/fsm}}
+```
 
 #### A.10.9 With helper
 
 The {{#with}} block helper changes the context in which constraints are evaluated.
 
-```
-{{#with obj}}
-```
-
 <a id="page-160"></a>
 
-Value: {{x}} {{/with}} when called with { obj: {x: 1} } results in Value: 1
+```
+{{#with obj}}
+     Value: {{x}}
+{{/with}}
+```
+
+when called with { obj: {x: 1} } results in Value: 1
 
 #### A.10.10 Partials
 
 Partials allow templates to be nested.
 
-var my\_temp = cjs.createTemplate(...); 3cjs.registerPartial('my\_template', my\_temp); Then, in any other template, {{&gt;my\_template context}} Nests a copy of my\_template in context.
+```
+var my_temp = cjs.createTemplate(...);
+3cjs.registerPartial('my_template', my_temp);
+```
+
+Then, in any other template,
+
+```
+{{>my_template context}}
+```
+
+Nests a copy of my\_template in context.
 
 <a id="page-161"></a>
 
@@ -8414,5 +8499,3 @@ Example:
 var map = cjs({x: 1, y: 2});
 map.values(); // [1,2]
 ```
-
-<a id="page-147"></a>

@@ -4,7 +4,7 @@
   "publication_id": "towards_inclusive_source_code_readability_based_on_the_preferences_of_programmers_with_visual_impairments_2024",
   "pdf_sha256": "28fa051edc3f27f558ecde7fda2766cd4787abeabaf36421b556fd5540e4c1a8",
   "markdown": "publications/pandey-inclusive-source-code-chi2024.md",
-  "markdown_sha256": "bec831d1e840b17ba10da9d27092bf83e540f2edaba9573e1809cf64c9c52f6f",
+  "markdown_sha256": "537fe11c27da18b0e84366df0a90898d8d56f90321ec8c63f90287cd62a694c5",
   "pages": 17,
   "blocks": [
     {
@@ -3291,6 +3291,10 @@
     "script_runs_positioned": 3,
     "reviewed_research_questions_separated": 1
   },
+  "cleanup": {
+    "references_separated": 3
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/pandey-inclusive-source-code-chi2024.json.gz",
   "source_tags_sha256": "24d18e279ad3899d2bb1180aaf9732aa2530401e4cea36a524f953bcaffd1251"

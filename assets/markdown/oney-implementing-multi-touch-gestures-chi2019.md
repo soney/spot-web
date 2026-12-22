@@ -66,9 +66,7 @@ This paper makes the following contributions:
 
 - Introducing “touch groups” as a way to enable more expressive multi-touch gestures by summarizing one or multiple fingers.
 
-- Introducing “cross events” as a primitive component of multi-touch gestures that help developers by summarizing the movement of a touch group and by allowing
-
-developers to define custom shapes and produce an event if a touch group crosses them.
+- Introducing “cross events” as a primitive component of multi-touch gestures that help developers by summarizing the movement of a touch group and by allowing developers to define custom shapes and produce an event if a touch group crosses them.
 
 - Introducing primitives to help developers manage conflicts between multi-touch gestures implemented with touch groups and cross events.
 
@@ -118,13 +116,20 @@ To handle both cases, touch groups include a customizable field maxTouchInterval
 
 Touch groups summarize multiple fingers in the context of a touch group object. This object provides the position (x and y) as the centroid of its constituent touches. The touch group also includes the locations of the individual fingers. Touch groups’ outputs are best utilized in constraints, which declare a relationship once and have it be automatically maintained. For example, given a touch group object named tg, and a left-hand panel pnl, we could define a single constraint that defines the panel’s position relative to the user’s finger. Defined as a constraint, this relationship would hold even as users move their fingers:
 
+```
 pnl.x := min(0, tg.x-pnl.width)
+```
 
 For gestures whose properties are defined relative to fingers’ starting or ending locations (such as swipe gestures that fire when touches move far enough away from their initial position), touch groups also track fingers’ start and end positions (startX, startY, endX, and endY) for both the touch group as a whole and for each individual finger. For example, the code in [Figure 7](<#page-7>) uses startX and startY to calculate a circle around where the user initially presses.
 
 For multi-finger touch groups, the relative distances between constituent touches can fire continuous gestures. For example, standard pan-and-zoom interfaces typically allow users to scale and rotate a viewport by spreading and twisting their fingers. Touch groups provide scale and rotation fields that developers can leverage. A simple pan-and-zoom interface for viewport vp can be defined with four constraints for a touch group tg2(numFingers=2,down- Inside=vp): two to set its position (as specified by vp.x and vp.y), one to specify its scale (vp.scale), and one to specify its rotation (vp.rotation), as follows:
 
-vp.x := vp.startX + tg2.x - tg2.startX vp.y := vp.startY + tg2.y – tg2.startY vp.scale := vp.startScale \* tg2.scale vp.rotation := vp.startRotation + tg2.rotation
+```
+vp.x := vp.startX + tg2.x - tg2.startX
+vp.y := vp.startY + tg2.y – tg2.startY
+vp.scale := vp.startScale * tg2.scale
+vp.rotation := vp.startRotation + tg2.rotation
+```
 
 ### 3.3 Touch Group Conflict Management
 
@@ -555,9 +560,7 @@ We thank Tami Van-Omen for her work implementing touch gestures for the readabil
 
 - \[15\] Hao Lü, James Fogarty, and Yang Li. 2014. Gesture Script: Recognizing Gestures and their Structure using Rendering Scripts and Interactively Trained Parts. In CHI, 1685–1694.
 
-- \[16\] Hao Lü and Yang Li. 2012. Gesture Coder: A Tool for Programming Multi-Touch Gestures by Demonstration. In
-
-CHI, 2875–2884.
+- \[16\] Hao Lü and Yang Li. 2012. Gesture Coder: A Tool for Programming Multi-Touch Gestures by Demonstration. In CHI, 2875–2884.
 
 - \[17\] Yuexing Luo and Daniel Vogel. 2014. Crossing-based Selection with Direct Touch Input. In ACM CHI Conference on Human Factors in Computing Systems, 2627–2636. https://doi.org/10.1145/2556288.2557397
 

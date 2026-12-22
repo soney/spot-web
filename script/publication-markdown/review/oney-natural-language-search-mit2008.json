@@ -4,7 +4,7 @@
   "publication_id": "natural_language_search_of_structured_documents_2008",
   "pdf_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
   "markdown": "publications/oney-natural-language-search-mit2008.md",
-  "markdown_sha256": "47180830ef7faabde7cf7f7250e391cb529701644d532c0ebac90b17a11c3d11",
+  "markdown_sha256": "f2e46fa4ecfc1620e1cf2372dab68247c5a120aab6cc89c5a51b81612a99caff",
   "pages": 48,
   "blocks": [
     {
@@ -3976,6 +3976,11 @@
     "line_wrap_hyphens_retained": 6,
     "script_runs_positioned": 43
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 4,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 13,
   "review_notes": [
     {
       "kind": "reviewed_pseudocode_transcription",

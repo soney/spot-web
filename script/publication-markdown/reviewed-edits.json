@@ -1,0 +1,1085 @@
+[
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 1,
+    "kind": "replace",
+    "find": "provide empirical insights PARK through a within-subjectsinto the perceived usefulness of S evaluation",
+    "replace": "provide empirical insights into the perceived usefulness of SPARK through a within-subjects evaluation",
+    "review": "Read from the rendered PDF page. Small capitals had displaced the words around them."
+  },
+  {
+    "pdf": "oney-creating-guided-code-cscw2018.pdf",
+    "source_sha256": "ac954034a689a340c977339940c6f224ca123870e1e28f5473f917fd55b4be67",
+    "page": 15,
+    "kind": "replace",
+    "find": "versions code to code , the client code computes code by starting with codediffStart diffEnd diffStart start and simulating edits edit to edit . It then computes code by starting with code1 diffStart diffEnd diffStart and simulating edits edit to edit . chat.codes then computes the line-level diff betweendiffStart+1 diffEnd code<sub>",
+    "replace": "versions code<sub>diffStart</sub> to code<sub>diffEnd</sub>, the client code computes code<sub>diffStart</sub> by starting with code<sub>start</sub> and simulating edits edit<sub>1</sub> to edit<sub>diffStart</sub>. It then computes code<sub>diffEnd</sub> by starting with code<sub>diffStart</sub> and simulating edits edit<sub>diffStart+1</sub> to edit<sub>diffEnd</sub>. chat.codes then computes the line-level diff between code<sub>",
+    "review": "Read from the rendered PDF page. The source tags give the subscripts out of order."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 90,
+    "kind": "replace",
+    "find": "(B1 /B2 ; B1 /B2 ; B2 /B1 ; and B2 /B1 ). Participants were given the JS IST IST JS JS IST IST JS same task",
+    "replace": "(B1<sub>JS</sub>/B2<sub>IST</sub>; B1<sub>IST</sub>/B2<sub>JS</sub>; B2<sub>JS</sub>/B1<sub>IST</sub>; and B2<sub>IST</sub>/B1<sub>JS</sub>). Participants were given the same task",
+    "review": "Read from the rendered PDF page. The source tags give the subscripts out of order."
+  },
+  {
+    "pdf": "krosnick-expresso-vlhcc2018.pdf",
+    "source_sha256": "634251978705db5718dceb4e26d5234760d2b5d3bb7af31eb1462ef1cd20c75d",
+    "page": 5,
+    "kind": "replace",
+    "find": "from range r<sub>i</sub><sub>−</sub><sub>1</sub> is chosen for r , but there ,i i,i+1 is already a discontinuity between r<sub>i</sub><sub>−</sub><sub>1</sub><sub>,i</sub> and k<sub>i</sub>, then the behavior for range r<sub>i,i</sub><sub>+1</sub> will",
+    "replace": "from range r<sub>i−1,i</sub> is chosen for r<sub>i,i+1</sub>, but there is already a discontinuity between r<sub>i−1,i</sub> and k<sub>i</sub>, then the behavior for range r<sub>i,i+1</sub> will",
+    "review": "Read from the rendered PDF page. The source tags give the subscripts out of order."
+  },
+  {
+    "pdf": "oney-edbooks-preprint2024.pdf",
+    "source_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
+    "page": 20,
+    "kind": "replace",
+    "find": "Jaces, R.",
+    "replace": "Jacques, R.",
+    "review": "Read from the rendered PDF page. Private-use ligature glyphs."
+  },
+  {
+    "pdf": "oney-edbooks-preprint2024.pdf",
+    "source_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
+    "page": 22,
+    "kind": "replace",
+    "find": "Q, J.",
+    "replace": "Qu, J.",
+    "review": "Read from the rendered PDF page. Private-use ligature glyph."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 2,
+    "kind": "replace",
+    "find": "2008",
+    "replace": "© 2008",
+    "review": "Read from the rendered PDF page. Private-use copyright glyph."
+  },
+  {
+    "pdf": "lin-adasa-uist2018.pdf",
+    "source_sha256": "06528e3eff09a79b3b1d5cf0becadd29c76a0f50c26a02b33dc087ca6d72e90f",
+    "page": 12,
+    "kind": "replace",
+    "find": "driverâ ˘AZs<sup>´</sup>",
+    "replace": "driver’s",
+    "review": "Mis-encoded apostrophe printed in the PDF; the published title has an apostrophe."
+  },
+  {
+    "pdf": "lin-adasa-uist2018.pdf",
+    "source_sha256": "06528e3eff09a79b3b1d5cf0becadd29c76a0f50c26a02b33dc087ca6d72e90f",
+    "page": 12,
+    "kind": "replace",
+    "find": "MicrosoftâA ˘ Zs<sup>´</sup>",
+    "replace": "Microsoft’s",
+    "review": "Mis-encoded apostrophe printed in the PDF; the published title has an apostrophe."
+  },
+  {
+    "pdf": "arab-co-advisor-vlhcc2025.pdf",
+    "source_sha256": "1a28606998b0d723230e699c3539f81d630646be90e720648dc08648c6c908a3",
+    "page": 11,
+    "kind": "replace",
+    "find": "Mostrom,¨ K. Sanders, O. Seppal¨ a,¨",
+    "replace": "Moström, K. Sanders, O. Seppälä,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "arab-co-advisor-vlhcc2025.pdf",
+    "source_sha256": "1a28606998b0d723230e699c3539f81d630646be90e720648dc08648c6c908a3",
+    "page": 11,
+    "kind": "replace",
+    "find": "M. Bohme,¨",
+    "replace": "M. Böhme,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "arab-co-advisor-vlhcc2025.pdf",
+    "source_sha256": "1a28606998b0d723230e699c3539f81d630646be90e720648dc08648c6c908a3",
+    "page": 11,
+    "kind": "replace",
+    "find": "Monroy-Hernandez,´",
+    "replace": "Monroy-Hernández,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "arab-navigating-complexity-tse2026.pdf",
+    "source_sha256": "b619fd8e204e7e6ee2f4ac6721190759314f06bb72ff18970af6274c91b6656d",
+    "page": 15,
+    "kind": "replace",
+    "find": "M. Bohme,¨",
+    "replace": "M. Böhme,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "arab-navigating-complexity-tse2026.pdf",
+    "source_sha256": "b619fd8e204e7e6ee2f4ac6721190759314f06bb72ff18970af6274c91b6656d",
+    "page": 15,
+    "kind": "replace",
+    "find": "\\[10\\] ´ B. Lewis and M. Ducasse,",
+    "replace": "\\[10\\] B. Lewis and M. Ducassé,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-expert-crowd-support-ci2016.pdf",
+    "source_sha256": "ccb706263b3430d2c5a6dedaa8e00744e3761731640a82bf40e93ae39ef7a0b9",
+    "page": 4,
+    "kind": "replace",
+    "find": "Bjorn¨ Hartmann",
+    "replace": "Björn Hartmann",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-expert-crowd-support-ci2016.pdf",
+    "source_sha256": "ccb706263b3430d2c5a6dedaa8e00744e3761731640a82bf40e93ae39ef7a0b9",
+    "page": 4,
+    "kind": "replace",
+    "find": "´Thomas D LaToza, W Ben Towne, Christian M Adriano, and Andre Van",
+    "replace": "Thomas D LaToza, W Ben Towne, Christian M Adriano, and André Van",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-providing-on-demand-expert-chi2016.pdf",
+    "source_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
+    "page": 12,
+    "kind": "replace",
+    "find": "Bjorn¨ Hartmann",
+    "replace": "Björn Hartmann",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-providing-on-demand-expert-chi2016.pdf",
+    "source_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
+    "page": 12,
+    "kind": "replace",
+    "find": "´and Andre van",
+    "replace": "and André van",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-providing-on-demand-expert-chi2016.pdf",
+    "source_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
+    "page": 12,
+    "kind": "replace",
+    "find": "¨Hripcsak, and Bjorn Hartmann",
+    "replace": "Hripcsak, and Björn Hartmann",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-providing-on-demand-expert-chi2016.pdf",
+    "source_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
+    "page": 12,
+    "kind": "replace",
+    "find": "Sebastien´",
+    "replace": "Sébastien",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "chen-providing-on-demand-expert-chi2016.pdf",
+    "source_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
+    "page": 12,
+    "kind": "replace",
+    "find": "Aurelio´ Graciotto Silva, and ´Marco Aurelio",
+    "replace": "Aurélio Graciotto Silva, and Marco Aurélio",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "pandey-accessibility-ui-frameworks-vlhcc2022.pdf",
+    "source_sha256": "b741a025116ccdf25d639eb23e3f56538fc0f3608d43e030013cc2b262416e9f",
+    "page": 9,
+    "kind": "replace",
+    "find": "Heitkotter,¨",
+    "replace": "Heitkötter,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "pandey-accessibility-ui-frameworks-vlhcc2022.pdf",
+    "source_sha256": "b741a025116ccdf25d639eb23e3f56538fc0f3608d43e030013cc2b262416e9f",
+    "page": 10,
+    "kind": "replace",
+    "find": "J. Salda˜ Sage, 2015.na, The coding manual for qualitative researchers.",
+    "replace": "J. Saldaña, The coding manual for qualitative researchers. Sage, 2015.",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "pandita-inferring-method-specifications-icse2012.pdf",
+    "source_sha256": "84df8e846d00d424509370c166ada7244ee7c6eb63516a0b8c08226ef69e725b",
+    "page": 11,
+    "kind": "replace",
+    "find": "´ C. Rubino-Gonzalez",
+    "replace": "C. Rubino-González",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "rong-codemend-uist2016.pdf",
+    "source_sha256": "4da3a24e49e258cf6278993eaafb8e6d5d825e06627a38dfecd2d0e9e95d5184",
+    "page": 11,
+    "kind": "replace",
+    "find": "Papay,´",
+    "replace": "Pápay,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "rong-codemend-uist2016.pdf",
+    "source_sha256": "4da3a24e49e258cf6278993eaafb8e6d5d825e06627a38dfecd2d0e9e95d5184",
+    "page": 11,
+    "kind": "replace",
+    "find": "´ Mandelin, D., Xu, L., Bodık,",
+    "replace": "Mandelin, D., Xu, L., Bodík,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 11,
+    "kind": "replace",
+    "find": "¨ D. W. Schon,",
+    "replace": "D. W. Schön,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 11,
+    "kind": "replace",
+    "find": "2013. ´",
+    "replace": "2013.",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 11,
+    "kind": "replace",
+    "find": "A. Monroy-Hernandez, and M. R. Morris",
+    "replace": "A. Monroy-Hernández, and M. R. Morris",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 11,
+    "kind": "replace",
+    "find": "¨ M.-A. Storey, F. D. Fracchia, and H. A. Muller,",
+    "replace": "M.-A. Storey, F. D. Fracchia, and H. A. Müller,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 12,
+    "kind": "replace",
+    "find": "Demsar,ˇ",
+    "replace": "Demšar,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "yang-spark-vlhcc2025.pdf",
+    "source_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
+    "page": 12,
+    "kind": "replace",
+    "find": "Volkel,¨",
+    "replace": "Völkel,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 9,
+    "kind": "replace",
+    "find": "Schutze,¨",
+    "replace": "Schütze,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 9,
+    "kind": "replace",
+    "find": "ˇ S. Gulwani, I. Radicek,",
+    "replace": "S. Gulwani, I. Radiček,",
+    "review": "The accent is a separate glyph that the source tags place outside its letter; the author name is as printed."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 4,
+    "kind": "caption",
+    "image": "figure-001-p004.png",
+    "caption": "Figure 1: Participants’ ratings of how useful the information they shared was, by domain and condition. The 7-point Likert scale results (between 1-Not Useful, and 7-Extremely Useful) have been aggregated into three categories: Not Useful (1, 2), Moderately Useful (3, 4, 5), and Very Useful (6, 7).",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 4,
+    "kind": "caption",
+    "image": "figure-002-p004.png",
+    "caption": "Figure 2: Participants’ ratings of how confident they were that they captured all the important information to share. The 7-point Likert scale results (between 1-Very Not Confident, and 7-Very Confident) have been aggregated into three categories: Not Confident (1, 2, 3), Neutral (4), and Confident (5, 6, 7).",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-003-p005.png",
+    "caption": "Figure 3: Top 20 categories by count (i.e., all categories with 5 or more speech items), ordered by concurrent to retrospective occurrence ratio. See full data in supplementary material.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 7,
+    "kind": "caption",
+    "image": "figure-004-p007.png",
+    "caption": "Figure 4: Several possible designs for the user interface of a think-aloud computing system.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 7,
+    "kind": "caption",
+    "image": "figure-005-p007.png",
+    "caption": "Figure 5: Visual widget that allows people to reflect on the amount they have spoken about different categories of information. Wedges fill up as that element is spoken about, and subtle prompts encourage the user to speak about a topic. The annotations indicate which words will ensure automatic classification into those categories.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 7,
+    "kind": "caption",
+    "image": "figure-006-p007.png",
+    "caption": "Figure 6: Live archive window, where users can review recorded speech, screen recording, and meta-data from past sessions, as well as the current capture session.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 8,
+    "kind": "caption",
+    "image": "figure-007-p008.png",
+    "caption": "Figure 7: System overview of the implemented think-aloud computing system",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 9,
+    "kind": "caption",
+    "image": "figure-008-p009.png",
+    "caption": "Figure 8: Ratings of effort it took to document knowledge, for think-aloud and traditional conditions. The 7-point Likert scale results (between 1-Very Low Effort, and 7-Very High Effort) have been aggregated into three categories: Low Effort (1, 2, 3), Medium Effort (4), and High Effort (5, 6, 7).",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-parammacros-vlhcc2022.pdf",
+    "source_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
+    "page": 4,
+    "kind": "caption",
+    "image": "figure-001-p004.png",
+    "caption": "Fig. 1. An illustration of ParamMacros’s UI for parameterizing natural language queries. The user has chosen to (A) generalize “Vladimir Guerrero Jr.” to make the parameter player and (C) generalize “home runs” to parameter statistic. The system proposes possible alternative values (B) for each parameter for the user to select from.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-parammacros-vlhcc2022.pdf",
+    "source_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
+    "page": 4,
+    "kind": "caption",
+    "image": "figure-002-p004.png",
+    "caption": "Fig. 2. An illustration of ParamMacros’s execution interface and the Major League Baseball statistics website. When the user runs the generated macro with the inputs &lt;statistic&gt;=Hits and &lt;player&gt;=R Devers, it returns and highlights the correct answer, 165.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-parammacros-vlhcc2022.pdf",
+    "source_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-003-p005.png",
+    "caption": "Fig. 3. Program description for “For the player who had the &lt;most/least&gt; &lt;stat1&gt;, what was their &lt;stat2&gt;?” The program (1) first clicks a header in the statistics table to sort the data, and then (2) prints out a value from the table. (A) General program logic used for all parameter input values except &lt;stat2&gt; = Position. (B) Logic generated from the user’s refinement demonstration; used only when the user runs the program with &lt;stat2&gt; = Position.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-parammacros-vlhcc2022.pdf",
+    "source_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-004-p005.png",
+    "caption": "Fig. 4. An explanatory illustration of our inference algorithm on an imaginary website titled “The Food Store”. Here, the user has selected “Apple” as a parameter in their NL query and wants “Banana”, “Pineapple”, and “Fig” to be alternative values. Our algorithm infers a common suffix across candidate parameter values and a common suffix across target elements.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-parammacros-vlhcc2022.pdf",
+    "source_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
+    "page": 6,
+    "kind": "caption",
+    "image": "figure-005-p006.png",
+    "caption": "Fig. 5. The process to transform a single value’s XPath to a generalized XPath formula that works across parameter values. The algorithm starts with a unique XPath matching the original parameter value, “Apple”. (A) The algorithm then identifies possible “iteration points” that generate alternative parameter values; here we show one possible iteration point, which generalizes the specific node div\\[1\\] to div\\[index\\], resulting in the XPath formula now also matching “Banana” and “Pineapple”. (B) The algorithm then tries to make each XPath node more robust, opting for more semantically meaningful selectors. Here, the algorithm generalizes &gt; span\\[2\\] to &gt; span.description, resulting in the XPath formula now also matching “Fig”.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-understanding-challenges-needs-vlhcc2021.pdf",
+    "source_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
+    "page": 3,
+    "kind": "caption",
+    "image": "figure-001-p003.png",
+    "caption": "Fig. 1. To query the Amazon DOM for the first “Best Seller” and get the item’s name, (1) query for the first “Best Seller” label, (2) query for its ancestor that represents the full item, and then (3) query for the item name.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-understanding-challenges-needs-vlhcc2021.pdf",
+    "source_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-002-p005.png",
+    "caption": "Fig. 2. It is challenging to select an author link on Medium because the &lt;a&gt; element does not have a semantic or specific selector. Instead, the parent &lt;div&gt; has a unique set of classes, so the programmer includes those in the selector – .bh.b.bj.aq a. Our prototype immediately highlights all matching elements on the page with a blue border, and lets the programmer see that they are mistakenly selecting not only author links but also publications.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-understanding-challenges-needs-vlhcc2021.pdf",
+    "source_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-003-p005.png",
+    "caption": "Fig. 3. Our prototype lets users inspect UI snapshots per line of code, across execution contexts. Here, the script has failed in the i=1 iteration of the loop, and the snapshots illustrate why. The UI snapshots for line 14 indicate that Stella (i=0) has five info elements (highlighted with a green border) matching selector dd.txt whereas Molly (i=1) only has one, which explains why the infoItems\\[1\\] indexing on line 15 failed for Molly’s page.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "krosnick-understanding-challenges-needs-vlhcc2021.pdf",
+    "source_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
+    "page": 5,
+    "kind": "caption",
+    "image": "figure-004-p005.png",
+    "caption": "Fig. 4. Cypress running a script that scrapes data from the Petfinder website. The user can hover or click on a particular command to see the UI state at that point in the execution, here item 40 where \\[data-test=\"Pet\\_Breeds\"\\] is selected. The matched element (“Pit Bull Terrier Mix”) is highlighted in the website view on the right.",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "zhang-multi-click-uist2025.pdf",
+    "source_sha256": "ab78321bd90658f95c7ab42e3cc38f69a10156eb41b699d656b2cbe18dd13ee6",
+    "page": 7,
+    "kind": "caption",
+    "image": "figure-008-p007.png",
+    "caption": "Figure 6: Retrieve abstracts from ACM papers",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "zhang-multi-click-uist2025.pdf",
+    "source_sha256": "ab78321bd90658f95c7ab42e3cc38f69a10156eb41b699d656b2cbe18dd13ee6",
+    "page": 7,
+    "kind": "caption",
+    "image": "figure-009-p007.png",
+    "caption": "Figure 7: Apply for different jobs",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "zhang-multi-click-uist2025.pdf",
+    "source_sha256": "ab78321bd90658f95c7ab42e3cc38f69a10156eb41b699d656b2cbe18dd13ee6",
+    "page": 8,
+    "kind": "caption",
+    "image": "figure-010-p008.png",
+    "caption": "Figure 8: Collect stock data",
+    "review": "Printed caption, absent from the PDF tags or present only in the image description."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 12,
+    "kind": "replace",
+    "find": "Each summary, <sub>,</sub> is a sequence of sentences: S",
+    "replace": "Each summary, S, is a sequence of sentences:",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 12,
+    "kind": "replace",
+    "find": "n, is S . In addition, define each set of game events, E :",
+    "replace": "n, is \\|S\\|. In addition, define each set of game events, E:",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 12,
+    "kind": "replace",
+    "find": "Where E = m . Every",
+    "replace": "Where \\|E\\| = m. Every",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 12,
+    "kind": "replace",
+    "find": "as can be seen in\n\nAppendix A. Our goal is to, for each sentence s<sub>i</sub>(i = 1,2,..., S ) , figure out which subset of\n\nE is discussed. For this purpose, define a function that properly maps a sentence, <sub>,</sub>s ∈ S to",
+    "replace": "as can be seen in Appendix A. Our goal is to, for each sentence s<sub>i</sub>(i = 1,2,...,\\|S\\|), figure out which subset of E is discussed. For this purpose, define a function that properly maps a sentence, s ∈ S, to",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 20,
+    "kind": "replace",
+    "find": "the sentences (\n\nS = (s ,s ,...,s )<sub>1</sub> <sub>2</sub> <sub>n</sub> ) and the events ( E <sub>1</sub> <sub>2</sub> <sub>m</sub> ) and that our goal is to determine = (e ,e ,...,e ) which",
+    "replace": "the sentences (S = (s<sub>1</sub>,s<sub>2</sub>,...,s<sub>n</sub>)) and the events (E = (e<sub>1</sub>,e<sub>2</sub>,...,e<sub>m</sub>)) and that our goal is to determine which",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 20,
+    "kind": "replace",
+    "find": "∃φ ∀s ∈ S, e ∈ (E + ∅)<sub>s</sub><sub>,</sub><sub>e</sub> . There are S ( E 1) features vectors for each game<sup>3</sup> (S, E\\| \\| \\* \\| \\| + pair).",
+    "replace": "∃φ<sub>s,e</sub> ∀s ∈ S, e ∈ (E + ∅). There are \\|S\\| \\* (\\|E\\| + 1) features vectors for each game<sup>3</sup> (S, E pair).",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 22,
+    "kind": "replace",
+    "find": "to correlate with e ∈\n\nDISCUSSED(s).",
+    "replace": "to correlate with e ∈ DISCUSSED(s).",
+    "review": "Read from the rendered PDF page. One sentence split between two tags."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 26,
+    "kind": "replace",
+    "find": "written as <sub>e</sub> . If you already have a model of translation the P(w \\| w f ) opposite way",
+    "replace": "written as P(w<sub>e</sub> \\| w<sub>f</sub>). If you already have a model of translation the opposite way",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 26,
+    "kind": "replace",
+    "find": "P(e ∈ DISCUSSED s ), which can ( ) be written",
+    "replace": "P(e ∈ DISCUSSED(s)), which can be written",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 35,
+    "kind": "replace",
+    "find": "sentence s<sub>i</sub> S, we",
+    "replace": "sentence s<sub>i</sub> ∈ S, we",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 35,
+    "kind": "replace",
+    "find": "a clue as to ∈ which",
+    "replace": "a clue as to which",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "page": 6,
+    "kind": "replace",
+    "find": "Let <sub>1</sub> <sub>2</sub> <sub>𝑛</sub> 𝑒 , 𝑒 , ..., 𝑒 be edits",
+    "replace": "Let 𝑒<sub>1</sub>, 𝑒<sub>2</sub>, ..., 𝑒<sub>𝑛</sub> be edits",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "page": 6,
+    "kind": "replace",
+    "find": "using 𝑡 𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟 , which",
+    "replace": "using 𝑡𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟, which",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "page": 6,
+    "kind": "replace",
+    "find": "use 𝑡 𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟 (𝑡",
+    "replace": "use 𝑡𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟(𝑡",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "page": 7,
+    "kind": "replace",
+    "find": "7 ×𝑎𝑣 𝑒𝑟 𝑎𝑔𝑒 (𝑐𝑜𝑢𝑛𝑡<sub>1</sub>, ..., 𝑐𝑜𝑢𝑛𝑡)/2",
+    "replace": "7 × 𝑎𝑣𝑒𝑟𝑎𝑔𝑒(𝑐𝑜𝑢𝑛𝑡<sub>1</sub>, ..., 𝑐𝑜𝑢𝑛𝑡<sub>𝑘</sub>)/2",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "page": 7,
+    "kind": "replace",
+    "find": "the charac𝑘 ter length",
+    "replace": "the character length",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 6,
+    "kind": "replace",
+    "find": "x position(m<sub>i</sub>) = Σ<sup>i</sup><sub>=1</sub>len(m ). Note that x position(m)jj can",
+    "replace": "x\\_position(m<sub>i</sub>) = Σ<sup>i</sup><sub>j=1</sub>len(m<sub>j</sub>). Note that x\\_position(m) can",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 6,
+    "kind": "replace",
+    "find": "ensure that x position(m) fits",
+    "replace": "ensure that x\\_position(m) fits",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 7,
+    "kind": "replace",
+    "find": "⃗y<sub>i</sub> R for message m<sub>i</sub>. ∈",
+    "replace": "⃗y<sub>i</sub> ∈ R for message m<sub>i</sub>.",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "zhang-convomap-vlhcc2025.pdf",
+    "source_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
+    "page": 7,
+    "kind": "replace",
+    "find": "a matrix P segment, which",
+    "replace": "a matrix P\\_segment, which",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-interstate-uist2014.pdf",
+    "source_sha256": "87a2858b850eb9be342920a1ab4a68ade782d40427925139b45a759c0f4f875b",
+    "page": 8,
+    "kind": "replace",
+    "find": "\\[proto , 1 …, proto \\]. In the third test, we created an object with N N copies",
+    "replace": "\\[proto<sub>1</sub>, …, proto<sub>N</sub>\\]. In the third test, we created an object with N copies",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "oney-interstate-uist2014.pdf",
+    "source_sha256": "87a2858b850eb9be342920a1ab4a68ade782d40427925139b45a759c0f4f875b",
+    "page": 8,
+    "kind": "replace",
+    "find": "changing protoN and",
+    "replace": "changing proto<sub>N</sub> and",
+    "review": "Read from the rendered PDF page. The source tags give the parts of this notation out of order."
+  },
+  {
+    "pdf": "krosnick-expresso-vlhcc2018.pdf",
+    "source_sha256": "634251978705db5718dceb4e26d5234760d2b5d3bb7af31eb1462ef1cd20c75d",
+    "page": 1,
+    "kind": "replace",
+    "find": "Walter S. Lasecki , Steve Oney 1,2 2,1",
+    "replace": "Walter S. Lasecki<sup>1,2</sup>, Steve Oney<sup>2,1</sup>",
+    "review": "Read from the rendered PDF page. Affiliation marks were displaced."
+  },
+  {
+    "pdf": "krosnick-expresso-vlhcc2018.pdf",
+    "source_sha256": "634251978705db5718dceb4e26d5234760d2b5d3bb7af31eb1462ef1cd20c75d",
+    "page": 1,
+    "kind": "replace",
+    "find": "Engineering, 2School",
+    "replace": "Engineering, <sup>2</sup>School",
+    "review": "Read from the rendered PDF page. Affiliation mark."
+  },
+  {
+    "pdf": "pandita-inferring-method-specifications-icse2012.pdf",
+    "source_sha256": "84df8e846d00d424509370c166ada7244ee7c6eb63516a0b8c08226ef69e725b",
+    "page": 1,
+    "kind": "replace",
+    "find": "† ‡ § Rahul Pandita<sup>∗</sup>, Xusheng Xiao<sup>∗</sup>, Hao Zhong , Tao Xie<sup>∗</sup>, Stephen Oney , and Amit Paradkar",
+    "replace": "Rahul Pandita<sup>∗</sup>, Xusheng Xiao<sup>∗</sup>, Hao Zhong<sup>†</sup>, Tao Xie<sup>∗</sup>, Stephen Oney<sup>‡</sup>, and Amit Paradkar<sup>§</sup>",
+    "review": "Read from the rendered PDF page. Affiliation marks were displaced."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 12,
+    "kind": "replace",
+    "find": "and Mary Beth \\[21\\] Matthew L. Lee and Anind K. Dey. 2008. Using lifelogging to support recollection for people with episodic memory impairment and their caregivers. In Proceedings of the 2nd International Workshop on Systems and Networking Support for Health Care and Assisted Living Environments, ACM, 14. Rosson. 1994.",
+    "replace": "and Mary Beth Rosson. 1994.",
+    "review": "Read from the rendered PDF page. The source tags place reference 21 inside reference 2."
+  },
+  {
+    "pdf": "krosnick-think-aloud-computing-chi2021.pdf",
+    "source_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
+    "page": 12,
+    "kind": "replace",
+    "find": "- \\[22\\] Matthew L. Lee",
+    "replace": "- \\[21\\] Matthew L. Lee and Anind K. Dey. 2008. Using lifelogging to support recollection for people with episodic memory impairment and their caregivers. In Proceedings of the 2nd International Workshop on Systems and Networking Support for Health Care and Assisted Living Environments, ACM, 14.\n\n- \\[22\\] Matthew L. Lee",
+    "review": "Read from the rendered PDF page. Reference 21, moved out of reference 2."
+  },
+  {
+    "pdf": "wang-colaroid-chi2023.pdf",
+    "source_sha256": "c9b8c52104df34856548c4d661c5236631a03ccac303b1536f3bd6652fc4cd9b",
+    "page": 22,
+    "kind": "table_caption",
+    "node": "1699:0",
+    "caption": "Table 5: Tutorial Lists in Formative Study (2)",
+    "review": "Printed caption, absent from the PDF tags."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 4,
+    "kind": "replace",
+    "find": "#### Challenge 1 (C1): \\[R\\] Visual context is necessary but difficult to describe on existing interfaces. When asked about their\n\nexperience",
+    "replace": "#### Challenge 1 (C1): \\[R\\] Visual context is necessary but difficult to describe on existing interfaces.\n\nWhen asked about their experience",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 4,
+    "kind": "replace",
+    "find": "#### Challenge 2 (C2): \\[H\\] NL descriptions may lack the necessary details. Four helpers commented that some of the questions\n\nwere",
+    "replace": "#### Challenge 2 (C2): \\[H\\] NL descriptions may lack the necessary details.\n\nFour helpers commented that some of the questions were",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 4,
+    "kind": "replace",
+    "find": "#### Challenge 3 (C3): \\[R, H\\] Voice-based video requests can be tedious to make and navigate. Both requesters and helpers\n\nreported",
+    "replace": "#### Challenge 3 (C3): \\[R, H\\] Voice-based video requests can be tedious to make and navigate.\n\nBoth requesters and helpers reported",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 4,
+    "kind": "replace",
+    "find": "#### Need (N): \\[H\\] Wish to see the existing and desired behaviors. When asked about the necessary information for understand-\n\ning",
+    "replace": "#### Need (N): \\[H\\] Wish to see the existing and desired behaviors.\n\nWhen asked about the necessary information for understanding",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 9,
+    "kind": "replace",
+    "find": "#### 6.1.1 Participants Created More Accurate Questions with CoCapture. Participants were able to create more accurate questions in\n\nthe",
+    "replace": "#### 6.1.1 Participants Created More Accurate Questions with CoCapture.\n\nParticipants were able to create more accurate questions in the",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 10,
+    "kind": "replace",
+    "find": "#### 6.2.2 Describing Behavior Without Knowing the Exact Terms Was a Complex Task. In the control condition, we found that some par-\n\nticipants",
+    "replace": "#### 6.2.2 Describing Behavior Without Knowing the Exact Terms Was a Complex Task.\n\nIn the control condition, we found that some participants",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 10,
+    "kind": "replace",
+    "find": "#### 6.2.4 Capturing Dynamic Behaviors with Static Information Was Difficult. In the control condition, two-thirds of the participants\n\n(10/15)",
+    "replace": "#### 6.2.4 Capturing Dynamic Behaviors with Static Information Was Difficult.\n\nIn the control condition, two-thirds of the participants (10/15)",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "chen-cocapture-chi2021.pdf",
+    "source_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
+    "page": 11,
+    "kind": "replace",
+    "find": "#### 6.2.5 Requests in the Control Condition Overspecified or Underspecified Question Details. When describing visual behaviors, it can be\n\nchallenging",
+    "replace": "#### 6.2.5 Requests in the Control Condition Overspecified or Underspecified Question Details.\n\nWhen describing visual behaviors, it can be challenging",
+    "review": "Read from the rendered PDF page. The heading tag took in the first line of the paragraph after it."
+  },
+  {
+    "pdf": "zhou-simulating-human-cursor-chiposters2026.pdf",
+    "source_sha256": "99e52d8a11ca858f98ec00f3eee19340ccf632463579eaa456f95bc3ee685b8b",
+    "page": 3,
+    "kind": "replace",
+    "find": "#### 4.2.2 Lasso-Selection\n\nin Icon Grids. We",
+    "replace": "#### 4.2.2 Lasso-Selection in Icon Grids.\n\nWe",
+    "review": "Read from the rendered PDF page. The run-in heading was cut at a line break."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 5,
+    "kind": "code_node",
+    "node": "349:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 5,
+    "kind": "code_node",
+    "node": "378:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 5,
+    "kind": "code_node",
+    "node": "400:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 6,
+    "kind": "code_node",
+    "node": "405:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "code_node",
+    "node": "442:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "code_node",
+    "node": "443:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "code_node",
+    "node": "447:0",
+    "prose_lines": [
+      "and state diagrams:"
+    ],
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "code_node",
+    "node": "455:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "code_node",
+    "node": "456:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "460:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "461:0",
+    "prose_lines": [
+      "The developer can define this method as follows:"
+    ],
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "465:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "467:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "469:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "471:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "472:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "code_node",
+    "node": "481:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "join_code",
+    "first_line": "<script id=\"greeting\" type=\"cjs/template\">",
+    "review": "One listing in the PDF, split between tags."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 7,
+    "kind": "join_code",
+    "first_line": "var mycolor = cjs(\"#FF0000\");",
+    "review": "One listing in the PDF, split between tags."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "page": 8,
+    "kind": "join_code",
+    "first_line": "cjs.binding.mixin(\"raphael_attr\",",
+    "review": "One listing in the PDF, split between tags."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 20,
+    "kind": "code_node",
+    "node": "1873:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 52,
+    "kind": "code_node",
+    "node": "2182:0",
+    "prose_lines": [
+      "and iterations through collections:",
+      "and state diagrams:"
+    ],
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-implementing-multi-touch-gestures-chi2019.pdf",
+    "source_sha256": "6b9444548830a34e98df1b764480f1ecf01dd4e0f166bbb49d3645ead6e185a4",
+    "page": 4,
+    "kind": "code_node",
+    "node": "375:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-implementing-multi-touch-gestures-chi2019.pdf",
+    "source_sha256": "6b9444548830a34e98df1b764480f1ecf01dd4e0f166bbb49d3645ead6e185a4",
+    "page": 4,
+    "kind": "code_node",
+    "node": "378:0",
+    "review": "The PDF prints this passage as code, but the source tags call it a paragraph. Checked against the page image."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 159,
+    "kind": "replace",
+    "find": "     {{@key}}: {{this}}\n```\n\n<a id=\"page-159\"></a>\n\n{{/each}} {{#each arr\\_name}} {{@index}}: {{this}} {{/each}} If the length",
+    "replace": "     {{@key}}: {{this}}\n{{/each}}\n```\n\n<a id=\"page-159\"></a>\n\n```\n{{#each arr_name}}\n     {{@index}}: {{this}}\n{{/each}}\n```\n\nIf the length",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 159,
+    "kind": "replace",
+    "find": "block can be used: {{#each arr\\_name}} {{@index}}: {{this} {{#else}} &lt;strong&gt;No items!&lt;/strong&gt; {{/each}}",
+    "replace": "block can be used:\n\n```\n{{#each arr_name}}\n     {{@index}}: {{this}\n     {{#else}}\n         <strong>No items!</strong>\n{{/each}}\n```",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 159,
+    "kind": "replace",
+    "find": "is {{#unless}}: {{#unless logged\\_in}} Not logged in! {{/unless}\n\n#### A.10.8 State",
+    "replace": "is {{#unless}}:\n\n```\n{{#unless logged_in}} Not logged in! {{/unless}\n```\n\n#### A.10.8 State",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 159,
+    "kind": "replace",
+    "find": "an FSM state {{#fsm my\\_fsm}} {{#state1}} State1 content {{#state2}} State2 content {{#state3}} State3 content {{/fsm}}",
+    "replace": "an FSM state\n\n```\n{{#fsm my_fsm}}\n     {{#state1}}\n         State1 content\n     {{#state2}}\n         State2 content\n     {{#state3}}\n         State3 content\n{{/fsm}}\n```",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 160,
+    "kind": "replace",
+    "find": "```\n{{#with obj}}\n```\n\n<a id=\"page-160\"></a>\n\nValue: {{x}} {{/with}} when called",
+    "replace": "<a id=\"page-160\"></a>\n\n```\n{{#with obj}}\n     Value: {{x}}\n{{/with}}\n```\n\nwhen called",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph."
+  },
+  {
+    "pdf": "oney-expressing-interactivity-states-cmu2015.pdf",
+    "source_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
+    "page": 160,
+    "kind": "replace",
+    "find": "var my\\_temp = cjs.createTemplate(...); 3cjs.registerPartial('my\\_template', my\\_temp); Then, in any other template, {{&gt;my\\_template context}} Nests",
+    "replace": "```\nvar my_temp = cjs.createTemplate(...);\n3cjs.registerPartial('my_template', my_temp);\n```\n\nThen, in any other template,\n\n```\n{{>my_template context}}\n```\n\nNests",
+    "review": "Read from the rendered PDF page. Code printed on its own lines had been run into the paragraph. “3cjs” is printed in the source."
+  },
+  {
+    "pdf": "oney-natural-language-search-mit2008.pdf",
+    "source_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
+    "page": 47,
+    "kind": "join_code",
+    "first_line": "<test_data>",
+    "review": "Appendix A prints one XML listing across two pages; the tags split it into many blocks."
+  }
+]

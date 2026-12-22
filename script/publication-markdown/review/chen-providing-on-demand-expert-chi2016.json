@@ -4,7 +4,7 @@
   "publication_id": "towards_providing_on_demand_expert_support_for_software_developers_2016",
   "pdf_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
   "markdown": "publications/chen-providing-on-demand-expert-chi2016.md",
-  "markdown_sha256": "3adde04c8b5a4d5f3adb10d5086f98f8c9fbe3c3751c213852d43c09f3aafd6b",
+  "markdown_sha256": "bf5fea8be09bd1f162158c25645097cdc86fb21f9e07e8d6f30b96467e227d03",
   "pages": 13,
   "blocks": [
     {
@@ -1755,6 +1755,10 @@
     "script_runs_positioned": 7,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 5,
   "review_notes": [],
   "source_tags": "source-tags/chen-providing-on-demand-expert-chi2016.json.gz",
   "source_tags_sha256": "f378d91da4fe2325be77c386beb2400a0716d6684b5c1c329557deb664bb6ed5"

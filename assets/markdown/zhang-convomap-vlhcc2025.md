@@ -116,7 +116,7 @@ ConvoMap’s user interface is organized into three panels: a Topic Overview (Fi
 
 <a id="page-5"></a>
 
-To illustrate the meanings of messages, the 2D map also encodes semantic similarity between messages as the distance on the y-axis (Figure 1.c). Dots that are close together on the y- axis represent messages with similar semantic meanings, while dots that are farther apart indicate messages with different meanings. For instance, the cluster of gray dots in the bottom part of the semantic map in Figure 2.f represent messages saying “TERMINATE”, while the purple dots in the upper left corner represent the initial message from the user (Figure 2.g).
+To illustrate the meanings of messages, the 2D map also encodes semantic similarity between messages as the distance on the y-axis (Figure 1.c). Dots that are close together on the y-axis represent messages with similar semantic meanings, while dots that are farther apart indicate messages with different meanings. For instance, the cluster of gray dots in the bottom part of the semantic map in Figure 2.f represent messages saying “TERMINATE”, while the purple dots in the upper left corner represent the initial message from the user (Figure 2.g).
 
 ![Fig. 1. ConvoMap’s user interface displaying the conversation dataset used in our user study. The interface consists of three main views. The Topic Overview (1), which provides users with donut charts showing the distribution of common topics in the messages (a). The Semantic Map View (2), which displays agent legends at the top (h), a bar chart of conversations (b), groups of conversations (g), and a 2D map of conversation trajectories (f). The y-axis encodes messages’ semantic meanings (c). The x-axis encodes progression of conversations from start to end (e). The Conversation Detailed View (3), which display all message content in blocks, allowing users to either view by agent or by conversation (d).](https://from.so/assets/markdown/figures/zhang-convomap-vlhcc2025/figure-001-p005.png)
 
@@ -148,7 +148,7 @@ To generate the aforementioned visualizations, ConvoMap uses three primary proce
 
 1) Identifying the positions of messages on the 2D map: As discussed in Section IV-A1, we represent the temporal information of conversations on the x-axis and the semantic meaning on the y-axis. Let c denote a given conversation, consisting of a list of k messages {m<sub>1</sub>, m<sub>2</sub>, ...m<sub>k</sub>}.
 
-Messages’ X Positions. For any message m, we define its length, denoted as len(m), to be the number of characters in the message. Compared to using message indices alone to determine x-positions, character count better captures both the turn order and the length of each agent’s output. To determine the distance of messages from the beginning of the conversation, we use the cumulative length of messages. For any given message m<sub>i</sub> in conversation c, we compute the x-position as the accumulated length from m<sub>1</sub> to m<sub>i</sub> in conversaiton c: x position(m<sub>i</sub>) = Σ<sup>i</sup><sub>=1</sub>len(m ). Note that x position(m)jj can vary across conversations. When visualizing dots on the 2D map, we apply a linear scaler to ensure that x position(m) fits within the width of the map.
+Messages’ X Positions. For any message m, we define its length, denoted as len(m), to be the number of characters in the message. Compared to using message indices alone to determine x-positions, character count better captures both the turn order and the length of each agent’s output. To determine the distance of messages from the beginning of the conversation, we use the cumulative length of messages. For any given message m<sub>i</sub> in conversation c, we compute the x-position as the accumulated length from m<sub>1</sub> to m<sub>i</sub> in conversaiton c: x\_position(m<sub>i</sub>) = Σ<sup>i</sup><sub>j=1</sub>len(m<sub>j</sub>). Note that x\_position(m) can vary across conversations. When visualizing dots on the 2D map, we apply a linear scaler to ensure that x\_position(m) fits within the width of the map.
 
 Messages’ Y Positions. For all messages across conversations in the same group, we first build matrix P containing the vector representation of every item m<sub>i</sub> in {m<sub>1</sub>, m<sub>2</sub>, ...m<sub>n</sub>}, where vec(m) is the vector embedding of a message m, using OpenAI “text-embedding-3-large” embedding model \[55\]:
 
@@ -160,13 +160,13 @@ We reduce P from 3072 rows to 1 row, using T-SNE \[56\].
 
 <a id="page-7"></a>
 
-This reduces P to a one dimension vector, which we call ⃗y = T-SNE(P, 1) ∈ R<sup>n</sup>, which we use to compute the y position of each message, denoted as ⃗y<sub>i</sub> R for message m<sub>i</sub>. ∈
+This reduces P to a one dimension vector, which we call ⃗y = T-SNE(P, 1) ∈ R<sup>n</sup>, which we use to compute the y position of each message, denoted as ⃗y<sub>i</sub> ∈ R for message m<sub>i</sub>.
 
 2) Checking whether a message potentially contains errors: To check whether a message potentially contains an error in the output, we use text search and keyword detection. We collected the following list of keywords for error detection: "apologies", "apology", "sorry", "confusion", "misunderstanding", "inability", "execution failed", "issue", "unable". For a given message m, if it includes any of the keywords, it potentially has an error.
 
 3) Summarizing topics from the messages: We first segment all messages into smaller parts. For natural language messages, we use the sentence tokenizer from NLTK \[57\] to break them into sentences. For code messages, we split them into smaller code snippets using two consecutive new lines ("\\n\\n"). This method produces high-quality segments, as the code generated by MASs is well-organized and follows a consistent style.
 
-For conversations within the same group, we gather all segments across conversations, denoted as {s<sub>1</sub>, s<sub>2</sub>, ...s<sub>n</sub>}. Next, we build a matrix P segment, which contains the vector representation of each item s<sub>i</sub> in {s<sub>1</sub>, s<sub>2</sub>, ...s<sub>n</sub>}, where ⃗s is the vector embedding of a given segment s, generated using OpenAI “text-embedding-3-large” embedding model \[55\].
+For conversations within the same group, we gather all segments across conversations, denoted as {s<sub>1</sub>, s<sub>2</sub>, ...s<sub>n</sub>}. Next, we build a matrix P\_segment, which contains the vector representation of each item s<sub>i</sub> in {s<sub>1</sub>, s<sub>2</sub>, ...s<sub>n</sub>}, where ⃗s is the vector embedding of a given segment s, generated using OpenAI “text-embedding-3-large” embedding model \[55\].
 
 ![P\_segment equals the matrix shown as \[vec(s\_1), vec(s\_2), ..., vec(s\_n)\], containing the vector embeddings of segments s\_1 through s\_n. The displayed dimension is P\_segment in R to the power n by 3072.](https://from.so/assets/markdown/figures/zhang-convomap-vlhcc2025/formula-002-p007.png)
 
@@ -324,7 +324,7 @@ We would like to thank our formative study participants for sharing their time a
 
 - \[12\] O.-M. Camburu, B. Shillingford, P. Minervini, T. Lukasiewicz, and P. Blunsom, “Make up your mind! adversarial generation of inconsistent natural language explanations,” arXiv preprint arXiv:1910.03065, 2019.
 
-- \[13\] Y. Elazar, N. Kassner, S. Ravfogel, A. Ravichander, E. Hovy, H. Schutze,¨ and Y. Goldberg, “Measuring and improving consistency in pretrained language models,” Transactions of the Association for Computational Linguistics, vol. 9, pp. 1012–1031, 2021.
+- \[13\] Y. Elazar, N. Kassner, S. Ravfogel, A. Ravichander, E. Hovy, H. Schütze, and Y. Goldberg, “Measuring and improving consistency in pretrained language models,” Transactions of the Association for Computational Linguistics, vol. 9, pp. 1012–1031, 2021.
 
 - \[14\] M. Kahng, I. Tenney, M. Pushkarna, M. X. Liu, J. Wexler, E. Reif, K. Kallarackal, M. Chang, M. Terry, and L. Dixon, “Llm comparator: Visual analytics for side-by-side evaluation of large language models,” in Extended Abstracts of the CHI Conference on Human Factors in Computing Systems, 2024, pp. 1–7.
 
@@ -360,7 +360,7 @@ We would like to thank our formative study participants for sharing their time a
 
 - \[30\] A. Luxton-Reilly, P. Denny, D. Kirk, E. Tempero, and S.-Y. Yu, “On the differences between correct student solutions,” in Proceedings of the 18th ACM conference on Innovation and technology in computer science education, 2013, pp. 177–182.
 
-- \[31\] ˇ S. Gulwani, I. Radicek, and F. Zuleger, “Automated clustering and program repair for introductory programming assignments,” ACM SIGPLAN Notices, vol. 53, no. 4, pp. 465–480, 2018.
+- \[31\] S. Gulwani, I. Radiček, and F. Zuleger, “Automated clustering and program repair for introductory programming assignments,” ACM SIGPLAN Notices, vol. 53, no. 4, pp. 465–480, 2018.
 
 - \[32\] A. Head, E. Glassman, G. Soares, R. Suzuki, L. Figueredo, L. D’Antoni, and B. Hartmann, “Writing reusable code feedback at scale with mixed-initiative program synthesis,” in Proceedings of the Fourth (2017) ACM Conference on Learning@ Scale, 2017, pp. 89–98.
 
@@ -372,7 +372,9 @@ We would like to thank our formative study participants for sharing their time a
 
 - \[36\] B. Kerr, “Thread arcs: an email thread visualization,” IEEE Symposium on Information Visualization 2003 (IEEE Cat. No.03TH8714), pp. 211–218, 2003. \[Online\]. Available: https://api.semanticscholar.org/CorpusID:16739165
 
-- \[37\] M. El-Assady, V. Gold, C. Acevedo, C. Collins, and D. Keim, “Contovi: Multi-party conversation exploration using topic-space views,” in Computer Graphics Forum, vol. 35, no. 3. Wiley Online Library, 2016, pp. 431–440. \[38\] E. Hoque and G. Carenini, “Multiconvis: A visual text analytics system for exploring a collection of online conversations,” in Proceedings of the 21st international conference on intelligent user interfaces, 2016, pp. 96–107.
+- \[37\] M. El-Assady, V. Gold, C. Acevedo, C. Collins, and D. Keim, “Contovi: Multi-party conversation exploration using topic-space views,” in Computer Graphics Forum, vol. 35, no. 3. Wiley Online Library, 2016, pp. 431–440.
+
+- \[38\] E. Hoque and G. Carenini, “Multiconvis: A visual text analytics system for exploring a collection of online conversations,” in Proceedings of the 21st international conference on intelligent user interfaces, 2016, pp. 96–107.
 
 - \[39\] B. C. Kwon, S.-H. Kim, S. Lee, J. Choo, J. Huh, and J. S. Yi, “Visohc: Designing visual analytics for online health communities,” IEEE transactions on visualization and computer graphics, vol. 22, no. 1, pp. 71–80, 2015.
 

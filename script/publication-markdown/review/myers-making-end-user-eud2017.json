@@ -848,7 +848,7 @@
         256.21099853515625,
         569.3829956054688
       ],
-      "sha256": "2d1c346d9003798e4e141370547a878ba6b4d69052d66988b03b04456fc36c17",
+      "sha256": "2959caf1207404f998a77908f856b2fed26c1fbf1a9b6d3362b8535ec1300b86",
       "kind": "figure",
       "alt": "Figure 4: Gneiss visual web-application builder. The numbered areas show a web API's JSON source, a spreadsheet populated from that source, a drag-and-drop web interface preview, the widget toolbox, and widget properties. The example builds a map and list of New York City jazz venues. The API query refers to TextBox1.Value in the spreadsheet, so changing the search text updates the returned data and the interface."
     },
@@ -918,6 +918,8 @@
     "reviewed_wrap_repairs": 3,
     "script_runs_positioned": 8
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/myers-making-end-user-eud2017.json.gz",
   "source_tags_sha256": "c334a1ce77fb61a7d340f281dde03410935173bcb9d4a29e6d9bfc3c152f9fc4"

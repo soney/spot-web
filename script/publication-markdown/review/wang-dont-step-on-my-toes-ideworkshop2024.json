@@ -4,7 +4,7 @@
   "publication_id": "don_t_step_on_my_toes_resolving_editing_conflicts_in_real_time_collaboration_in_computational_notebooks_2024",
   "pdf_sha256": "eea22c064db1848288bb5e67aa8a3024ea916eafde4927aa22dccda42c4aaaea",
   "markdown": "publications/wang-dont-step-on-my-toes-ideworkshop2024.md",
-  "markdown_sha256": "caa8433416b196ed29e3c9603b15e8e5d7c359b1a8329bbf25fbcaed260c2978",
+  "markdown_sha256": "618f4a2c85254c606ef14b208f7664ad3a2f782500a1010d3bd5a4907ffead04",
   "pages": 6,
   "blocks": [
     {
@@ -714,6 +714,10 @@
     "script_runs_positioned": 2,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "references_separated": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-dont-step-on-my-toes-ideworkshop2024.json.gz",
   "source_tags_sha256": "7b1fca6378eb4abb5c38891d29ae5842254884814a734ed42f494c0d7175e420"

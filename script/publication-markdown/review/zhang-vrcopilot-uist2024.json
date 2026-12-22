@@ -4,7 +4,7 @@
   "publication_id": "vrcopilot_authoring_3d_layouts_with_generative_models_in_vr_2024",
   "pdf_sha256": "1dae0fb483e47a7a2d1a4e9d291b3dd1e361d5cb6e7f857908a3f4ccdb51422b",
   "markdown": "publications/zhang-vrcopilot-uist2024.md",
-  "markdown_sha256": "877ed78441381e5d712524cad7f36bf9b37ee344645a33aa981ca5a819527bc0",
+  "markdown_sha256": "b0685835d0185fcf1637b731ed78f6ddb9f306991945327eb245a070daf0cd7a",
   "pages": 13,
   "blocks": [
     {
@@ -1567,6 +1567,10 @@
     "line_wrap_hyphens_retained": 12,
     "script_runs_positioned": 5
   },
+  "cleanup": {
+    "reference_fragments_joined": 2
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-vrcopilot-uist2024.json.gz",
   "source_tags_sha256": "23a3471398be37adf105f319575dd3428722796e1e613e8915ac882204c8cc73"

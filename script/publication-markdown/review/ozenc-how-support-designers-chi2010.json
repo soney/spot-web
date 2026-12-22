@@ -4,7 +4,7 @@
   "publication_id": "how_to_support_designers_in_getting_hold_of_the_immaterial_material_of_software_2010",
   "pdf_sha256": "eb98a219f13704f07488fcfc65192d2a9756db46133f80f2607bf15986c234a9",
   "markdown": "publications/ozenc-how-support-designers-chi2010.md",
-  "markdown_sha256": "d798503c77df845d68131e1a44df400e26127fbbd113ca81a86c7f3f86a20075",
+  "markdown_sha256": "5ef937eed63b83d712733c8e62e286163f071235866a7a1b77716115be571137",
   "pages": 10,
   "blocks": [
     {
@@ -1127,11 +1127,16 @@
   "normalization": {
     "frontmatter_notices_grouped": 2,
     "paragraph_fragments_joined": 7,
-    "line_wrap_hyphens_removed": 419,
+    "line_wrap_hyphens_removed": 420,
     "line_wrap_hyphens_retained": 7,
     "reviewed_wrap_repairs": 3,
     "script_runs_positioned": 8
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 3,
+    "reference_fragments_joined": 2
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/ozenc-how-support-designers-chi2010.json.gz",
   "source_tags_sha256": "3d27d363b665f5a93d7d9f7262b25368ed87ec3a6f10ad0ff98b463aee799f76"

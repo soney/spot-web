@@ -6,7 +6,7 @@
 
 [Source PDF](https://from.so/assets/pdfs/pandita-inferring-method-specifications-icse2012.pdf) · [Publisher page](https://doi.org/10.1109/icse.2012.6227137)
 
-† ‡ § Rahul Pandita<sup>∗</sup>, Xusheng Xiao<sup>∗</sup>, Hao Zhong , Tao Xie<sup>∗</sup>, Stephen Oney , and Amit Paradkar
+Rahul Pandita<sup>∗</sup>, Xusheng Xiao<sup>∗</sup>, Hao Zhong<sup>†</sup>, Tao Xie<sup>∗</sup>, Stephen Oney<sup>‡</sup>, and Amit Paradkar<sup>§</sup>
 
 - <sup>∗</sup>Department of Computer Science, North Carolina State University, Raleigh, USA
 
@@ -634,7 +634,7 @@ This work is supported in part by NSF grants CCF- 0845272, CCF-0915400, CNS-0958
 
 - \[26\] B. Rubinger and T. Bultan. Contracting the Facebook API. In Proc. 4th TAV-WEB, pages 61–72, 2010.
 
-- \[27\] ´ C. Rubino-Gonzalez and B. Liblit. Expect the unexpected: Error code mismatches between documentation and the real world. In Proc. 9th PASTE, pages 73–80, 2010.
+- \[27\] C. Rubino-González and B. Liblit. Expect the unexpected: Error code mismatches between documentation and the real world. In Proc. 9th PASTE, pages 73–80, 2010.
 
 - \[28\] A. Sinha, A. M. Paradkar, P. Kumanan, and B. Boguraev. A linguistic analysis engine for natural language use case description and its application to dependability analysis in industrial use cases. In Proc. DSN, pages 327–336, 2009.
 

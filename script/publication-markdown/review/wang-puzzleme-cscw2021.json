@@ -4,7 +4,7 @@
   "publication_id": "puzzleme_leveraging_peer_assessment_for_in_class_programming_exercises_2021",
   "pdf_sha256": "3809eb0010b1aa38b50e60c2afeff6d9fafb261c07f712b6742d94401d0b737b",
   "markdown": "publications/wang-puzzleme-cscw2021.md",
-  "markdown_sha256": "2fe6af7b740d653ef900c9dee152f64f347b9d520a672cb34fbd1e4e629b164c",
+  "markdown_sha256": "027ba0c327d350ac5e64144e8482ac52ff629ddc5b57d9acc7a0d27473e0f8db",
   "pages": 24,
   "blocks": [
     {
@@ -1659,6 +1659,11 @@
     "line_wrap_hyphens_retained": 6,
     "script_runs_positioned": 9
   },
+  "cleanup": {
+    "references_separated": 16,
+    "reference_fragments_joined": 2
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-puzzleme-cscw2021.json.gz",
   "source_tags_sha256": "e67ebbc77bd042ec6708afcc0a96221d955d8894d767c3f093f5a66620509158"

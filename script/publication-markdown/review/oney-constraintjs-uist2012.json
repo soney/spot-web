@@ -4,7 +4,7 @@
   "publication_id": "constraintjs_programming_interactive_behaviors_for_the_web_by_integrating_constraints_and_states_2012",
   "pdf_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
   "markdown": "publications/oney-constraintjs-uist2012.md",
-  "markdown_sha256": "853c936be4d3e9623823f157d3240d6a06f1c1aae0584cfe78d802b12f923b94",
+  "markdown_sha256": "08f58d558de1fa307e1e63d433c1d391696a51a8b1fea84ba68564fa2f0f0b63",
   "pages": 10,
   "blocks": [
     {
@@ -605,11 +605,11 @@
     },
     {
       "node": "349:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         5
       ],
-      "characters": 40
+      "characters": 47
     },
     {
       "node": "350:0",
@@ -685,11 +685,11 @@
     },
     {
       "node": "378:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         5
       ],
-      "characters": 157
+      "characters": 230
     },
     {
       "node": "379:0",
@@ -717,11 +717,11 @@
     },
     {
       "node": "400:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         5
       ],
-      "characters": 78
+      "characters": 89
     },
     {
       "node": "401:0",
@@ -749,11 +749,11 @@
     },
     {
       "node": "405:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         6
       ],
-      "characters": 32
+      "characters": 40
     },
     {
       "node": "406:0",
@@ -974,19 +974,19 @@
     },
     {
       "node": "442:0",
-      "role": "P",
+      "role": "Code",
+      "pages": [
+        7
+      ],
+      "characters": 114
+    },
+    {
+      "node": "443:0",
+      "role": "Code",
       "pages": [
         7
       ],
       "characters": 126
-    },
-    {
-      "node": "443:0",
-      "role": "P",
-      "pages": [
-        7
-      ],
-      "characters": 101
     },
     {
       "node": "444:0",
@@ -1018,7 +1018,7 @@
       "pages": [
         7
       ],
-      "characters": 173
+      "characters": 138
     },
     {
       "node": "448:0",
@@ -1078,19 +1078,19 @@
     },
     {
       "node": "455:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         7
       ],
-      "characters": 151
+      "characters": 203
     },
     {
       "node": "456:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         7
       ],
-      "characters": 117
+      "characters": 126
     },
     {
       "node": "457:0",
@@ -1110,19 +1110,19 @@
     },
     {
       "node": "460:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 117
+      "characters": 144
     },
     {
       "node": "461:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 140
+      "characters": 168
     },
     {
       "node": "462:0",
@@ -1150,11 +1150,11 @@
     },
     {
       "node": "465:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 27
+      "characters": 35
     },
     {
       "node": "466:0",
@@ -1166,11 +1166,11 @@
     },
     {
       "node": "467:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 51
+      "characters": 57
     },
     {
       "node": "468:0",
@@ -1181,28 +1181,36 @@
       "characters": 48
     },
     {
-      "node": "joined-469:0",
+      "node": "469:0",
+      "role": "Code",
+      "pages": [
+        8
+      ],
+      "characters": 64
+    },
+    {
+      "node": "470:0",
       "role": "P",
       "pages": [
         8
       ],
-      "characters": 510
+      "characters": 451
     },
     {
       "node": "471:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 151
+      "characters": 178
     },
     {
       "node": "472:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 65
+      "characters": 98
     },
     {
       "node": "473:0",
@@ -1262,11 +1270,11 @@
     },
     {
       "node": "481:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         8
       ],
-      "characters": 501
+      "characters": 625
     },
     {
       "node": "482:0",
@@ -1487,12 +1495,12 @@
       "node": "171:0",
       "page": 1,
       "bbox": [
-        52.813819885253906,
-        165.6636962890625,
-        294.0638122558594,
-        333.4136962890625
+        52.79999923706055,
+        165.6999969482422,
+        294.0,
+        328.0
       ],
-      "sha256": "81fdd17efb8359f1edcb5662657803b27f2ea34cad726d5c82b5984daeb6d63d",
+      "sha256": "36ca29cdbeb1c20d56c29c08a77e025bf3d1af4accff0f0f90b1615dd6570a80",
       "kind": "figure",
       "alt": "Figure 1: The code on the right produces the interface on the left. Here, asynchronous calls are made to the Facebook API using the fb_request function to fetch a list of friends (line 1) and a profile picture for each friend (lines 2—5). These values are placed into the friends and pics constraint variables respectively. Lines 9—21 declare a template that depends on these variables. As the list of friends is loading, friends.state will be pending, so the message “Loading friends…” is displayed (line 10). After the list of friends has loaded (lines 12—20) the picture for each friend is displayed alongside their name. While the application is waiting for the Facebook API to return a picture URL for a friend, a loading image (loading.gif) is displayed (line 15). The code also correctly notifies the user of any errors (lines 11, 17)."
     },
@@ -1727,6 +1735,74 @@
       "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
     },
     {
+      "node": "349:0",
+      "pages": [
+        5
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 3.9994,
+      "relative_median_deviation": 0.0,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "378:0",
+      "pages": [
+        5
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 6,
+      "character_pitch": 3.9986,
+      "relative_median_deviation": 0.0001,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 1,
+      "inserted_leading_spaces": 65,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "400:0",
+      "pages": [
+        5
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 3,
+      "character_pitch": 3.9937,
+      "relative_median_deviation": 0.0008,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 3,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "405:0",
+      "pages": [
+        6
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 3.9941,
+      "relative_median_deviation": 0.0003,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 1,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
       "node": "409:0",
       "pages": [
         6
@@ -1812,6 +1888,40 @@
       "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
     },
     {
+      "node": "442:0",
+      "pages": [
+        7
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 4,
+      "character_pitch": 3.9941,
+      "relative_median_deviation": 0.0013,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 4,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "443:0",
+      "pages": [
+        7
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 4,
+      "character_pitch": 3.9937,
+      "relative_median_deviation": 0.0008,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 1,
+      "inserted_leading_spaces": 17,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
       "node": "445:0",
       "pages": [
         7
@@ -1880,6 +1990,176 @@
       "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
     },
     {
+      "node": "455:0",
+      "pages": [
+        7
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 6,
+      "character_pitch": 3.9946,
+      "relative_median_deviation": 0.001,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 1,
+      "inserted_leading_spaces": 47,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "456:0",
+      "pages": [
+        7
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 3,
+      "character_pitch": 3.9964,
+      "relative_median_deviation": 0.0006,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 2,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "460:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 5,
+      "character_pitch": 3.998,
+      "relative_median_deviation": 0.0002,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 5,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "461:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 5,
+      "character_pitch": 3.9977,
+      "relative_median_deviation": 0.0008,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 41,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "465:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 3.9989,
+      "relative_median_deviation": 0.0,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "467:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 3.9996,
+      "relative_median_deviation": 0.0,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "469:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 3.9969,
+      "relative_median_deviation": 0.0004,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "471:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 5,
+      "character_pitch": 3.9971,
+      "relative_median_deviation": 0.0005,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 23,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "472:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 3,
+      "character_pitch": 3.9986,
+      "relative_median_deviation": 0.0002,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 26,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "481:0",
+      "pages": [
+        8
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 18,
+      "character_pitch": 3.9978,
+      "relative_median_deviation": 0.0004,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 117,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
       "node": "491:0",
       "pages": [
         9
@@ -1899,12 +2179,13 @@
   ],
   "normalization": {
     "frontmatter_notices_grouped": 2,
-    "line_wrap_hyphens_removed": 272,
+    "line_wrap_hyphens_removed": 251,
     "line_wrap_hyphens_retained": 10,
-    "paragraph_fragments_joined": 1,
     "script_runs_positioned": 17,
     "reviewed_wrap_repairs": 2
   },
+  "cleanup": {},
+  "reviewed_edits": 20,
   "review_notes": [],
   "source_tags": "source-tags/oney-constraintjs-uist2012.json.gz",
   "source_tags_sha256": "f7eb7cd5821b39dd8a0850f737bb4ecb52ede4de4d15cd1763e223ccb2aff7f7"

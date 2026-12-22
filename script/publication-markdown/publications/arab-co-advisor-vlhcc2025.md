@@ -570,7 +570,7 @@ We are grateful to our participants for generously sharing their time and insigh
 
 - \[1\] G. L. Nelson, B. Xie, and A. J. Ko, “Comprehension first: evaluating a novel pedagogy and tutoring system for program tracing in cs1,” in Proceedings of the 2017 ACM conference on international computing education research, pp. 2–11, 2017.
 
-- \[2\] R. Lister, E. S. Adams, S. Fitzgerald, W. Fone, J. Hamer, M. Lindholm, R. McCartney, J. E. Mostrom,¨ K. Sanders, O. Seppal¨ a,¨ B. Simon, and L. Thomas, “A multi-national study of reading and tracing skills in novice programmers,” ACM SIGCSE Bulletin, vol. 36, no. 4, pp. 119– 150, 2004.
+- \[2\] R. Lister, E. S. Adams, S. Fitzgerald, W. Fone, J. Hamer, M. Lindholm, R. McCartney, J. E. Moström, K. Sanders, O. Seppälä, B. Simon, and L. Thomas, “A multi-national study of reading and tracing skills in novice programmers,” ACM SIGCSE Bulletin, vol. 36, no. 4, pp. 119– 150, 2004.
 
 - \[3\] A. J. Ko, B. A. Myers, and H. H. Aung, “Six learning barriers in end-user programming systems,” in 2004 IEEE Symposium on Visual Languages- Human Centric Computing, pp. 199–206, IEEE, 2004.
 
@@ -596,7 +596,9 @@ We are grateful to our participants for generously sharing their time and insigh
 
 - \[14\] M. Arab, J. T. Liang, V. Hong, and T. D. LaToza, “How developers choose debugging strategies for challenging web application defects,” 2025.
 
-- \[15\] A. J. Ko, R. Abraham, L. Beckwith, A. Blackwell, M. Burnett, M. Erwig, C. Scaffidi, J. Lawrance, H. Lieberman, B. Myers, M. B. Rosson, G. Rothermel, M. Shaw, and S. Wiedenbeck, “The state of the art in end-user software engineering,” ACM Computing Surveys (CSUR), vol. 43, no. 3, pp. 1–44, 2011. \[16\] K. Falkner, R. Vivian, and N. J. Falkner, “Identifying computer science self-regulated learning strategies,” in Proceedings of the 2014 conference on Innovation &amp; technology in computer science education, pp. 291– 296, 2014.
+- \[15\] A. J. Ko, R. Abraham, L. Beckwith, A. Blackwell, M. Burnett, M. Erwig, C. Scaffidi, J. Lawrance, H. Lieberman, B. Myers, M. B. Rosson, G. Rothermel, M. Shaw, and S. Wiedenbeck, “The state of the art in end-user software engineering,” ACM Computing Surveys (CSUR), vol. 43, no. 3, pp. 1–44, 2011.
+
+- \[16\] K. Falkner, R. Vivian, and N. J. Falkner, “Identifying computer science self-regulated learning strategies,” in Proceedings of the 2014 conference on Innovation &amp; technology in computer science education, pp. 291– 296, 2014.
 
 - \[17\] D. Loksa and A. J. Ko, “The role of self-regulation in programming problem solving process and success,” in Proceedings of the 2016 ACM conference on international computing education research, pp. 83–91, 2016.
 
@@ -614,7 +616,7 @@ We are grateful to our participants for generously sharing their time and insigh
 
 - \[24\] M. Arab, J. Liang, Y. Yoo, A. J. Ko, and T. D. LaToza, “Howtoo: A platform for sharing, finding, and using programming strategies,” in 2021 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC), pp. 1–9, IEEE, 2021.
 
-- \[25\] M. Bohme,¨ E. O. Soremekun, S. Chattopadhyay, E. Ugherughe, and A. Zeller, “Where is the bug and how is it fixed? an experiment with practitioners,” in Proceedings of the 2017 11th joint meeting on foundations of software engineering, pp. 117–128, 2017.
+- \[25\] M. Böhme, E. O. Soremekun, S. Chattopadhyay, E. Ugherughe, and A. Zeller, “Where is the bug and how is it fixed? an experiment with practitioners,” in Proceedings of the 2017 11th joint meeting on foundations of software engineering, pp. 117–128, 2017.
 
 - \[26\] M. P. Robillard, W. Coelho, and G. C. Murphy, “How effective developers investigate source code: An exploratory study,” IEEE Transactions on software engineering, vol. 30, no. 12, pp. 889–903, 2004.
 
@@ -650,11 +652,9 @@ We are grateful to our participants for generously sharing their time and insigh
 
 - \[42\] Y. Choi, T.-J. K. P. Monserrat, J. Park, H. Shin, N. Lee, and J. Kim, “Protochat: Supporting the conversation design process with crowd feedback,” Proceedings of the ACM on Human-Computer Interaction, vol. 4, no. CSCW3, pp. 1–27, 2021.
 
-- \[43\] J. Cranshaw, E. Elwany, T. Newman, R. Kocielnik, B. Yu, S. Soni, J. Teevan, and A. Monroy-Hernandez,´ “Calendar. help: Designing a workflow-
-
 <a id="page-12"></a>
 
-based scheduling agent with humans in the loop,” in Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems, pp. 2382–2393, 2017.
+- \[43\] J. Cranshaw, E. Elwany, T. Newman, R. Kocielnik, B. Yu, S. Soni, J. Teevan, and A. Monroy-Hernández, “Calendar. help: Designing a workflow-based scheduling agent with humans in the loop,” in Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems, pp. 2382–2393, 2017.
 
 - \[44\] S. K. Dam, C. S. Hong, Y. Qiao, and C. Zhang, “A complete survey on llm-based ai chatbots,” arXiv preprint arXiv:2406.16937, 2024.
 

@@ -460,7 +460,7 @@ We conducted mixed-methods qualitative research to understand the experiences of
 
 - \[1\] J. Brains, “The state of developer ecosystem 2021,” 2021. \[Online\]. Available: https://www.jetbrains.com/lp/devecosystem- 2021/miscellaneous/
 
-- \[2\] H. Heitkotter,¨ S. Hanschke, and T. A. Majchrzak, “Evaluating cross-platform development approaches for mobile applications,” in International Conference on Web Information Systems and Technologies. Springer, 2012, pp. 120–138.
+- \[2\] H. Heitkötter, S. Hanschke, and T. A. Majchrzak, “Evaluating cross-platform development approaches for mobile applications,” in International Conference on Web Information Systems and Technologies. Springer, 2012, pp. 120–138.
 
 - \[3\] Google, Flutter, Google, Mountain View, CA, 2022. \[Online\]. Available: https://flutter.dev/
 
@@ -552,7 +552,9 @@ We conducted mixed-methods qualitative research to understand the experiences of
 
 - \[46\] Apple, Accessibility - Vision - Apple, NV Access, 2022. \[Online\]. Available: https://www.apple.com/accessibility/vision/
 
-- \[47\] J. Salda˜ Sage, 2015.na, The coding manual for qualitative researchers. \[48\] O. J. Foundation, Dojo, Open JS Foundation, 2022. \[Online\]. Available: https://dojo.io/
+- \[47\] J. Saldaña, The coding manual for qualitative researchers. Sage, 2015.
+
+- \[48\] O. J. Foundation, Dojo, Open JS Foundation, 2022. \[Online\]. Available: https://dojo.io/
 
 - \[49\] B. C. Team, Bootstrap, 2022. \[Online\]. Available: https://getbootstrap.com/
 

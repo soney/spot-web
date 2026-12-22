@@ -1,6 +1,6 @@
 # Publication Markdown drafts
 
-Local Markdown versions of all 74 publication PDFs (1,028 source pages), created on September 14 and reviewed again on October 5, 2026. These are full-text conversions with 420 local figure/equation images, 128 tables and 578 source code elements. The Markdown conversion does not change the PDFs.
+Local Markdown versions of all 74 publication PDFs (1,028 source pages), created on September 14 and reviewed again on October 5 and December 21, 2026. These are full-text conversions with 420 local figure/equation images, 128 tables and 578 source code elements (598 counting listings that the PDF tags call paragraphs). The Markdown conversion does not change the PDFs.
 
 Open any publication below in a GitHub-flavored Markdown reader that supports inline HTML. Each document links to its source PDF; figures are local PNG files in `figures/`. The files have no website frontmatter, and this entire directory is inside `script/`, which Jekyll already excludes.
 
@@ -44,6 +44,17 @@ The September review-evidence files remain historical snapshots. `verification.j
 The subsequent [native reading-order repairs](../pdf-accessibility-review/2026-10-05/reading-order/repairs/README.md) address all 141 recorded examples and additional confirmed issues. These conversions were regenerated from the repaired native order. An independent nine-document review checks the rebuilt Notebook table, Python example, CMU notes, Inclusive code, MIT transcriptions, CFlow reference 54 and ParamMacros list/footnote repairs. Coverage and rendering checks establish preservation; selected semantic checks do not constitute exhaustive proofreading or accessibility certification.
 
 The later [PDF/UA phase](../pdf-accessibility-review/2026-10-05/pdfua/summary.json) resolved the four code-spacing flags above, classified pagination artifacts and supplied ordered-list numbering attributes. Current archives and downloads match those PDF hashes. Seventy-three PDFs pass the automated PDF/UA-1 profile. On October 5, 2026, the user accepted Myers 2013 as the one font/PDF-UA exception to preserve appearance; its PDF remains unchanged without a font candidate or conformance declaration. Three [fresh Firefox reader-interface samples](../pdf-accessibility-review/2026-10-05/pdfua/at/README.md) check current PDF table and reading-order behavior. Earlier reading-order and September reports remain historical records of their specified file versions.
+
+## December cleanup
+
+An audit of all 74 published files found places where the PDF tags group or order content wrongly. Two mechanisms correct them on every conversion:
+
+- `cleanup.py` holds the general rules. It gives each numbered reference its own list item, rejoins references and paragraphs cut at page or column breaks, removes empty bullets, puts citation links on the citation numbers instead of the sentence around them, and orders the anchors of blank pages. These rules move boundaries; they do not add, drop or reorder words.
+- `reviewed-edits.json` holds corrections read from the rendered page of one paper: displaced subscripts and small capitals, captions missing from the tags, headings that took in body text, author-name accents, and listings tagged as paragraphs. Each record names its PDF hash, page and reason, and must match exactly once or the conversion stops.
+
+`reviewed-crops.json` now holds 22 crops. A record can also `rotate` a figure that is printed sideways, or `remove_text` that the PDF prints over a figure; the second changes only the image, never the PDF. Image filenames did not change. Publisher links now come from `_data/publications.yaml`, so a DOI added after a PDF was archived still appears.
+
+Four site titles differ from the title printed in the PDF (VRCopilot, the hybrid crowd-machine workflow, Recreational Athletes and Playbook). The Markdown keeps the printed title.
 
 ## Publications
 
@@ -130,7 +141,8 @@ The later [PDF/UA phase](../pdf-accessibility-review/2026-10-05/pdfua/summary.js
 - `figures/`: source crops with descriptions in the Markdown.
 - `source-tags/`: compressed, hash-bound source tag trees and metadata.
 - `review/`, `manifest.json` and `verification.json`: per-file provenance and checks.
-- `reviewed-*.json`: source-checked transcription, layout and word-wrap decisions.
+- `cleanup.py`: general repairs applied to every document after conversion.
+- `reviewed-*.json`: source-checked transcription, layout, word-wrap, crop and text corrections.
 
 To regenerate the drafts from the archived tags and the matching PDFs in this repository, install the versions in `requirements.txt` in a Python environment and run:
 

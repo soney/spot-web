@@ -693,11 +693,9 @@ Based on what we observed in our study and extending the framework developed by 
 
 - Pair Authoring: The pair authoring style is extended from the scribe strategy from Posner’s framework where one team member completed the majority of the implementation while the other contributed ideas, engaged in discussions and reviewed the results. We chose the term pair authoring because it is as analogous to the collaboration style in pair programming where one person writes the code and the other reviews the code. This is different from pair programming where two programmers frequently switch roles: here, the individuals engaged in pair authoring stick to their roles from the beginning to the end.
 
-- Divide and Conquer: The divide and conquer style is a combination of the separate writers strategy and joint writing strategy from Posner’s framework. Here, participants divided the
-
 <a id="page-17"></a>
 
-task into subgoals and explored the subgoals independently. We observed two types of divide and conquer strategies — (1) dividing datasets, where participants split the dataset into half and explore in parallel using the same technique, (2) dividing tasks, where participants split the task and work on different parts in parallel.
+- Divide and Conquer: The divide and conquer style is a combination of the separate writers strategy and joint writing strategy from Posner’s framework. Here, participants divided the task into subgoals and explored the subgoals independently. We observed two types of divide and conquer strategies — (1) dividing datasets, where participants split the dataset into half and explore in parallel using the same technique, (2) dividing tasks, where participants split the task and work on different parts in parallel.
 
 - Competitive Authoring: We proposed this collaboration style based on our observation of team members going through an idea together and competitively implementing it. It is different from divide and conquer that team members wrote the code for the same purpose and reached the consensus to use the code by whoever finished first. There is no equivalent strategy in Posner’s framework.
 
@@ -973,7 +971,9 @@ We thank John Penington for his work creating a proof of concept implementation 
 
 - \[3\] Andrew Begel. 2008. Effecting Change: Coordination in Large-scale Software Development. In Proceedings of the 2008 International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE ’08). ACM, New York, NY, USA, 17–20. [https://doi.org/10.1145/1370114.1370119](<https://doi.org/10.1145/1370114.1370119>)
 
-- \[4\] Jeremy Birnholtz, Stephanie Steinhardt, and Antonella Pavese. 2013. Write Here, Write Now!: An Experimental Study of Group Maintenance in Collaborative Writing. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ’13). ACM, New York, NY, USA, 961–970. [https://doi.org/10.1145/2470654.2466123](<https://doi.org/10.1145/2470654.2466123>) \[5\] Netflix Technology Blog. 2018. Beyond Interactive: Notebook Innovation at Netflix. [https://medium.com/](<https://medium.com/netflix-techblog/notebook-innovation-591ee3221233>) [netflix-techblog/notebook-innovation-591ee3221233](<https://medium.com/netflix-techblog/notebook-innovation-591ee3221233>)
+- \[4\] Jeremy Birnholtz, Stephanie Steinhardt, and Antonella Pavese. 2013. Write Here, Write Now!: An Experimental Study of Group Maintenance in Collaborative Writing. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ’13). ACM, New York, NY, USA, 961–970. [https://doi.org/10.1145/2470654.2466123](<https://doi.org/10.1145/2470654.2466123>)
+
+- \[5\] Netflix Technology Blog. 2018. Beyond Interactive: Notebook Innovation at Netflix. [https://medium.com/](<https://medium.com/netflix-techblog/notebook-innovation-591ee3221233>) [netflix-techblog/notebook-innovation-591ee3221233](<https://medium.com/netflix-techblog/notebook-innovation-591ee3221233>)
 
 - \[6\] Sallyann Bryant, Pablo Romero, and Benedict du Boulay. 2008. Pair programming and the mysterious role of the navigator. International Journal of Human-Computer Studies 66, 7 (2008), 519 – 529. [https://doi.org/10.1016/j.ijhcs.](<https://doi.org/10.1016/j.ijhcs.2007.03.005>) [2007.03.005](<https://doi.org/10.1016/j.ijhcs.2007.03.005>) Collaborative and social aspects of software development.
 
@@ -1017,7 +1017,9 @@ We thank John Penington for his work creating a proof of concept implementation 
 
 - \[25\] Carl Gutwin and Saul Greenberg. 1998. Effects of Awareness Support on Groupware Usability. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ’98). ACM Press/Addison-Wesley Publishing Co., New York, NY, USA, 511–518. [https://doi.org/10.1145/274644.274713](<https://doi.org/10.1145/274644.274713>)
 
-- \[26\] Carl Gutwin and Saul Greenberg. 2002. A Descriptive Framework of Workspace Awareness for Real-Time Groupware. Computer Supported Cooperative Work (CSCW) 11, 3 (01 Sep 2002), 411–446. [https://doi.org/10.1023/A:1021271517844](<https://doi.org/10.1023/A:1021271517844>) \[27\] Caroline Haythornthwaite. 2005. Introduction: Computer-Mediated Collaborative Practices. 10, 4 (2005). [https:](<https://doi.org/10.1111/j.1083-6101.2005.tb00274.x>) [//doi.org/10.1111/j.1083-6101.2005.tb00274.x](<https://doi.org/10.1111/j.1083-6101.2005.tb00274.x>)
+- \[26\] Carl Gutwin and Saul Greenberg. 2002. A Descriptive Framework of Workspace Awareness for Real-Time Groupware. Computer Supported Cooperative Work (CSCW) 11, 3 (01 Sep 2002), 411–446. [https://doi.org/10.1023/A:1021271517844](<https://doi.org/10.1023/A:1021271517844>)
+
+- \[27\] Caroline Haythornthwaite. 2005. Introduction: Computer-Mediated Collaborative Practices. 10, 4 (2005). [https:](<https://doi.org/10.1111/j.1083-6101.2005.tb00274.x>) [//doi.org/10.1111/j.1083-6101.2005.tb00274.x](<https://doi.org/10.1111/j.1083-6101.2005.tb00274.x>)
 
 - \[28\] Andrew Head, Fred Hohman, Titus Barik, Steven M. Drucker, and Robert DeLine. 2019. Managing Messes in Computational Notebooks. In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems (CHI ’19). ACM, New York, NY, USA, Article 270, 12 pages. [https://doi.org/10.1145/3290605.3300500](<https://doi.org/10.1145/3290605.3300500>)
 
@@ -1027,7 +1029,9 @@ We thank John Penington for his work creating a proof of concept implementation 
 
 - \[31\] Petra Isenberg, Niklas Elmqvist, Jean Scholtz, Daniel Cernea, Kwan-Liu Ma, and Hans Hagen. 2011. Collaborative visualization: Definition, challenges, and research agenda. Information Visualization 10, 4 (2011), 310–326. [https:](<https://doi.org/10.1177/1473871611412817>) [//doi.org/10.1177/1473871611412817](<https://doi.org/10.1177/1473871611412817>) arXiv:[https://doi.org/10.1177/1473871611412817](<http://arxiv.org/abs/https://doi.org/10.1177/1473871611412817>)
 
-- \[32\] Project Jupyter. 2015. Project Jupyter: Computational Narratives as the Engine of Collaborative Data Science. [https://](<https://blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58>) [blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58](<https://blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58>) \[33\] Project Jupyter. 2018. Jupyter receives the ACM Software System Award. [https://blog.jupyter.org/](<https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2>) [jupyter-receives-the-acm-software-system-award-d433b0dfe3a2](<https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2>)
+- \[32\] Project Jupyter. 2015. Project Jupyter: Computational Narratives as the Engine of Collaborative Data Science. [https://](<https://blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58>) [blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58](<https://blog.jupyter.org/project-jupyter-computational-narratives-as-the-engine-of-collaborative-data-science-2b5fb94c3c58>)
+
+- \[33\] Project Jupyter. 2018. Jupyter receives the ACM Software System Award. [https://blog.jupyter.org/](<https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2>) [jupyter-receives-the-acm-software-system-award-d433b0dfe3a2](<https://blog.jupyter.org/jupyter-receives-the-acm-software-system-award-d433b0dfe3a2>)
 
 - \[34\] Sean Kandel, Andreas Paepcke, Joseph M. Hellerstein, and Jeffrey Heer. 2012. Enterprise Data Analysis and Visualization: An Interview Study. 18 (2012), 2917–2926. [https://doi.org/10.1109/TVCG.2012.219](<https://doi.org/10.1109/TVCG.2012.219>)
 

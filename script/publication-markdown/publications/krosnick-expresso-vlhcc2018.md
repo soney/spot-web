@@ -6,9 +6,9 @@
 
 [Source PDF](https://from.so/assets/pdfs/krosnick-expresso-vlhcc2018.pdf) · [Publisher page](https://doi.org/10.1109/vlhcc.2018.8506516)
 
-Rebecca Krosnick<sup>1</sup>, Sang Won Lee<sup>1</sup>, Walter S. Lasecki , Steve Oney 1,2 2,1
+Rebecca Krosnick<sup>1</sup>, Sang Won Lee<sup>1</sup>, Walter S. Lasecki<sup>1,2</sup>, Steve Oney<sup>2,1</sup>
 
-<sup>1</sup>Computer Science &amp; Engineering, 2School of Information
+<sup>1</sup>Computer Science &amp; Engineering, <sup>2</sup>School of Information
 
 University of Michigan \| Ann Arbor, MI USA
 
@@ -120,7 +120,7 @@ User-created keyframes specify the required UI layout at particular viewport siz
 
 <a id="page-5"></a>
 
-We infer element property behavior over the range between two adjacent keyframes. By default, we infer a linear interpolation behavior between two adjacent keyframes. For example, in Fig. 1, the laptop has an x-position of x<sub>2</sub> = 550 pixels in keyframe k<sub>2</sub> of viewport width w<sub>2</sub> = 1000 pixels, and an x- position of x<sub>3</sub> = 650 pixels in keyframe k<sub>3</sub> of viewport width w<sub>3</sub> = 1200 pixels. Expresso infers a linear interpolation rule (x = mw + b) for the laptop x-position for viewport widths w ∈ \[w<sub>2</sub>, w<sub>3</sub>\]. The slope m and constant b are calculated based on the (w<sub>2</sub>, x<sub>2</sub>) and (w<sub>3</sub>, x<sub>3</sub>) data points provided. Expresso currently only infers linear rules, but other rules, such as higher-order polynomial rules, could be applied under this approach, as we discuss in the Scope section below.
+We infer element property behavior over the range between two adjacent keyframes. By default, we infer a linear interpolation behavior between two adjacent keyframes. For example, in Fig. 1, the laptop has an x-position of x<sub>2</sub> = 550 pixels in keyframe k<sub>2</sub> of viewport width w<sub>2</sub> = 1000 pixels, and an x-position of x<sub>3</sub> = 650 pixels in keyframe k<sub>3</sub> of viewport width w<sub>3</sub> = 1200 pixels. Expresso infers a linear interpolation rule (x = mw + b) for the laptop x-position for viewport widths w ∈ \[w<sub>2</sub>, w<sub>3</sub>\]. The slope m and constant b are calculated based on the (w<sub>2</sub>, x<sub>2</sub>) and (w<sub>3</sub>, x<sub>3</sub>) data points provided. Expresso currently only infers linear rules, but other rules, such as higher-order polynomial rules, could be applied under this approach, as we discuss in the Scope section below.
 
 ![Three graphs compare transition rules between the Left keyframe (magenta) and Current keyframe (turquoise), with viewport width on the horizontal axis and property value on the vertical axis. The left graph has a magenta-to-turquoise gradient selector and a rising straight line connecting the two solid keyframe points: values interpolate smoothly. The middle graph has a solid magenta selector: a horizontal magenta line continues the value from the Left point up to an open circle at the Current viewport width, where the higher solid Current point causes a jump. The right graph has a solid turquoise selector: a horizontal turquoise line extends backward from the Current point to an open circle at the Left viewport width, immediately above the lower solid Left point. Dashed horizontal lines show the continued behavior outside the interval. Thus the gradient interpolates, solid magenta continues the behavior from smaller widths, and solid turquoise continues the behavior from larger widths.](../figures/krosnick-expresso-vlhcc2018/figure-003-p005.png)
 
@@ -138,7 +138,7 @@ As a way of specifying the discontinuity, the Expresso user interface allows the
 
 These three behaviors are illustrated in Fig. 3<sup>1</sup>. In this paper, we refer to the first transition type (linear interpolation) as being a “smooth” transition and the second two transition types as being “jump” transitions. For example, the laptop in Fig. 1 should jump in y-position between keyframe k<sub>1</sub> (of width w<sub>1</sub> = 990 pixels) and keyframe k<sub>2</sub> (of width w<sub>2</sub> = 1000 pixels), as there is a major layout rearrangement between these two keyframes. Thus, the user uses the transition rules menu to specify that for range r<sub>1</sub><sub>,</sub><sub>2</sub>, the laptop y-position should be that of an adjacent viewport range. In this case they choose for the laptop y-position in r<sub>1</sub><sub>,</sub><sub>2</sub> to be that of narrower viewports (i.e., range r<sub>0</sub><sub>,</sub><sub>1</sub>), where the laptop is at the bottom of the page. This is indicated in the figure as the magenta jump transition, and this viewport range between 990 and 1000 pixels is contained in the region labeled “laptop is centered in viewport”.
 
-> <sup>1</sup>If the continued behavior from range r<sub>i</sub><sub>−</sub><sub>1</sub> is chosen for r , but there ,i i,i+1 is already a discontinuity between r<sub>i</sub><sub>−</sub><sub>1</sub><sub>,i</sub> and k<sub>i</sub>, then the behavior for range r<sub>i,i</sub><sub>+1</sub> will just be the constant value specified at keyframe k<sub>i</sub>.
+> <sup>1</sup>If the continued behavior from range r<sub>i−1,i</sub> is chosen for r<sub>i,i+1</sub>, but there is already a discontinuity between r<sub>i−1,i</sub> and k<sub>i</sub>, then the behavior for range r<sub>i,i+1</sub> will just be the constant value specified at keyframe k<sub>i</sub>.
 
 ### E. Rule Representation
 

@@ -4,7 +4,7 @@
   "publication_id": "vizcode_a_practical_real_time_tool_for_in_class_computer_programming_tutoring_2024",
   "pdf_sha256": "f4d043eb0719f578b2d343ee7f75e18cb299193e576ed472678a836faecdb291",
   "markdown": "publications/yang-vizcode-lsdemos2024.md",
-  "markdown_sha256": "6b41ae108fda4fc476aee56eb6d6dd5b59c36bb88f6152fe447e18e6c709dd3e",
+  "markdown_sha256": "251f8edbe63adca8967af4dbb7921b845898d9e4fc3931ea4bc97abbfc478983",
   "pages": 3,
   "blocks": [
     {
@@ -448,6 +448,10 @@
     "line_wrap_hyphens_retained": 2,
     "script_runs_positioned": 2
   },
+  "cleanup": {
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/yang-vizcode-lsdemos2024.json.gz",
   "source_tags_sha256": "0ef46a97099260d9140f33154dca91b6bbb76ed2ceef1b2204a91957715060d3"

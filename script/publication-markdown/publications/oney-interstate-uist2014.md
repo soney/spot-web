@@ -302,7 +302,7 @@ proto_1.prototypes = proto_2
 proto_(N-1).prototypes = proto_N
 ```
 
-We then measured the latency between changing protoN and the runtime updating its DOM output for obj. In the second test, we measured the same latency for an object with N prototypes, as in: obj.prototypes = \[proto , 1 …, proto \]. In the third test, we created an object with N N copies and measured the time it took for a change to affect the runtime’s DOM output for every copy.
+We then measured the latency between changing proto<sub>N</sub> and the runtime updating its DOM output for obj. In the second test, we measured the same latency for an object with N prototypes, as in: obj.prototypes = \[proto<sub>1</sub>, …, proto<sub>N</sub>\]. In the third test, we created an object with N copies and measured the time it took for a change to affect the runtime’s DOM output for every copy.
 
 <a id="page-9"></a>
 
@@ -382,9 +382,7 @@ Funding for this research comes from Adobe and from NSF grant IIS-1116724. Any o
 
 - 13. Hill, R.D. Supporting Concurrency, Communication, and Synchronization in Human-Computer Sassafras UIMS. Graphics 5, 3 (1987), 179–210.
 
-- 14. Hils, D.D. Visual languages and computing survey: Data flow visual programming languages. Journal of Visual Languages &amp;
-
-Computing 3, 1 (1992), 69–101.
+- 14. Hils, D.D. Visual languages and computing survey: Data flow visual programming languages. Journal of Visual Languages &amp; Computing 3, 1 (1992), 69–101.
 
 - 15. Hudson, S.E. and Mankoff, J. Extensible Input Handling in the subArctic Toolkit. CHI, (2005), 381–390.
 

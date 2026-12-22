@@ -4,7 +4,7 @@
   "publication_id": "understanding_the_challenges_and_needs_of_programmers_writing_web_automation_scripts_2021",
   "pdf_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
   "markdown": "publications/krosnick-understanding-challenges-needs-vlhcc2021.md",
-  "markdown_sha256": "49adab7689526fd8e4a419abe76c047198bbbd7776753c16a85ed276a8918471",
+  "markdown_sha256": "ced87aabe6e29e9a2da15cee9645071d7676b8c1f994419e6f2600ce31be8f66",
   "pages": 12,
   "blocks": [
     {
@@ -1474,6 +1474,11 @@
     "paragraph_fragments_joined": 2,
     "script_runs_positioned": 7
   },
+  "cleanup": {
+    "reference_fragments_joined": 2,
+    "sentence_links_narrowed": 17
+  },
+  "reviewed_edits": 4,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-understanding-challenges-needs-vlhcc2021.json.gz",
   "source_tags_sha256": "f38f4278611eb6ea7e881929858e1ac05f71387cc86905a0ced3742b9f641d71"

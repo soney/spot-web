@@ -4,7 +4,7 @@
   "publication_id": "a_hybrid_crowd_machine_workflow_for_program_synthesis_2020",
   "pdf_sha256": "2314b323f248936c1e2d6fe7db9ff69e50d2203a679749b737a9098f83a6b0db",
   "markdown": "publications/chen-hybrid-crowd-machine-workflow-vlhcc2020.md",
-  "markdown_sha256": "afc3563ccc35a0a0d042954f1a62fb3314dc063f5b6135a6ac491e6141e4adcb",
+  "markdown_sha256": "d099ee4cfb0ce93873d71fcde5221dae25816a67d0312e1a3f079ccee96b3614",
   "pages": 8,
   "blocks": [
     {
@@ -820,6 +820,11 @@
     "paragraph_fragments_joined": 6,
     "script_runs_positioned": 1
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "references_separated": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/chen-hybrid-crowd-machine-workflow-vlhcc2020.json.gz",
   "source_tags_sha256": "4996314876d54cfcd331ac0eb451f7ec2e82ac420544784082e6c29a46c88956"

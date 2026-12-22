@@ -4,7 +4,7 @@
   "publication_id": "understanding_accessibility_and_collaboration_in_programming_for_people_with_visual_impairments_2021",
   "pdf_sha256": "7765e40de31c1cb9ece60bd768413ed08cd73dc3a7e5a342effa738a73907bb8",
   "markdown": "publications/pandey-understanding-accessibility-collaboration-cscw2021.md",
-  "markdown_sha256": "15e6ed8dac841a3590a655b24d750c008e7b03e1ac1f9005cdc19a6e8cbcad43",
+  "markdown_sha256": "1d10cfaea3dbdc1d3efb311de29000ef1fff235235c336e5009dc24c20ddf595",
   "pages": 30,
   "blocks": [
     {
@@ -2192,6 +2192,11 @@
     "line_wrap_hyphens_retained": 10,
     "script_runs_positioned": 38
   },
+  "cleanup": {
+    "reference_fragments_joined": 4,
+    "sentence_links_narrowed": 118
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/pandey-understanding-accessibility-collaboration-cscw2021.json.gz",
   "source_tags_sha256": "4cbfe6ff6ae5d27a0f96d340f45861daf12de3feed95bfe379ad5ccdbdea8708"

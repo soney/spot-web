@@ -89,6 +89,7 @@ def main():
     archived = {path.name.removesuffix('.json.gz') for path in (HERE / 'source-tags').glob('*.json.gz')}
     drafts = {path.stem for path in (HERE / 'publications').glob('*.md')}
     assert reviewed and reviewed == archived == drafts, 'Draft, source archive and review inventories differ'
+    edits = json.loads((HERE / 'reviewed-edits.json').read_text())
     documents, results = [], []
     for review_file in review_files:
         document = json.loads(review_file.read_text())
@@ -127,11 +128,17 @@ def main():
                 text = node.get('actual') or node.get('alt') or node.get('text', '')
                 assert alternative_normalized(text) in accessible_text, (document['file'], 'missing alternative', node['id'])
         code_text = normalized('\n'.join(rendered.code))
-        code_nodes = [n for n in walk(source['tree']) if n.get('role') == 'Code']
+        reviewed_code = {r['node']: r for r in edits if r['pdf'] == document['file'] and r['kind'] == 'code_node'}
+        code_nodes = [n for n in walk(source['tree']) if n.get('role') == 'Code' or n.get('id') in reviewed_code]
+        prose_text = normalized(' '.join(rendered.text))
         for node in code_nodes:
             override = source.get('reviewed_overrides', {}).get(node['id'])
             text = override['text'] if override else node.get('actual') or node.get('text', '')
-            assert normalized(text) in code_text, (document['file'], 'code glyphs missing', node['id'])
+            for line in reviewed_code.get(node['id'], {}).get('prose_lines', []):
+                assert normalized(line) in prose_text, (document['file'], 'prose beside code missing', line)
+                text = text.replace(line, '\0')
+            for part in text.split('\0'):
+                assert normalized(part) in code_text, (document['file'], 'code glyphs missing', node['id'])
             if node.get('actual') and not override:
                 assert node['actual'].rstrip('\n') in '\n'.join(rendered.code), (document['file'], 'Code ActualText whitespace changed', node['id'])
         for asset in document['assets']:

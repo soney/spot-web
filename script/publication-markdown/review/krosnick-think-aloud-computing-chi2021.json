@@ -4,7 +4,7 @@
   "publication_id": "think_aloud_computing_supporting_rich_and_low_effort_knowledge_capture_2021",
   "pdf_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
   "markdown": "publications/krosnick-think-aloud-computing-chi2021.md",
-  "markdown_sha256": "53f5c2b67e68cad572b4c822e391c50e48d6831649e58c46c20fb2010f9c54ea",
+  "markdown_sha256": "8920175636134ce47db4741d8cf7726af2d02934e077709623e177926b641864",
   "pages": 13,
   "blocks": [
     {
@@ -1674,6 +1674,12 @@
     "reviewed_wrap_repairs": 2,
     "script_runs_positioned": 1
   },
+  "cleanup": {
+    "empty_list_items_removed": 1,
+    "reference_fragments_joined": 1,
+    "sentence_links_narrowed": 37
+  },
+  "reviewed_edits": 10,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-think-aloud-computing-chi2021.json.gz",
   "source_tags_sha256": "848d9d912712dda33e28c1faf62feeaf2f00ef4726a8adc1bfcc28817923ccd9"

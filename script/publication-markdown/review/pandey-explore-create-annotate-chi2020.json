@@ -4,7 +4,7 @@
   "publication_id": "explore_create_annotate_designing_digital_drawing_tools_with_visually_impaired_people_2020",
   "pdf_sha256": "b18316dcd1297682e5fc7820b3ff900a17449848ae9662bc89853b10aa67cad2",
   "markdown": "publications/pandey-explore-create-annotate-chi2020.md",
-  "markdown_sha256": "2cf02640277da4526127481a94ae4a1e32c6180334c69d1bbbc0011a596af491",
+  "markdown_sha256": "48aced6b13b62d500089b4b6b757c63628f529d790074f245b3700cf7a4512a1",
   "pages": 12,
   "blocks": [
     {
@@ -1698,11 +1698,16 @@
   "code_layout": [],
   "normalization": {
     "frontmatter_notices_grouped": 1,
-    "line_wrap_hyphens_removed": 166,
+    "line_wrap_hyphens_removed": 170,
     "line_wrap_hyphens_retained": 15,
     "script_runs_positioned": 14,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "reference_fragments_joined": 8,
+    "sentence_links_narrowed": 44
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/pandey-explore-create-annotate-chi2020.json.gz",
   "source_tags_sha256": "6be6a583b8ce1127f3298627b689f05767ae2c5b0832c558fea4e39468bedeb3"

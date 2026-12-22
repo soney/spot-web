@@ -30,8 +30,6 @@ Adobe Research
 
 San Francisco, CA 94103 joel.brandt@adobe.com
 
-
-
 > To appear in: ECSE 2013: evaluation methods for creativity support environments Workshop at CHI’13, April 28, 2013, Paris, France. Copyright © 2013 – Carnegie Mellon University
 
 ## ABSTRACT
@@ -98,76 +96,76 @@ Funding for this research comes in part from Adobe, in part from the Korea Found
 
 ## REFERENCES
 
-1. Berlage, T., “A Selective Undo Mechanism for Graphical User Interfaces Based on Command Objects.” ACM Transactions on Computer Human Interaction, 1994. 1(3): pp. 269-294.
+- 1. Berlage, T., “A Selective Undo Mechanism for Graphical User Interfaces Based on Command Objects.” ACM Transactions on Computer Human Interaction, 1994. 1(3): pp. 269-294.
 
-2. Brandt, J., et al., “Example-Centric Programming: Integrating Web Search into the Development Environment,” in CHI'2010: ACM Conference on Human Factors in Computing Systems, April, 2010. Atlanta, GA. pp. 513-522.
+- 2. Brandt, J., et al., “Example-Centric Programming: Integrating Web Search into the Development Environment,” in CHI'2010: ACM Conference on Human Factors in Computing Systems, April, 2010. Atlanta, GA. pp. 513-522.
 
-3. Brandt, J., et al., “Opportunistic Programming: Writing Code to Prototype, Ideate, and Discover.” IEEE Software, 2009. pp. 18-24.
+- 3. Brandt, J., et al., “Opportunistic Programming: Writing Code to Prototype, Ideate, and Discover.” IEEE Software, 2009. pp. 18-24.
 
-4. Buxton, B., Sketching User Experiences: Getting the Design Right and the Right Design. 2007, San Francisco, CA: Morgan Kaufmann.
+- 4. Buxton, B., Sketching User Experiences: Getting the Design Right and the Right Design. 2007, San Francisco, CA: Morgan Kaufmann.
 
-5. Cass, A.G. and Fern, C.S.T., “Modeling Dependencies for Cascading Selective Undo.,” in IFIP INTERACT 2005 Workshop on Integrating Software Engineering and Usability Engineering, 2005.
+- 5. Cass, A.G. and Fern, C.S.T., “Modeling Dependencies for Cascading Selective Undo.,” in IFIP INTERACT 2005 Workshop on Integrating Software Engineering and Usability Engineering, 2005.
 
-6. Cross, N., Design Thinking: Understanding How Designers Think and Work \[Paperback\]. 2011, Berg Publishers.
+- 6. Cross, N., Design Thinking: Understanding How Designers Think and Work \[Paperback\]. 2011, Berg Publishers.
 
-7. Cubitt, T., Undo-Tree.El Version 0.2 for Emacs. 2010. [http://www.dr-qubit.org/undo-tree/undo-tree-0.2.el](<http://www.dr-qubit.org/undo-tree/undo-tree-0.2.el>).
+- 7. Cubitt, T., Undo-Tree.El Version 0.2 for Emacs. 2010. [http://www.dr-qubit.org/undo-tree/undo-tree-0.2.el](<http://www.dr-qubit.org/undo-tree/undo-tree-0.2.el>).
 
 <a id="page-4"></a>
 
-8. Dow, S.P., et al., “Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self- Efficacy.” ACM Trans. Comput.-Hum. Interact., 2010. 17(4): pp. 1-24.
+- 8. Dow, S.P., et al., “Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self- Efficacy.” ACM Trans. Comput.-Hum. Interact., 2010. 17(4): pp. 1-24.
 
-9. Ellis, B., Stylos, J., and Myers, B. “The Factory Pattern in Api Design: A Usability Evaluation,” in International Conference on Software Engineering (ICSE'2007). 2007. Minneapolis, MN: pp. 302-312.
+- 9. Ellis, B., Stylos, J., and Myers, B. “The Factory Pattern in Api Design: A Usability Evaluation,” in International Conference on Software Engineering (ICSE'2007). 2007. Minneapolis, MN: pp. 302-312.
 
-10. Faulring, A., et al., “Agent-Assisted Task Management That Reduces Email Overload,” in International Conference on Intelligent User Interfaces: IUI'2010, February, 2010. Hong Kong, China. pp. 61–70.
+- 10. Faulring, A., et al., “Agent-Assisted Task Management That Reduces Email Overload,” in International Conference on Intelligent User Interfaces: IUI'2010, February, 2010. Hong Kong, China. pp. 61–70.
 
-11. Forlizzi, J., Zimmerman, J., and Stolterman, E. “From Design Research to Theory: Evidence of a Maturing Field,” in International Assoc. of Societies of Design Research Conference. 2009. Seoul, Korea: IASDR.
+- 11. Forlizzi, J., Zimmerman, J., and Stolterman, E. “From Design Research to Theory: Evidence of a Maturing Field,” in International Assoc. of Societies of Design Research Conference. 2009. Seoul, Korea: IASDR.
 
-12. Green, T.R.G., “Cognitive Dimensions of Notations,” in People and Computers V, A. Sutcliffe and L. Macaulay, Editors. 1989, Cambridge University Press. Cambridge.
+- 12. Green, T.R.G., “Cognitive Dimensions of Notations,” in People and Computers V, A. Sutcliffe and L. Macaulay, Editors. 1989, Cambridge University Press. Cambridge.
 
-13. Guilford, J.P., Intelligence, Creativity and Their Educational Implications. 1968, Robert R. Knapp.
+- 13. Guilford, J.P., Intelligence, Creativity and Their Educational Implications. 1968, Robert R. Knapp.
 
-14. Hoc, J.-M. and Nguyen-Xuan, A., “Language Semantics, Mental Models and Analogy,” in Psychology of Programming, J.-M. Hoc, et al., Editors. 1990, Academic Press. London. pp. 139-156.
+- 14. Hoc, J.-M. and Nguyen-Xuan, A., “Language Semantics, Mental Models and Analogy,” in Psychology of Programming, J.-M. Hoc, et al., Editors. 1990, Academic Press. London. pp. 139-156.
 
-15. Ko, A.J., et al., “The State of the Art in End-User Software Engineering.” ACM Computing Surveys, 2011. 43(3): pp. Article 21, 44 pages.
+- 15. Ko, A.J., et al., “The State of the Art in End-User Software Engineering.” ACM Computing Surveys, 2011. 43(3): pp. Article 21, 44 pages.
 
-16. Ko, A.J. and Myers, B.A. “Citrus: A Toolkit for Simplifying the Creation of Structured Editors for Code and Data,” in UIST'05: ACM Symposium on User Interface Software and Technology. 2005. Seattle, WA: pp. 3-12.
+- 16. Ko, A.J. and Myers, B.A. “Citrus: A Toolkit for Simplifying the Creation of Structured Editors for Code and Data,” in UIST'05: ACM Symposium on User Interface Software and Technology. 2005. Seattle, WA: pp. 3-12.
 
-17. Ko, A.J. and Myers, B.A., “Finding Causes of Program Output with the Java Whyline,” in CHI'2009: Human Factors in Computing Systems, April 4-9, 2009. Boston, MA. pp. 1569-1578.
+- 17. Ko, A.J. and Myers, B.A., “Finding Causes of Program Output with the Java Whyline,” in CHI'2009: Human Factors in Computing Systems, April 4-9, 2009. Boston, MA. pp. 1569-1578.
 
-18. Landay, J.A., Interactive Sketching for the Early Stages of User Interface Design. Ph.D. Thesis, Computer Science Department, Carnegie Mellon University, 1996, CMU-HCII-96-105.
+- 18. Landay, J.A., Interactive Sketching for the Early Stages of User Interface Design. Ph.D. Thesis, Computer Science Department, Carnegie Mellon University, 1996, CMU-HCII-96-105.
 
-19. LaToza, T.D. and Myers, B., “Developers Ask Reachability Questions,” in ICSE'2010: Proceedings of the International Conf. on Software Engineering, May 2- 8, 2010. Capetown, South Africa. pp. 185-194.
+- 19. LaToza, T.D. and Myers, B., “Developers Ask Reachability Questions,” in ICSE'2010: Proceedings of the International Conf. on Software Engineering, May 2- 8, 2010. Capetown, South Africa. pp. 185-194.
 
-20. LaToza, T.D. and Myers, B.A., “Visualizing Call Graphs,” in VL/HCC'2011: IEEE Symposium on Visual Languages and Human-Centric Computing, Sept. 18-22, 2011. Pittsburgh, PA. pp. 117-124.
+- 20. LaToza, T.D. and Myers, B.A., “Visualizing Call Graphs,” in VL/HCC'2011: IEEE Symposium on Visual Languages and Human-Centric Computing, Sept. 18-22, 2011. Pittsburgh, PA. pp. 117-124.
 
-21. McDaniel, R.G. and Myers, B.A. “Getting More out of Programming-by-Demonstration,” in Proceedings CHI'99: Human Factors in Computing Systems. 1999. Pittsburgh, PA: pp. 442-449.
+- 21. McDaniel, R.G. and Myers, B.A. “Getting More out of Programming-by-Demonstration,” in Proceedings CHI'99: Human Factors in Computing Systems. 1999. Pittsburgh, PA: pp. 442-449.
 
-22. Myers, B.A. “Creating Dynamic Interaction Techniques by Demonstration,” in CHI+GI'87: Human Factors in Computing Systems. 1987. Toronto, Ont., Canada: pp. 271-278.
+- 22. Myers, B.A. “Creating Dynamic Interaction Techniques by Demonstration,” in CHI+GI'87: Human Factors in Computing Systems. 1987. Toronto, Ont., Canada: pp. 271-278.
 
-23. Myers, B.A. and Kosbie, D., “Reusable Hierarchical Command Objects,” in CHI'96: Human Factors in Computing Systems, April 14-18, 1996. Vancouver, BC, Canada. pp. 260-267.
+- 23. Myers, B.A. and Kosbie, D., “Reusable Hierarchical Command Objects,” in CHI'96: Human Factors in Computing Systems, April 14-18, 1996. Vancouver, BC, Canada. pp. 260-267.
 
-24. Myers, B.A., Pane, J.F., and Ko, A., “Natural Programming Languages and Environments.” Communications of the ACM, 2004. 47(9): pp. 47-52.
+- 24. Myers, B.A., Pane, J.F., and Ko, A., “Natural Programming Languages and Environments.” Communications of the ACM, 2004. 47(9): pp. 47-52.
 
-25. Myers, B.A., et al., “How Designers Design and Program Interactive Behaviors,” in 2008 IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC'08, Sept 15-18, 2008. Herrsching am Ammersee, Germany. pp. 185-188.
+- 25. Myers, B.A., et al., “How Designers Design and Program Interactive Behaviors,” in 2008 IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC'08, Sept 15-18, 2008. Herrsching am Ammersee, Germany. pp. 185-188.
 
-26. Oney, S., Myers, B., and Zimmerman, J. “Visions for Euclase: Ideas for Supporting Creativity through Better Prototyping of Behaviors,” in ACM CHI 2009 Workshop on Computational Creativity Support. 2009. Boston, MA:
+- 26. Oney, S., Myers, B., and Zimmerman, J. “Visions for Euclase: Ideas for Supporting Creativity through Better Prototyping of Behaviors,” in ACM CHI 2009 Workshop on Computational Creativity Support. 2009. Boston, MA:
 
-27. Oney, S., Myers, B.A., and Brandt, J., “Constraintjs: Programming Interactive Behaviors for the Web by Integrating Constraints and States,” in UIST'2012: ACM Symposium on User Interface Software and Technology, October 7-10, 2012. Cambridge, MA. pp. 229-238.
+- 27. Oney, S., Myers, B.A., and Brandt, J., “Constraintjs: Programming Interactive Behaviors for the Web by Integrating Constraints and States,” in UIST'2012: ACM Symposium on User Interface Software and Technology, October 7-10, 2012. Cambridge, MA. pp. 229-238.
 
-28. Ozenc, K., et al., “How to Support Designers in Getting Hold of the Immaterial Material of Software,” in CHI'2010: Human Factors in Computing Systems, April 10-15, 2010. Atlanta, GA. pp. 2513-2522.
+- 28. Ozenc, K., et al., “How to Support Designers in Getting Hold of the Immaterial Material of Software,” in CHI'2010: Human Factors in Computing Systems, April 10-15, 2010. Atlanta, GA. pp. 2513-2522.
 
-29. Pane, J.F., Myers, B.A., and Miller, L.B., “Using Hci Techniques to Design a More Usable Programming System,” in IEEE 2002 Symposia on Human Centric Computing Languages and Environments (HCC 2002), , September 3-6, 2002. Arlington, VA. pp. 198-206.
+- 29. Pane, J.F., Myers, B.A., and Miller, L.B., “Using Hci Techniques to Design a More Usable Programming System,” in IEEE 2002 Symposia on Human Centric Computing Languages and Environments (HCC 2002), , September 3-6, 2002. Arlington, VA. pp. 198-206.
 
-30. Park, S., Myers, B., and Ko., A. “Designers' Natural Descriptions of Interactive Behaviors,” in 2008 IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC'08. 2008. Herrsching am Ammersee, Germany: pp. 185-188.
+- 30. Park, S., Myers, B., and Ko., A. “Designers' Natural Descriptions of Interactive Behaviors,” in 2008 IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC'08. 2008. Herrsching am Ammersee, Germany: pp. 185-188.
 
-31. Rosson, M.B. and Carroll, J.M., “The Reuse of Uses in Smalltalk Programming.” ACM Transactions on Computer-Human Interaction, 1996. 3(3): pp. 219-253.
+- 31. Rosson, M.B. and Carroll, J.M., “The Reuse of Uses in Smalltalk Programming.” ACM Transactions on Computer-Human Interaction, 1996. 3(3): pp. 219-253.
 
-32. Schön, D., The Reflective Practitioner. 1983, London: Temple Smith.
+- 32. Schön, D., The Reflective Practitioner. 1983, London: Temple Smith.
 
-33. Sheil, B., “Environments for Exploratory Programming.” Datamation, 1983. reprinted in in "Papers on Interlisp-D," Sheil, B.A. and Masinter, L.M., eds., Xerox PARC Tech Report CIS-5.
+- 33. Sheil, B., “Environments for Exploratory Programming.” Datamation, 1983. reprinted in in "Papers on Interlisp-D," Sheil, B.A. and Masinter, L.M., eds., Xerox PARC Tech Report CIS-5.
 
-34. Terry, M. and Mynatt, E.D., “Side Views: Persistent, on-Demand Previews for Open-Ended Tasks,” in UIST'2002: 15th annual ACM symposium on User interface software and technology, 2002. ACM: Paris, France. pp. 71-80.
+- 34. Terry, M. and Mynatt, E.D., “Side Views: Persistent, on-Demand Previews for Open-Ended Tasks,” in UIST'2002: 15th annual ACM symposium on User interface software and technology, 2002. ACM: Paris, France. pp. 71-80.
 
-35. Yamamoto, Y. and Nakakoji, K., “Interaction Design of Tools for Fostering Creativity in the Early Stages of Information Design.” International Journal of Human- Computer Studies, 2005. 63(4-5): pp. 513-535.
+- 35. Yamamoto, Y. and Nakakoji, K., “Interaction Design of Tools for Fostering Creativity in the Early Stages of Information Design.” International Journal of Human- Computer Studies, 2005. 63(4-5): pp. 513-535.
 
-36. Yoon, Y. and Myers, B.A., “An Exploratory Study of Backtracking Strategies Used by Developers,” in Cooperative and Human Aspects of Software Engineering (CHASE'2012), An ICSE 2012 Workshop., June 2, 2012. Zurich, Switzerland. pp. 138-144.
+- 36. Yoon, Y. and Myers, B.A., “An Exploratory Study of Backtracking Strategies Used by Developers,” in Cooperative and Human Aspects of Software Engineering (CHASE'2012), An ICSE 2012 Workshop., June 2, 2012. Zurich, Switzerland. pp. 138-144.

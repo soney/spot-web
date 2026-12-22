@@ -132,7 +132,7 @@ We thank our reviewers for their helpful suggestions on this work, and our study
 
 ## REFERENCES
 
-\[1\] B. of Labor Statistics. U.S., “Occupational outlook handbook, 2014-15 edition, software developers. retrieved december 10, 2016,” 2016. \[Online\]. Available: [http://www.bls.gov/ooh/](<http://www.bls.gov/ooh/computer-and-information-%20technology/software-developers.htm>) [computer-and-information-technology/software-developers.htm](<http://www.bls.gov/ooh/computer-and-information-%20technology/software-developers.htm>)
+- \[1\] B. of Labor Statistics. U.S., “Occupational outlook handbook, 2014-15 edition, software developers. retrieved december 10, 2016,” 2016. \[Online\]. Available: [http://www.bls.gov/ooh/](<http://www.bls.gov/ooh/computer-and-information-%20technology/software-developers.htm>) [computer-and-information-technology/software-developers.htm](<http://www.bls.gov/ooh/computer-and-information-%20technology/software-developers.htm>)
 
 <a id="page-5"></a>
 

@@ -8,8 +8,6 @@
 
 Jane Im, imjane@umich.edu, University of Michigan, USA. Himanshu Zade, himanz@uw.edu, University of Washington, USA. Steve Oney, soney@umich.edu, University of Michigan, USA. Pamela Wisniewski, Pam.Wisniewski@Vanderbilt.edu, Vanderbilt University, USA. Kentaro Toyama, toyama@umich.edu, University of Michigan, USA.
 
-
-
 > Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page. Copyrights for third-party components of this work must be honored. For all other uses, contact the owner/author(s).
 
 > © 2024 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-0331-7/24/05
@@ -28,7 +26,7 @@ Advising relationship, power dynamics, mentoring, academia, abuse of power
 
 ACM Reference Format:
 
-Jane Im, Himanshu Zade, Steve Oney, Pamela Wisniewski, and Kentaro Toyama. 2024. Improving Advising Relationships Between PhD Students and Faculty in Human-Computer Interaction. In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA ’24), May 11–16, 2024, Honolulu, HI, USA. ACM, New York, NY, USA, [4](<#page-4>) pages. [https:](<https://doi.org/10.1145/3613905.3643971>) [//doi.org/10.1145/3613905.3643971](<https://doi.org/10.1145/3613905.3643971>)
+Jane Im, Himanshu Zade, Steve Oney, Pamela Wisniewski, and Kentaro Toyama. 2024. Improving Advising Relationships Between PhD Students and Faculty in Human-Computer Interaction. In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA ’24), May 11–16, 2024, Honolulu, HI, USA. ACM, New York, NY, USA, 4 pages. [https:](<https://doi.org/10.1145/3613905.3643971>) [//doi.org/10.1145/3613905.3643971](<https://doi.org/10.1145/3613905.3643971>)
 
 > CHI EA ’24, May 11–16, 2024, Honolulu, HI, USA
 
@@ -40,13 +38,13 @@ This panel aims to spark a discussion within the human-computer interaction (HCI
 
 > <sup>1</sup>Our topic may also be relevant to other mentoring relationships such as between interns and their manager-mentors, or between junior and senior researchers. This panel’s focus, however, is on PhD advising, where the unique context of the university, of funding arrangements, of tenure, and so on, often gives rise to genuinely unique situations.
 
-Research suggests that across fields, advisor-advisee dynamics [can present challenges for PhD students \[1,](<#page-4>) [5\]. One survey study](<#page-4>) conducted by Nature with 5,700 doctoral students worldwide, concluded that “Mentorship contributed more to respondents’ overall satisfaction with their PhD programme than did any other fac[tor” \[14\]. Almost a quarter (23%) of the participants replied that](<#page-4>) they would switch advisors if they could. In another study, 24% of PhD students at a Swiss university reported experiencing some [kind of abuse by faculty \[6\]. Abuse by advisors is sometimes called](<#page-4>) [“academic bullying” \[9,](<#page-4>) [10\], and it includes a range of behaviors](<#page-4>) such as sexual harassment, racial microaggressions, coercion of non-academic tasks, pressure to meet unreasonable expectations, [etc. \[3\]. And, even short of abuse, faculty may cause problems for](<#page-4>) their advisees by showing subtler behaviors, such as not providing enough time to their advisees; being inconsistent with guidance; neglecting poor lab dynamics; or failing to keep commitments. Indeed, studies show strong relationships between advising and PhD [students’ mental health \[3,](<#page-4>) [8,](<#page-4>) [11\] and success in the program \[](<#page-4>)[4](<#page-4>)\]. One recent qualitative study within HCI also confirmed that graduate students perceive issues in advising relationships as a key [stressor \[12\].](<#page-4>)
+Research suggests that across fields, advisor-advisee dynamics can present challenges for PhD students \[[1](<#page-4>), [5](<#page-4>)\]. One survey study conducted by Nature with 5,700 doctoral students worldwide, concluded that “Mentorship contributed more to respondents’ overall satisfaction with their PhD programme than did any other factor” \[[14](<#page-4>)\]. Almost a quarter (23%) of the participants replied that they would switch advisors if they could. In another study, 24% of PhD students at a Swiss university reported experiencing some kind of abuse by faculty \[[6](<#page-4>)\]. Abuse by advisors is sometimes called “academic bullying” \[[9](<#page-4>), [10](<#page-4>)\], and it includes a range of behaviors such as sexual harassment, racial microaggressions, coercion of non-academic tasks, pressure to meet unreasonable expectations, etc. \[[3](<#page-4>)\]. And, even short of abuse, faculty may cause problems for their advisees by showing subtler behaviors, such as not providing enough time to their advisees; being inconsistent with guidance; neglecting poor lab dynamics; or failing to keep commitments. Indeed, studies show strong relationships between advising and PhD students’ mental health \[[3](<#page-4>), [8](<#page-4>), [11](<#page-4>)\] and success in the program \[[4](<#page-4>)\]. One recent qualitative study within HCI also confirmed that graduate students perceive issues in advising relationships as a key stressor \[[12](<#page-4>)\].
 
-Meanwhile, advisors also experience problems. One study within the field of counseling psychology finds that advisor satisfaction [depends greatly on their perception of the advisee \[7\]. While ad](<#page-4>) visors are full of praise for advisees they are happy with, they describe others with words such as “anxious, presumptuous, rigid, lazy, self-centered, irresponsible, avoidant, dependent, \[having\] poor work habits, and \[lacking\] clear boundaries.” One participant described the extensive revising required of their advisee’s writing as “tortuous.”
+Meanwhile, advisors also experience problems. One study within the field of counseling psychology finds that advisor satisfaction depends greatly on their perception of the advisee \[[7](<#page-4>)\]. While ad visors are full of praise for advisees they are happy with, they describe others with words such as “anxious, presumptuous, rigid, lazy, self-centered, irresponsible, avoidant, dependent, \[having\] poor work habits, and \[lacking\] clear boundaries.” One participant described the extensive revising required of their advisee’s writing as “tortuous.”
 
 <a id="page-2"></a>
 
-However, while the problems may go both ways, the ground is not level. There is a fundamental power imbalance between advisor and advisee that makes problems more challenging for PhD [students \[2\]. While many advisors appear comfortable expressing](<#page-4>) [issues they face in their advising relationships \[7\], PhD students](<#page-4>) often do not due to fears of faculty’s power over them. They may [face significant consequences \[4\] ranging from advisor resentment](<#page-4>) to retaliation: dismissal as advisees, loss of funding, blocking of career progress, and so on.
+However, while the problems may go both ways, the ground is not level. There is a fundamental power imbalance between advisor and advisee that makes problems more challenging for PhD students \[[2](<#page-4>)\]. While many advisors appear comfortable expressing issues they face in their advising relationships \[[7](<#page-4>)\], PhD students often do not due to fears of faculty’s power over them. They may face significant consequences \[[4](<#page-4>)\] ranging from advisor resentment to retaliation: dismissal as advisees, loss of funding, blocking of career progress, and so on.
 
 Surprisingly for a topic that is so central to research as a profession, there is very little research about PhD advising. When we conducted full-text searches of the ACM Digital Library for phrases such as “PhD advising,” “PhD student advising,” “doctoral advising,” “PhD student mentorship,” “advising relationship,” and so on (with PhD spelled as “PhD,” “Ph.D.,”, and “phd”), they either returned 0 results, or the few results were not primarily about advising.
 
@@ -140,7 +138,7 @@ The panelists all have a sincere interest in improving advising dynamics. Two pa
 
 • Jane Im (organizer, panelist, attending in-person) is a PhD candidate at the University of Michigan School of Information and Department of Computer Science and Engineering. She had multiple advisor changes during her PhD. As the PhD student representative on her school’s Diversity, Equity &amp; Inclusion Committee, she led discussions about difficulties PhD students faced in advising relationships. In her research, Jane designs and builds social computing systems grounded in consent. She is a Meta Research PhD Fellow and a Barbour Scholar. Before starting her PhD in Michigan, she was born and raised mainly in South Korea.
 
-- Kentaro Toyama (organizer, moderator, attending in-person) is W. K. Kellogg Professor of Community Information at the University of Michigan School of Information and a fellow of the Dalai Lama Center for Ethics and Transformative Values at MIT. He co-founded and served as Assistant Managing Director of Microsoft Research India, where he helped to establish a thriving internship program that hosts over 120 research interns each year. In his book, Geek Heresy [\[13\], he casts mentorship as the ideal model for global](<#page-4>) development. He currently advises 8 PhD students.
+- Kentaro Toyama (organizer, moderator, attending in-person) is W. K. Kellogg Professor of Community Information at the University of Michigan School of Information and a fellow of the Dalai Lama Center for Ethics and Transformative Values at MIT. He co-founded and served as Assistant Managing Director of Microsoft Research India, where he helped to establish a thriving internship program that hosts over 120 research interns each year. In his book, Geek Heresy \[[13](<#page-4>)\], he casts mentorship as the ideal model for global development. He currently advises 8 PhD students.
 
 - Himanshu Zade (panelist, attending in-person or remotely) is a PhD candidate in the Human-Centered Design and Engineering department at the University of Washington. He has been a mentor to 10+ graduate and 10+ undergraduate students. His research focuses on designing online media platforms that help users understand the socio-technical opacity of misinformation.
 
@@ -164,36 +162,32 @@ Beyond what is discussed in the panel itself, we are planning to publish an edit
 
 ## REFERENCES
 
-\[1\] Aaron Cohen and Yehuda Baruch. 2022. Abuse and exploitation of doctoral students: A conceptual model for traversing a long and winding road to academia. Journal of Business Ethics 180, 2 (2022), 505–522.
+- \[1\] Aaron Cohen and Yehuda Baruch. 2022. Abuse and exploitation of doctoral students: A conceptual model for traversing a long and winding road to academia. Journal of Business Ethics 180, 2 (2022), 505–522.
 
-\[2\] H Devlin. 2018. In the Science Lab, some bullies can thrive unchecked for decades. The Guardian 29 (2018).
+- \[2\] H Devlin. 2018. In the Science Lab, some bullies can thrive unchecked for decades. The Guardian 29 (2018).
 
-\[3\] Rachel E Friedensen, Genia M Bettencourt, and Megan L Bartlett. 2023. Power-conscious ecosystems: Understanding how power dynamics in US doctoral advising shape students’ experiences. Higher Education (2023), 1–16.
+- \[3\] Rachel E Friedensen, Genia M Bettencourt, and Megan L Bartlett. 2023. Power-conscious ecosystems: Understanding how power dynamics in US doctoral advising shape students’ experiences. Higher Education (2023), 1–16.
 
-\[4\] Chris M Golde. 2005. The role of the department and discipline in doctoral student attrition: Lessons from four departments. The Journal of Higher Education 76, 6 (2005), 669–700.
+- \[4\] Chris M Golde. 2005. The role of the department and discipline in doctoral student attrition: Lessons from four departments. The Journal of Higher Education 76, 6 (2005), 669–700.
 
-\[5\] Rodney K Goodyear, Clyde A Crego, and Michael W Johnston. 1992. Ethical issues in the supervision of student research: A study of critical incidents. Professional psychology: Research and practice 23, 3 (1992), 203.
+- \[5\] Rodney K Goodyear, Clyde A Crego, and Michael W Johnston. 1992. Ethical issues in the supervision of student research: A study of critical incidents. Professional psychology: Research and practice 23, 3 (1992), 203.
 
-\[6\] Romain Jacob, Irena Kuzmanovska, and Nina Ripin. 2018. AVETH survey on supervision of doctoral students. Technical Report. ETH Zurich.
+- \[6\] Romain Jacob, Irena Kuzmanovska, and Nina Ripin. 2018. AVETH survey on supervision of doctoral students. Technical Report. ETH Zurich.
 
-\[7\] Sarah Knox, Lewis Z Schlosser, Nathan T Pruitt, and Clara E Hill. 2006. A qualitative examination of graduate advising relationships: The advisor perspective.
+- \[7\] Sarah Knox, Lewis Z Schlosser, Nathan T Pruitt, and Clara E Hill. 2006. A qualitative examination of graduate advising relationships: The advisor perspective. The Counseling Psychologist 34, 4 (2006), 489–518.
 
-The Counseling Psychologist 34, 4 (2006), 489–518.
+- \[8\] Katia Levecque, Frederik Anseel, Alain De Beuckelaer, Johan Van der Heyden, and Lydia Gisle. 2017. Work organization and mental health problems in PhD students. Research policy 46, 4 (2017), 868–879.
 
-\[8\] Katia Levecque, Frederik Anseel, Alain De Beuckelaer, Johan Van der Heyden, and Lydia Gisle. 2017. Work organization and mental health problems in PhD students. Research policy 46, 4 (2017), 868–879.
+- \[9\] Angela M Metzger, Angela Petit, and Sharon Sieber. 2015. Mentoring as a way to change a culture of academic bullying and mobbing in the humanities. Higher education for the future 2, 2 (2015), 139–150.
 
-\[9\] Angela M Metzger, Angela Petit, and Sharon Sieber. 2015. Mentoring as a way to change a culture of academic bullying and mobbing in the humanities. Higher education for the future 2, 2 (2015), 139–150.
+- \[10\] Suzanne E Morris. 2011. Doctoral students’ experiences of supervisory bullying. Pertanika Journal of Social Sciences and Humanities 19, 2 (2011), 547–555.
 
-\[10\] Suzanne E Morris. 2011. Doctoral students’ experiences of supervisory bullying. Pertanika Journal of Social Sciences and Humanities 19, 2 (2011), 547–555.
+- \[11\] Daniel L Peluso, R Nicholas Carleton, and Gordon JG Asmundson. 2011. Depression symptoms in Canadian psychology graduate students: Do research productivity, funding, and the academic advisory relationship play a role? Canadian Journal of Behavioural Science/Revue canadienne des sciences du comportement 43, 2 (2011), 119.
 
-\[11\] Daniel L Peluso, R Nicholas Carleton, and Gordon JG Asmundson. 2011. Depression symptoms in Canadian psychology graduate students: Do research productivity, funding, and the academic advisory relationship play a role? Canadian Journal of Behavioural Science/Revue canadienne des sciences du comportement
+- \[12\] Fujiko Robledo Yamamoto, Janghee Cho, Amy Voida, and Stephen Voida. 2023. “We are Researchers, but we are also Humans”: Creating a Design Space for Managing Graduate Student Stress. ACM Transactions on Computer-Human Interaction 30, 5 (2023), 1–33.
 
-43, 2 (2011), 119.
+- \[13\] Kentaro Toyama. 2015. Geek heresy: Rescuing social change from the cult of technology. PublicAffairs.
 
-\[12\] Fujiko Robledo Yamamoto, Janghee Cho, Amy Voida, and Stephen Voida. 2023. “We are Researchers, but we are also Humans”: Creating a Design Space for Managing Graduate Student Stress. ACM Transactions on Computer-Human Interaction 30, 5 (2023), 1–33.
-
-\[13\] Kentaro Toyama. 2015. Geek heresy: Rescuing social change from the cult of technology. PublicAffairs.
-
-\[14\] Chris Woolston. 2017. Graduate survey: A love–hurt relationship. Nature 550, 7677 (2017), 549–552.
+- \[14\] Chris Woolston. 2017. Graduate survey: A love–hurt relationship. Nature 550, 7677 (2017), 549–552.
 
 ![CrossMark: Check for updates.](https://from.so/assets/markdown/figures/im-improving-advising-relationships-chiea2024/figure-001-p001.png)

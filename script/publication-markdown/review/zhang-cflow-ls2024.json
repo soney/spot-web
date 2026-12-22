@@ -4,7 +4,7 @@
   "publication_id": "cflow_supporting_semantic_flow_analysis_of_students_code_in_programming_problems_at_scale_2024",
   "pdf_sha256": "ceb91610961aa1cfb075cf582f3fc2cffb50cf475c2eca198f9b87bb19f8b05a",
   "markdown": "publications/zhang-cflow-ls2024.md",
-  "markdown_sha256": "b5845ce9a7b4093263664f6b3e68ee816f37fb65c479f8497cda7447d031f4b1",
+  "markdown_sha256": "4b7733db3d7b61fd48669863151cde9bec6fbbd449efcd0426ecf8e708b12754",
   "pages": 12,
   "blocks": [
     {
@@ -1355,6 +1355,11 @@
     "reviewed_wrap_repairs": 4,
     "script_runs_positioned": 3
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "references_separated": 49
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-cflow-ls2024.json.gz",
   "source_tags_sha256": "4290b02b5eb36c748fdd6be1601c91665edf33ad311604910a9dffb74f886515"

@@ -4,7 +4,7 @@
   "publication_id": "expresso_building_responsive_interfaces_with_keyframes_2018",
   "pdf_sha256": "634251978705db5718dceb4e26d5234760d2b5d3bb7af31eb1462ef1cd20c75d",
   "markdown": "publications/krosnick-expresso-vlhcc2018.md",
-  "markdown_sha256": "62140747b8718c4604dffb27c24b63392da324496bb2fc0fa6d34574962c7c7b",
+  "markdown_sha256": "617c8b5a7e6166cbc2386aa6b4c1b9da976c7d32df4cae775947e751da99f7f0",
   "pages": 9,
   "blocks": [
     {
@@ -1089,6 +1089,8 @@
     "line_wrap_hyphens_retained": 11,
     "script_runs_positioned": 83
   },
+  "cleanup": {},
+  "reviewed_edits": 3,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-expresso-vlhcc2018.json.gz",
   "source_tags_sha256": "5bf9fc2f769de0c3c9c476120c46544b0468fbe328e1b20d917f4b76f748080b"

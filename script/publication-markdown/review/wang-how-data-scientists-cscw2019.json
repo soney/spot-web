@@ -4,7 +4,7 @@
   "publication_id": "how_data_scientists_use_computational_notebooks_for_real_time_collaboration_2019",
   "pdf_sha256": "52d09ce89c98ca28f776ed58d7fec7cbc89fd23da48915bb73b03ca0074598f4",
   "markdown": "publications/wang-how-data-scientists-cscw2019.md",
-  "markdown_sha256": "45bfa96705ddff84dc54f73ac5aacb278969914325b476a87c632cda7072ad91",
+  "markdown_sha256": "c9b8a9253ff8fc81f1f31ed399d27e844cd9fe874ac325444b54ae0612bce8a0",
   "pages": 30,
   "blocks": [
     {
@@ -2086,6 +2086,11 @@
     "paragraph_fragments_joined": 5,
     "script_runs_positioned": 40
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "references_separated": 3
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-how-data-scientists-cscw2019.json.gz",
   "source_tags_sha256": "875d27f4b2c92a68ed44d2e018c26185eb0c19da6c02b8e0bb38a1ed4a6c2a85"

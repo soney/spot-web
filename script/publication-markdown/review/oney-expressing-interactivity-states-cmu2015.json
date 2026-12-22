@@ -4,7 +4,7 @@
   "publication_id": "expressing_interactivity_with_states_and_constraints_2015",
   "pdf_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
   "markdown": "publications/oney-expressing-interactivity-states-cmu2015.md",
-  "markdown_sha256": "3f40c0c7a6670b816680f73c523b19fffd0e4f8170b988cfad59b3eed2f985ad",
+  "markdown_sha256": "5bce896ec8d8d6b0aef463f1f5d38b76d7ce656bdcf8a26c0ac5d929de5fcdbe",
   "pages": 227,
   "blocks": [
     {
@@ -3282,12 +3282,20 @@
       "characters": 440
     },
     {
+      "node": "1873:0",
+      "role": "Code",
+      "pages": [
+        20
+      ],
+      "characters": 725
+    },
+    {
       "node": "1872:0",
       "role": "L",
       "pages": [
         20
       ],
-      "characters": 605
+      "characters": 747
     },
     {
       "node": "1875:0",
@@ -5017,11 +5025,11 @@
     },
     {
       "node": "2182:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         52
       ],
-      "characters": 478
+      "characters": 505
     },
     {
       "node": "2183:0",
@@ -25418,6 +25426,32 @@
   ],
   "code_layout": [
     {
+      "node": "1873:0",
+      "pages": [
+        20
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 19,
+      "character_pitch": 4.9798,
+      "relative_median_deviation": 0.0029,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 197,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [
+        13,
+        45,
+        12,
+        19,
+        19,
+        19,
+        12,
+        12
+      ],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
       "node": "2089:0",
       "pages": [
         42
@@ -25802,6 +25836,23 @@
       "pitch_consistency": 1.0,
       "inserted_gap_spaces": 0,
       "inserted_leading_spaces": 8,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "2182:0",
+      "pages": [
+        52
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": true,
+      "source_line_count": 19,
+      "character_pitch": 5.9906,
+      "relative_median_deviation": 0.0009,
+      "pitch_consistency": 0.9412,
+      "inserted_gap_spaces": 4,
+      "inserted_leading_spaces": 59,
       "large_gap_columns": [],
       "glyph_sequence_preserved": true,
       "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
@@ -33132,6 +33183,10 @@
     "paragraph_fragments_joined": 1,
     "script_runs_positioned": 23
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 4
+  },
+  "reviewed_edits": 9,
   "review_notes": [],
   "source_tags": "source-tags/oney-expressing-interactivity-states-cmu2015.json.gz",
   "source_tags_sha256": "e4c94a08b556a7172ba80a634ad485e0e088a92292d5afb17e0613098a523cbe"

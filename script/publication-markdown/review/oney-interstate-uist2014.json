@@ -4,7 +4,7 @@
   "publication_id": "interstate_a_language_and_environment_for_expressing_interface_behavior_2014",
   "pdf_sha256": "87a2858b850eb9be342920a1ab4a68ade782d40427925139b45a759c0f4f875b",
   "markdown": "publications/oney-interstate-uist2014.md",
-  "markdown_sha256": "bab379b92ad9245573e04596dcf6eb3abd0e7615e24e9e2ddf8c44d8c843c618",
+  "markdown_sha256": "30eb61a92ccd9b99595324401e3bc93d9c6e1034da4b04b901977d64d665cc4c",
   "pages": 10,
   "blocks": [
     {
@@ -1277,12 +1277,12 @@
       "node": "326:0",
       "page": 5,
       "bbox": [
-        356.8943786621094,
-        60.544097900390625,
-        532.6716918945312,
-        245.56985473632812
+        364.0,
+        60.0,
+        520.0,
+        199.0
       ],
-      "sha256": "ecdac96a77275cc76a3d946b9eec04bd4a3a6a62e0158eea695535aa8d806175",
+      "sha256": "52a2c5166fa1c4e8c44918e3b9026f8e86200c51da7a6e7092e4ecfa259e591f",
       "kind": "figure",
       "alt": "Figure 3. The prototype square defines width as 10 + 5 and height as width, so both evaluate to 15. The instance my_square lists square as its prototype and overrides width with 20. It inherits the expression height = width rather than the fixed value 15, so its height evaluates to its own width, 20. Inherited expressions are displayed in gray."
     },
@@ -1398,6 +1398,10 @@
     "paragraph_fragments_joined": 9,
     "script_runs_positioned": 1
   },
+  "cleanup": {
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/oney-interstate-uist2014.json.gz",
   "source_tags_sha256": "996c2e5a9451a859062ca6cfeb8fa53022f03b899dd24ebcdd4a4faba99ce8d6"

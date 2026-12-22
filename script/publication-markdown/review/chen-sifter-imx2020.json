@@ -4,7 +4,7 @@
   "publication_id": "sifter_a_hybrid_workflow_for_theme_based_video_curation_at_scale_2020",
   "pdf_sha256": "a7733ba7384c7b97c6f108535d9a8d66c18dec7b9ad01b4a5c157e2f545c39bb",
   "markdown": "publications/chen-sifter-imx2020.md",
-  "markdown_sha256": "ca538574a9a7260d398f4726abdab7a0713e6f76dd4ec589626805bfc085417a",
+  "markdown_sha256": "3e31977bfe4880d2ff9539f01ac956e5489feebfafe0ee6e226e1d9b8d48f866",
   "pages": 9,
   "blocks": [
     {
@@ -1278,6 +1278,11 @@
     "line_wrap_hyphens_retained": 9,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "references_separated": 3,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/chen-sifter-imx2020.json.gz",
   "source_tags_sha256": "4448c90b026e5e411711ab0569115e0abaf0a6808aaa7bd86969daa6d591b84d"

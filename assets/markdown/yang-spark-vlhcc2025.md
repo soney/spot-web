@@ -14,7 +14,7 @@ Steve Oney School of Information University of Michigan Ann Arbor, MI USA soney@
 
 April Yi Wang Department of Computer Science ETH Zurich Zurich, Switzerland april.wang@inf.ethz.ch
 
-Abstract—Monitoring in-class programming exercises can help instructors identify struggling students and common challenges. However, understanding students’ progress can be prohibitively difficult, particularly for multi-faceted problems that include multiple steps with complex interdependencies, have no predictable completion order, or involve evaluation criteria that are difficult to summarize across many students (e.g., exercises building interactive web-based user interfaces). We introduce SPARK, a coding exercise monitoring dashboard designed to address these challenges. SPARK allows instructors to flexibly group substeps into checkpoints based on exercise requirements, suggests automated tests for these checkpoints, and generates visualizations to track progress across steps. SPARK also allows instructors to inspect intermediate outputs, providing deeper insights into solution variations. We also construct a dataset of 40-minute keystroke coding data from N=22 learners solving two web programming exercises and provide empirical insights PARK through a within-subjectsinto the perceived usefulness of S evaluation with 16 programming instructors.
+Abstract—Monitoring in-class programming exercises can help instructors identify struggling students and common challenges. However, understanding students’ progress can be prohibitively difficult, particularly for multi-faceted problems that include multiple steps with complex interdependencies, have no predictable completion order, or involve evaluation criteria that are difficult to summarize across many students (e.g., exercises building interactive web-based user interfaces). We introduce SPARK, a coding exercise monitoring dashboard designed to address these challenges. SPARK allows instructors to flexibly group substeps into checkpoints based on exercise requirements, suggests automated tests for these checkpoints, and generates visualizations to track progress across steps. SPARK also allows instructors to inspect intermediate outputs, providing deeper insights into solution variations. We also construct a dataset of 40-minute keystroke coding data from N=22 learners solving two web programming exercises and provide empirical insights into the perceived usefulness of SPARK through a within-subjects evaluation with 16 programming instructors.
 
 Index Terms—programming education
 
@@ -412,7 +412,7 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[7\] D. H. Jonassen and W. Hung, “All problems are not equal: Implications for problem-based learning,” Essential readings in problem-based learning: Exploring and extending the legacy of Howard S. Barrows, vol. 1741, 2015.
 
-- \[8\] ¨ D. W. Schon, “Teaching artistry through reflection-in-action,” 2015.
+- \[8\] D. W. Schön, “Teaching artistry through reflection-in-action,” 2015.
 
 - \[9\] H. A. Simon, “The structure of ill structured problems,” Artificial intelligence, vol. 4, no. 3-4, pp. 181–201, 1973.
 
@@ -430,7 +430,9 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[16\] L. Welling and L. Thomson, PHP and MySQL Web development. Sams publishing, 2003.
 
-- \[17\] M. Grinberg, Flask web development. ” O’Reilly Media, Inc.”, 2018. \[18\] S. Alimadadi, S. Sequeira, A. Mesbah, and K. Pattabiraman, “Understanding javascript event-based interactions,” in Proceedings of the 36th International Conference on Software Engineering, ser. ICSE 2014. New York, NY, USA: Association for Computing Machinery, 2014, p. 367–377. \[Online\]. Available: https://doi-org.proxy.lib.umich. edu/10.1145/2568225.2568268
+- \[17\] M. Grinberg, Flask web development. ” O’Reilly Media, Inc.”, 2018.
+
+- \[18\] S. Alimadadi, S. Sequeira, A. Mesbah, and K. Pattabiraman, “Understanding javascript event-based interactions,” in Proceedings of the 36th International Conference on Software Engineering, ser. ICSE 2014. New York, NY, USA: Association for Computing Machinery, 2014, p. 367–377. \[Online\]. Available: https://doi-org.proxy.lib.umich. edu/10.1145/2568225.2568268
 
 - \[19\] B. Burg, R. Bailey, A. J. Ko, and M. D. Ernst, “Interactive record/replay for web application debugging,” in Proceedings of the 26th annual ACM symposium on User interface software and technology, 2013, pp. 473– 484.
 
@@ -438,7 +440,9 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[21\] Y. Taniguchi, T. Minematsu, F. Okubo, and A. Shimada, “Visualizing source-code evolution for understanding class-wide programming processes,” Sustainability, vol. 14, no. 13, p. 8084, 2022.
 
-- \[22\] J. Huang, C. Piech, A. Nguyen, and L. Guibas, “Syntactic and functional variability of a million code submissions in a machine learning mooc,” in AIED 2013 Workshops Proceedings Volume, vol. 25. Citeseer, 2013. ´\[23\] J. Kim, E. L. Glassman, A. Monroy-Hernandez, and M. R. Morris, “Rimes: Embedding interactive multimedia exercises in lecture videos,” in Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems, ser. CHI ’15. New York, NY, USA: Association for Computing Machinery, 2015, p. 1535–1544. \[Online\]. Available: https://doi-org.proxy.lib.umich.edu/10.1145/2702123.2702186
+- \[22\] J. Huang, C. Piech, A. Nguyen, and L. Guibas, “Syntactic and functional variability of a million code submissions in a machine learning mooc,” in AIED 2013 Workshops Proceedings Volume, vol. 25. Citeseer, 2013.
+
+- \[23\] J. Kim, E. L. Glassman, A. Monroy-Hernández, and M. R. Morris, “Rimes: Embedding interactive multimedia exercises in lecture videos,” in Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems, ser. CHI ’15. New York, NY, USA: Association for Computing Machinery, 2015, p. 1535–1544. \[Online\]. Available: https://doi-org.proxy.lib.umich.edu/10.1145/2702123.2702186
 
 - \[24\] S. Kaleeswaran, A. Santhiar, A. Kanade, and S. Gulwani, “Semi-supervised verified feedback generation,” in Proceedings of the 2016 24th ACM SIGSOFT International Symposium on Foundations of Software Engineering, 2016, pp. 739–750.
 
@@ -450,11 +454,13 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[28\] A. Y. Wang, Z. Wu, C. Brooks, and S. Oney, “Callisto: Capturing the” why” by connecting conversations with computational narratives,” in Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 2020, pp. 1–13.
 
-- \[29\] ¨ M.-A. Storey, F. D. Fracchia, and H. A. Muller, “Cognitive design elements to support the construction of a mental model during software exploration,” Journal of Systems and Software, vol. 44, no. 3, pp. 171– 185, 1999.
+- \[29\] M.-A. Storey, F. D. Fracchia, and H. A. Müller, “Cognitive design elements to support the construction of a mental model during software exploration,” Journal of Systems and Software, vol. 44, no. 3, pp. 171– 185, 1999.
 
 - \[30\] G. A. Miller, “The magical number seven, plus or minus two: Some limits on our capacity for processing information.” Psychological review, vol. 63, no. 2, p. 81, 1956.
 
-- \[31\] T. W. Jackson and P. Farzaneh, “Theory-based model of factors affecting information overload,” International Journal of Information Management, vol. 32, no. 6, pp. 523–532, 2012. \[32\] A. G. Zhang, Y. Chen, and S. Oney, “Runex: Augmenting regular-expression code search with runtime values,” in 2023 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC), 2023, pp. 139–147.
+- \[31\] T. W. Jackson and P. Farzaneh, “Theory-based model of factors affecting information overload,” International Journal of Information Management, vol. 32, no. 6, pp. 523–532, 2012.
+
+- \[32\] A. G. Zhang, Y. Chen, and S. Oney, “Runex: Augmenting regular-expression code search with runtime values,” in 2023 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC), 2023, pp. 139–147.
 
 - \[33\] A. Malik, J. Woodrow, C. Wang, and C. Piech, “Teachnow: Enabling teachers to provide spontaneous, realtime 1:1 help in massive online courses,” in Proceedings of the 2024 on Innovation and Technology in Computer Science Education V. 1, ser. ITiCSE 2024. New York, NY, USA: Association for Computing Machinery, 2024, p. 708–714. \[Online\]. Available: https://doi-org.proxy.lib.umich.edu/10. 1145/3649217.3653629
 
@@ -494,7 +500,9 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[50\] C. Deed, D. Blake, J. Henriksen, A. Mooney, V. Prain, R. Tytler, T. Zitzlaff, M. Edwards, S. Emery, T. Muir et al., “Teacher adaptation to flexible learning environments,” Learning Environments Research, vol. 23, pp. 153–165, 2020.
 
-- \[51\] K. R. Koedinger, A. T. Corbett, and C. Perfetti, “The knowledge-learning-instruction framework: Bridging the science-practice chasm to enhance robust student learning,” Cognitive science, vol. 36, no. 5, pp. 757–798, 2012. \[52\] D. L. Schwartz, J. M. Tsang, and K. P. Blair, The ABCs of how we learn: 26 scientifically proven approaches, how they work, and when to use them. WW Norton &amp; Company, 2016.
+- \[51\] K. R. Koedinger, A. T. Corbett, and C. Perfetti, “The knowledge-learning-instruction framework: Bridging the science-practice chasm to enhance robust student learning,” Cognitive science, vol. 36, no. 5, pp. 757–798, 2012.
+
+- \[52\] D. L. Schwartz, J. M. Tsang, and K. P. Blair, The ABCs of how we learn: 26 scientifically proven approaches, how they work, and when to use them. WW Norton &amp; Company, 2016.
 
 - \[53\] S. Ma, T. Zhou, F. Nie, and X. Ma, “Glancee: An adaptable system for instructors to grasp student learning status in synchronous online classes,” in Proceedings of the 2022 CHI conference on human factors in computing systems, 2022, pp. 1–25.
 
@@ -508,7 +516,7 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[58\] E. Riese, “Teaching assistants’ experiences of lab sessions in introductory computer science courses,” in 2018 IEEE Frontiers in Education Conference (FIE). IEEE, 2018, pp. 1–5.
 
-- \[59\] U. Demsar,ˇ “Data mining of geospatial data: combining visual and automatic methods,” Ph.D. dissertation, KTH, 2006.
+- \[59\] U. Demšar, “Data mining of geospatial data: combining visual and automatic methods,” Ph.D. dissertation, KTH, 2006.
 
 - \[60\] U. M. Fayyad, G. G. Grinstein, and A. Wierse, Information visualization in data mining and knowledge discovery. Morgan Kaufmann, 2002.
 
@@ -522,9 +530,11 @@ We thank Xinyi Chen for the valuable feedback on the SPARK project. We are also 
 
 - \[65\] rsmbl, “Resemble.js,” https://github.com/rsmbl/Resemble.js, Sep. 2024.
 
-- \[66\] F. Draxler, L. Hirsch, J. Li, C. Oechsner, S. T. Volkel,¨ and A. Butz, “Flexibility and social disconnectedness: Assessing university students’ well-being using an experience sampling chatbot and surveys over two years of covid-19,” in Proceedings of the 2022 ACM Designing Interactive Systems Conference, ser. DIS ’22. New York, NY, USA: Association for Computing Machinery, 2022, p. 217–231. \[Online\]. Available: https://doi-org.proxy.lib.umich.edu/10. 1145/3532106.3533537
+- \[66\] F. Draxler, L. Hirsch, J. Li, C. Oechsner, S. T. Völkel, and A. Butz, “Flexibility and social disconnectedness: Assessing university students’ well-being using an experience sampling chatbot and surveys over two years of covid-19,” in Proceedings of the 2022 ACM Designing Interactive Systems Conference, ser. DIS ’22. New York, NY, USA: Association for Computing Machinery, 2022, p. 217–231. \[Online\]. Available: https://doi-org.proxy.lib.umich.edu/10. 1145/3532106.3533537
 
-- \[67\] A. G. Picciano et al., “Beyond student perceptions: Issues of interaction, presence, and performance in an online course,” Journal of Asynchronous learning networks, vol. 6, no. 1, pp. 21–40, 2002. \[68\] A. Y. Ni, “Comparing the effectiveness of classroom and online learning: Teaching research methods,” Journal of public affairs education, vol. 19, no. 2, pp. 199–215, 2013.
+- \[67\] A. G. Picciano et al., “Beyond student perceptions: Issues of interaction, presence, and performance in an online course,” Journal of Asynchronous learning networks, vol. 6, no. 1, pp. 21–40, 2002.
+
+- \[68\] A. Y. Ni, “Comparing the effectiveness of classroom and online learning: Teaching research methods,” Journal of public affairs education, vol. 19, no. 2, pp. 199–215, 2013.
 
 - \[69\] Y. Yang and S. Oney, “Vizcode: A practical real-time tool for in-class computer programming tutoring,” in Proceedings of the Eleventh ACM Conference on Learning @ Scale, ser. L@S ’24. New York, NY, USA: Association for Computing Machinery, 2024, p. 544–546. \[Online\]. Available: https://doi-org.proxy.library.nd.edu/10. 1145/3657604.3664716
 

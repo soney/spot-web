@@ -4,7 +4,7 @@
   "publication_id": "empowering_designers_with_creativity_support_tools_2009",
   "pdf_sha256": "14ed117754f63aeb099170a98d8aafea4c7843b1cbd76f897f94a8b9ea23aee0",
   "markdown": "publications/oney-empowering-designers-creativity-vlhccgc2009.md",
-  "markdown_sha256": "677e1b31552c0a2c0b416bcd828055296ab1f332450188ea1c6d73e30373d0f0",
+  "markdown_sha256": "535ab1a042d904b52c675fd8db9db02c66b2a40a4d839ff73ac77416fa971ae8",
   "pages": 2,
   "blocks": [
     {
@@ -223,6 +223,8 @@
   "tables": [],
   "code_layout": [],
   "normalization": {},
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-empowering-designers-creativity-vlhccgc2009.json.gz",
   "source_tags_sha256": "8f5877ddaffbd2d9a0333fc9e24bcea7adc0099674cca8029d943cc2da7e9aa2"

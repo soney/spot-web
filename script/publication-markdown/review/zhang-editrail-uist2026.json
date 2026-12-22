@@ -4,7 +4,7 @@
   "publication_id": "editrail_understanding_ai_usage_by_visualizing_student_ai_interaction_in_code_2026",
   "pdf_sha256": "702709ec397f3899fecac393fa6c4a43f0ebd40a8fed997e19879853a8ce2e5e",
   "markdown": "publications/zhang-editrail-uist2026.md",
-  "markdown_sha256": "93c909c8bb75be3dcca407ee6c96072798346662a0ba4eb34405d4b57bc7386f",
+  "markdown_sha256": "0eca165f39c52d8f52c8d43c40558b306da5560f24f8e97342343f1654289459",
   "pages": 19,
   "blocks": [
     {
@@ -13,7 +13,7 @@
       "pages": [
         1
       ],
-      "characters": 151
+      "characters": 211
     },
     {
       "node": "309:0",
@@ -1823,6 +1823,10 @@
     "reviewed_wrap_repairs": 1,
     "script_runs_positioned": 13
   },
+  "cleanup": {
+    "references_separated": 5
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-editrail-uist2026.json.gz",
   "source_tags_sha256": "2dc3692c5fd9bffe2cacfa790d59f9003c78dc6e49c00862920c25552f3c6dda"

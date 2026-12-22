@@ -4,33 +4,21 @@
 
 # CodeStream: Augmenting Timelines with Code Annotation for Navigating Large Coding Histories
 
-[Source PDF](https://from.so/assets/pdfs/zhang-codestream-chi2026.pdf)
+[Source PDF](https://from.so/assets/pdfs/zhang-codestream-chi2026.pdf) · [Publisher page](https://doi.org/10.1145/3772318.3791873)
 
 [Ashley Ge Zhang University of Michigan, Ann Arbor Ann Arbor, Michigan, USA gezh@umich.edu](<https://orcid.org/0000-0001-5978-3714>)
 
-
-
 [Yan-Ru Jhou EECS University of Michigan Ann Arbor, Michigan, USA yanruj@umich.edu](<https://orcid.org/0009-0000-9987-0492>)
-
-
 
 [Yinuo Yang University of Notre Dame Notre Dame, Indiana, USA yinooyang@nd.edu](<https://orcid.org/0009-0003-8184-719X>)
 
-
-
 [Shamita Rao School of Information University of Michigan Ann Arbor, Michigan, USA shamita@umich.edu](<https://orcid.org/0009-0001-7761-5615>)
 
-
-
 [Maryam Arab School of Information University Of Michigan Ann Arbor, Michigan, USA maryarab@umich.edu](<https://orcid.org/0000-0001-9040-4313>)
-
-
 
 [Yan Chen Department of Computer Science Virginia Tech Blacksburg, Virginia, USA ych@vt.edu](<https://orcid.org/0000-0002-1646-6935>)
 
 [Steve Oney School of Information University of Michigan Ann Arbor, Michigan, USA soney@umich.edu](<https://orcid.org/0000-0002-5823-1499>)
-
-
 
 ![Figure 1. A student's attempts to double every element of L = \[1, 2, 3, 4\] in place. Version 1 doubles only loop variable x, leaving L unchanged. Version 2 builds new\_L and assigns it to L, replacing rather than modifying the original list. Version 3 loops to len(L) minus 1 and misses the last element. The final version loops over range(len(L)) and assigns L\[idx\] = L\[idx\] \* 2. An edit-only timeline below shows colored rectangles; CodeStream adds the relevant code beside each edit, exposing these successive approaches and corrections.](https://from.so/assets/markdown/figures/zhang-codestream-chi2026/figure-001-p001.png)
 
@@ -86,7 +74,7 @@ Our work builds on prior work on code history visualization, understanding stude
 
 ### 2.1 Code History Visualization
 
-Visualizing code history has been widely studied in research and commercial tools \[[1,](<#page-15>) [22,](<#page-15>) [32,](<#page-16>) [35,](<#page-16>) [43,](<#page-16>) [44,](<#page-16>) [58,](<#page-16>) [62,](<#page-16>) [63](<#page-16>)\]. A common approach uses timelines where the x-axis represents time and the y- axis represents code lines or editing events \[[32,](<#page-16>) [35,](<#page-16>) [43,](<#page-16>) [44,](<#page-16>) [63](<#page-16>)\]. Timelines have been applied to software development \[[12,](<#page-15>) [28,](<#page-15>) [63](<#page-16>)\], programming education \[[35,](<#page-16>) [60](<#page-16>)\], and large-scale code analysis \[[27,](<#page-15>) [32](<#page-16>)\]. For example, Yoon et al. showed that combining edit timelines with diffs helps developers answer history-related questions \[[63](<#page-16>)\], while Park et al. found that character-level timelines improve peer feedback by making student intentions more interpretable \[[35](<#page-16>)\].
+Visualizing code history has been widely studied in research and commercial tools \[[1,](<#page-15>) [22,](<#page-15>) [32,](<#page-16>) [35,](<#page-16>) [43,](<#page-16>) [44,](<#page-16>) [58,](<#page-16>) [62,](<#page-16>) [63](<#page-16>)\]. A common approach uses timelines where the x-axis represents time and the y-axis represents code lines or editing events \[[32,](<#page-16>) [35,](<#page-16>) [43,](<#page-16>) [44,](<#page-16>) [63](<#page-16>)\]. Timelines have been applied to software development \[[12,](<#page-15>) [28,](<#page-15>) [63](<#page-16>)\], programming education \[[35,](<#page-16>) [60](<#page-16>)\], and large-scale code analysis \[[27,](<#page-15>) [32](<#page-16>)\]. For example, Yoon et al. showed that combining edit timelines with diffs helps developers answer history-related questions \[[63](<#page-16>)\], while Park et al. found that character-level timelines improve peer feedback by making student intentions more interpretable \[[35](<#page-16>)\].
 
 Researchers have also extended timelines into flow views to capture high-level code evolution \[[22,](<#page-15>) [58](<#page-16>)\]. For instance, Chronicler represents each code version as a tree and compares structural changes over time, making refactoring and structural edits easier to interpret than line-based diffs \[[58](<#page-16>)\]. While flow views do not show low-level, fine-grained edits, prior work has found them effective for presenting high-level changes in code \[[62](<#page-16>)\].
 
@@ -206,7 +194,7 @@ Align code structures horizontally. Within each group of related code lines, we 
 
 <a id="page-7"></a>
 
-Default position. We center code snippets within their edit groups to help instructors clearly associate code with the time period when it was edited. Without centering, snippets can appear offset, making changes harder to interpret. Let <sub>1</sub> <sub>2</sub> <sub>𝑛</sub><sub></sub> 𝑒 , 𝑒 , ..., 𝑒 be edits in a group with timestamps 𝑡<sub>1</sub>, ..., 𝑡<sub>𝑛</sub><sub></sub> , sorted from earliest to latest. The leftmost timestamp 𝑡<sub>1</sub><sub></sub> is mapped to the timeline using 𝑡 𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟 , which converts timestamps to pixel positions, and we use 𝑡 𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟 (𝑡<sub>1</sub>) as the default left position of the group. The default width of each group is defined as 7 ×𝑎𝑣 𝑒𝑟 𝑎𝑔𝑒 (𝑐𝑜𝑢𝑛𝑡<sub>1</sub>, ..., 𝑐𝑜𝑢𝑛𝑡<sub></sub> )/2 pixels, where 𝑐𝑜𝑢𝑛𝑡<sub>𝑖</sub><sub></sub> is the charac𝑘 ter length of line 𝑙<sub>𝑖</sub><sub></sub> , and 7 pixels is the average width of a character in our 12pt monospace font. For example, if the average line length is 20 characters, the default width is about 140 pixels. The y-position of each line is determined by its vertical placement in the layout. This design ensures each code snippet is displayed adjacent to its edit group on the timeline, making it clear which edits the snippet represents.
+Default position. We center code snippets within their edit groups to help instructors clearly associate code with the time period when it was edited. Without centering, snippets can appear offset, making changes harder to interpret. Let 𝑒<sub>1</sub>, 𝑒<sub>2</sub>, ..., 𝑒<sub>𝑛</sub> be edits in a group with timestamps 𝑡<sub>1</sub>, ..., 𝑡<sub>𝑛</sub>, sorted from earliest to latest. The leftmost timestamp 𝑡<sub>1</sub> is mapped to the timeline using 𝑡𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟, which converts timestamps to pixel positions, and we use 𝑡𝑖𝑚𝑒𝑆𝑐𝑎𝑙𝑒𝑟(𝑡<sub>1</sub>) as the default left position of the group. The default width of each group is defined as 7 × 𝑎𝑣𝑒𝑟𝑎𝑔𝑒(𝑐𝑜𝑢𝑛𝑡<sub>1</sub>, ..., 𝑐𝑜𝑢𝑛𝑡<sub>𝑘</sub>)/2 pixels, where 𝑐𝑜𝑢𝑛𝑡<sub>𝑖</sub> is the character length of line 𝑙<sub>𝑖</sub>, and 7 pixels is the average width of a character in our 12pt monospace font. For example, if the average line length is 20 characters, the default width is about 140 pixels. The y-position of each line is determined by its vertical placement in the layout. This design ensures each code snippet is displayed adjacent to its edit group on the timeline, making it clear which edits the snippet represents.
 
 ![Figure 5: Details of CodeStream’s user interface that address vertical clutter. (a) Code annotations embedded directly into the timeline. (b) Context summary view that abstracts dense code regions into labeled structures (e.g., functions, statements). (c) Hover interaction showing original code lines from summary labels. (d) Level-of-detail rendering, where zooming reveals progressively more detailed edits.](https://from.so/assets/markdown/figures/zhang-codestream-chi2026/figure-005-p007.png)
 
@@ -228,7 +216,7 @@ Figure 6: Details of CodeStream’s user interface that address horizontal clutt
 
 If no overlap is found, nothing changes; if overlap exists, the algorithm proceeds to resolution.
 
-Step 3: Overlap Resolution. If the two intervals overlap horizontally (X-axis) by more than a threshold 𝑥<sub>𝑇</sub><sub></sub> (e.g., 0.5), the intervals are merged and collapsed into a single box (Figure [7.](<#page-9>)3a). Only the first (merged) item is retained, and subsequent comparisons skip the absorbed items. Merging continues until no further significant overlap exists. If the overlap is less than the threshold, the boxes are retained, but their widths are shrunk to reduce clutter and preserve distinctness (Figure [7.](<#page-9>)3b).
+Step 3: Overlap Resolution. If the two intervals overlap horizontally (X-axis) by more than a threshold 𝑥<sub>𝑇</sub> (e.g., 0.5), the intervals are merged and collapsed into a single box (Figure [7.](<#page-9>)3a). Only the first (merged) item is retained, and subsequent comparisons skip the absorbed items. Merging continues until no further significant overlap exists. If the overlap is less than the threshold, the boxes are retained, but their widths are shrunk to reduce clutter and preserve distinctness (Figure [7.](<#page-9>)3b).
 
 Step 4: Looping Until Completion. Steps 1 to 3 are repeated iteratively for each time interval until the last interval on the timeline is processed. This ensures that all overlaps are resolved and the algorithm produces a final layout free of conflicts.
 
@@ -707,63 +695,59 @@ In this paper, we introduced CodeStream, a system that augments timeline-based c
 
 - \[31\] Andy Nguyen, Christopher Piech, Jonathan Huang, and Leonidas Guibas. 2014. Codewebs: scalable homework search for massive open online programming courses. In Proceedings of the 23rd international conference on World wide web. 491–502.
 
-  - \[32\] Michael Ogawa and Kwan-Liu Ma. 2010. Software evolution storylines. In Proceedings of the 5th international symposium on Software visualization. 35–42.
+- \[32\] Michael Ogawa and Kwan-Liu Ma. 2010. Software evolution storylines. In Proceedings of the 5th international symposium on Software visualization. 35–42.
 
-  - \[33\] Mohd Hafeez Osman and Michel RV Chaudron. 2013. UML Usage in Open Source Software Development: A Field Study.. In EESSMod@ MoDELS. 23–32.
+- \[33\] Mohd Hafeez Osman and Michel RV Chaudron. 2013. UML Usage in Open Source Software Development: A Field Study.. In EESSMod@ MoDELS. 23–32.
 
-  - \[34\] Claudia Ott, Anthony Robins, and Kerry Shephard. 2016. Translating principles of effective feedback for students into the CS1 context. ACM Transactions on Computing Education (TOCE) 16, 1 (2016), 1–27.
+- \[34\] Claudia Ott, Anthony Robins, and Kerry Shephard. 2016. Translating principles of effective feedback for students into the CS1 context. ACM Transactions on Computing Education (TOCE) 16, 1 (2016), 1–27.
 
-  - \[35\] Jungkook Park, Yeong Hoon Park, Suin Kim, and Alice Oh. 2017. Eliph: Effective visualization of code history for peer assessment in programming education. In Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing. 458–467.
+- \[35\] Jungkook Park, Yeong Hoon Park, Suin Kim, and Alice Oh. 2017. Eliph: Effective visualization of code history for peer assessment in programming education. In Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing. 458–467.
 
-  - \[36\] John Piaget. 1952. The origins of intelligence in children. International Universities (1952).
+- \[36\] John Piaget. 1952. The origins of intelligence in children. International Universities (1952).
 
-  - \[37\] C Michael Pilato, Ben Collins-Sussman, and Brian W Fitzpatrick. 2008. Version control with subversion: next generation open source version control. " O’Reilly Media, Inc.".
+- \[37\] C Michael Pilato, Ben Collins-Sussman, and Brian W Fitzpatrick. 2008. Version control with subversion: next generation open source version control. " O’Reilly Media, Inc.".
 
-  - \[38\] Leo Porter and Daniel Zingaro. 2014. Importance of early performance in CS1: two conflicting assessment stories. In Proceedings of the 45th ACM technical
+- \[38\] Leo Porter and Daniel Zingaro. 2014. Importance of early performance in CS1: two conflicting assessment stories. In Proceedings of the 45th ACM technical symposium on Computer science education. 295–300.
 
-  - symposium on Computer science education. 295–300. \[39\] Alexander Repenning, Ashok Basawapatna, and Nora Escherle. 2016. Computa-
+- \[39\] Alexander Repenning, Ashok Basawapatna, and Nora Escherle. 2016. Computational thinking tools. In 2016 IEEE symposium on visual languages and human-centric computing (VL/HCC). IEEE, 218–222.
 
-    - tional thinking tools. In 2016 IEEE symposium on visual languages and human-centric computing (VL/HCC). IEEE, 218–222.
+- \[40\] Anthony Robins, Janet Rountree, and Nathan Rountree. 2003. Learning and teaching programming: A review and discussion. Computer science education 13, 2 (2003), 137–172.
 
-  - \[40\] Anthony Robins, Janet Rountree, and Nathan Rountree. 2003. Learning and teaching programming: A review and discussion. Computer science education 13, 2 (2003), 137–172.
+- \[41\] Álvaro Santos, Anabela Gomes, and António Mendes. 2013. A taxonomy of exercises to support individual learning paths in initial programming learning. In 2013 IEEE Frontiers in Education Conference (FIE). IEEE, 87–93.
 
-  - \[41\] Álvaro Santos, Anabela Gomes, and António Mendes. 2013. A taxonomy of exercises to support individual learning paths in initial programming learning. In 2013 IEEE Frontiers in Education Conference (FIE). IEEE, 87–93.
+- \[42\] Jorg Schulze, Matthias Langrich, and Antje Meyer. 2007. The success of the demidovich-principle in undergraduate C# programming education. In 2007 37th Annual Frontiers In Education Conference-Global Engineering: Knowledge Without Borders, Opportunities Without Passports. IEEE, F4C–7.
 
-  - \[42\] Jorg Schulze, Matthias Langrich, and Antje Meyer. 2007. The success of the demidovich-principle in undergraduate C# programming education. In 2007 37th Annual Frontiers In Education Conference-Global Engineering: Knowledge Without Borders, Opportunities Without Passports. IEEE, F4C–7.
+- \[43\] Francisco Servant and James A Jones. 2012. History slicing: Assisting code-evolution tasks. In Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering. 1–11.
 
-  - \[43\] Francisco Servant and James A Jones. 2012. History slicing: Assisting code-evolution tasks. In Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering. 1–11.
+- \[44\] Francisco Servant and James A Jones. 2013. Chronos: Visualizing slices of source-code history. In 2013 First IEEE Working Conference on Software Visualization (VISSOFT). IEEE, 1–4.
 
-  - \[44\] Francisco Servant and James A Jones. 2013. Chronos: Visualizing slices of source-code history. In 2013 First IEEE Working Conference on Software Visualization (VISSOFT). IEEE, 1–4.
+- \[45\] Ben Shneiderman. 2003. The eyes have it: A task by data type taxonomy for information visualizations. In The craft of information visualization. Elsevier, 364–371.
 
-  - \[45\] Ben Shneiderman. 2003. The eyes have it: A task by data type taxonomy for information visualizations. In The craft of information visualization. Elsevier, 364–371.
+- \[46\] Juha Sorva, Ville Karavirta, and Lauri Malmi. 2013. A review of generic program visualization systems for introductory programming education. ACM Transactions on Computing Education (TOCE) 13, 4 (2013), 1–64.
 
-  - \[46\] Juha Sorva, Ville Karavirta, and Lauri Malmi. 2013. A review of generic program visualization systems for introductory programming education. ACM Transactions on Computing Education (TOCE) 13, 4 (2013), 1–64.
+- \[47\] Diomidis Spinellis. 2005. Version control systems. IEEE software 22, 5 (2005), 108–109.
 
-  - \[47\] Diomidis Spinellis. 2005. Version control systems. IEEE software 22, 5 (2005), 108–109.
+- \[48\] Diomidis Spinellis. 2012. Git. IEEE software 29, 3 (2012), 100–101.
 
-  - \[48\] Diomidis Spinellis. 2012. Git. IEEE software 29, 3 (2012), 100–101.
+- \[49\] Yingchen Tian, Yuxia Zhang, Klaas-Jan Stol, Lin Jiang, and Hui Liu. 2022. What makes a good commit message?. In Proceedings of the 44th International Conference on Software Engineering. 2389–2401.
 
-  - \[49\] Yingchen Tian, Yuxia Zhang, Klaas-Jan Stol, Lin Jiang, and Hui Liu. 2022. What makes a good commit message?. In Proceedings of the 44th International Conference on Software Engineering. 2389–2401.
+- \[50\] Walter F Tichy. 1985. RCS—A system for version control. Software: Practice and Experience 15, 7 (1985), 637–654.
 
-  - \[50\] Walter F Tichy. 1985. RCS—A system for version control. Software: Practice and Experience 15, 7 (1985), 637–654.
+- \[51\] Sean Tsung, Huan Wei, Haotian Li, Yong Wang, Meng Xia, and Huamin Qu. 2022. Blocklens: visual analytics of student coding behaviors in block-based programming environments. In Proceedings of the Ninth ACM Conference on Learning@ Scale. 299–303.
 
-  - \[51\] Sean Tsung, Huan Wei, Haotian Li, Yong Wang, Meng Xia, and Huamin Qu. 2022. Blocklens: visual analytics of student coding behaviors in block-based programming environments. In Proceedings of the Ninth ACM Conference on Learning@ Scale. 299–303.
+- \[52\] Lucian Voinea, Alex Telea, and Jarke J Van Wijk. 2005. CVSscan: visualization of code evolution. In Proceedings of the 2005 ACM symposium on Software visualization. 47–56.
 
-  - \[52\] Lucian Voinea, Alex Telea, and Jarke J Van Wijk. 2005. CVSscan: visualization of code evolution. In Proceedings of the 2005 ACM symposium on Software visualization. 47–56.
+- \[53\] Lev S Vygotsky. 1978. Mind in society: The development of higher psychological processes. Vol. 86. Harvard university press.
 
-  - \[53\] Lev S Vygotsky. 1978. Mind in society: The development of higher psychological processes. Vol. 86. Harvard university press.
+- \[54\] April Yi Wang, Yan Chen, John Joon Young Chung, Christopher Brooks, and Steve Oney. 2021. PuzzleMe: Leveraging Peer Assessment for In-Class Programming Exercises. Proceedings of the ACM on Human-Computer Interaction 5, CSCW2 (2021), 1–24.
 
-  - \[54\] April Yi Wang, Yan Chen, John Joon Young Chung, Christopher Brooks, and Steve Oney. 2021. PuzzleMe: Leveraging Peer Assessment for In-Class Programming Exercises. Proceedings of the ACM on Human-Computer Interaction 5, CSCW2 (2021), 1–24.
+- \[55\] Dakuo Wang, Judith S Olson, Jingwen Zhang, Trung Nguyen, and Gary M Olson. 2015. DocuViz: visualizing collaborative writing. In Proceedings of the 33rd Annual ACM conference on human factors in computing systems. 1865–1874.
 
-  - \[55\] Dakuo Wang, Judith S Olson, Jingwen Zhang, Trung Nguyen, and Gary M Olson. 2015. DocuViz: visualizing collaborative writing. In Proceedings of the 33rd Annual ACM conference on human factors in computing systems. 1865–1874.
+- \[56\] Nathaniel Weinman, Steven M Drucker, Titus Barik, and Robert DeLine. 2021. Fork it: Supporting stateful alternatives in computational notebooks. In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 1–12.
 
-  - \[56\] Nathaniel Weinman, Steven M Drucker, Titus Barik, and Robert DeLine. 2021. Fork it: Supporting stateful alternatives in computational notebooks. In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 1–12.
+- \[57\] Richard Wettel and Michele Lanza. 2008. Codecity: 3d visualization of large-scale software. In Companion of the 30th international conference on Software engineering. 921–922.
 
-  - \[57\] Richard Wettel and Michele Lanza. 2008. Codecity: 3d visualization of large-scale software. In Companion of the 30th international conference on Software engineering. 921–922.
-
-  - \[58\] Moritz Wittenhagen, Christian Cherek, and Jan Borchers. 2016. Chronicler: Interactive exploration of source code history. In Proceedings of the 2016 CHI
-
-    - conference on human factors in computing systems. 3522–3532.
+- \[58\] Moritz Wittenhagen, Christian Cherek, and Jan Borchers. 2016. Chronicler: Interactive exploration of source code history. In Proceedings of the 2016 CHI conference on human factors in computing systems. 3522–3532.
 
 - \[59\] Shiyu Xu, Ashley Ge Zhang, and Steve Oney. 2023. How pairing by code similarity influences discussions in peer learning. In Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems. 1–6.
 

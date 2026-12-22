@@ -534,6 +534,8 @@
     "paragraph_fragments_joined": 3,
     "reviewed_wrap_repairs": 5
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-visions-for-euclase-workshoponcomputationalcreativitychi2009.json.gz",
   "source_tags_sha256": "ea2efd73c2d8fa34873e80f367c2e096df7c513142cb2d65c3e1ae9362dd9c7a"

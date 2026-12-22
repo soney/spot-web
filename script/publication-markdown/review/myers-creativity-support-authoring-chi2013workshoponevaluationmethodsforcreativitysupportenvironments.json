@@ -4,7 +4,7 @@
   "publication_id": "creativity_support_in_authoring_and_backtracking_2013",
   "pdf_sha256": "5896c2425f702d93a96791e1c9a64f4d21ecb837f40ab81dff5cd4b297976222",
   "markdown": "publications/myers-creativity-support-authoring-chi2013workshoponevaluationmethodsforcreativitysupportenvironments.md",
-  "markdown_sha256": "79d3c0b68300485e62f7c00dce7ddf04ebd0193a8d2043e6e6858b97932984ee",
+  "markdown_sha256": "ba3a311fbd619a30741c6bb8dd0082316a62237c461f58e1cb9ae7a755eeb1f3",
   "pages": 4,
   "blocks": [
     {
@@ -676,6 +676,8 @@
     "line_wrap_hyphens_removed": 108,
     "line_wrap_hyphens_retained": 3
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/myers-creativity-support-authoring-chi2013workshoponevaluationmethodsforcreativitysupportenvironments.json.gz",
   "source_tags_sha256": "023e3ad1c25ceba6b48e921750436205cf397f4f94a2a5c6c63a0895e5f1803b"

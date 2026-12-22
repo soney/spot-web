@@ -791,7 +791,7 @@ Programming education at scale remains a vital challenge. Traditional materials 
 
 - \[16\] GRay, J. A., and DiLoReto, M. The effects of student engagement, student satisfaction, and perceived learning in online learning environments. International Journal of Educational Leadership Preparation 11, 1 (2016), n1.
 
-- \[17\] GRudin, J., and Jaces, R. Chatbots, humbots, and the quest for artificial general intelligence. In Proceedings of the 2019 CHI conference on human factors in computing systems (2019), pp. 1–11.
+- \[17\] GRudin, J., and Jacques, R. Chatbots, humbots, and the quest for artificial general intelligence. In Proceedings of the 2019 CHI conference on human factors in computing systems (2019), pp. 1–11.
 
 - \[18\] Guo, P. J. Six opportunities for scientists and engineers to learn programming using ai tools such as chatgpt.
 
@@ -807,15 +807,27 @@ Programming education at scale remains a vital challenge. Traditional materials 
 
 - \[23\] HiRsh-PaseK, K., and BlinKoff, E. Chatgpt: educational friend or foe?
 
-- \[24\] Jain, M., KumaR, P., Kota, R., and Patel, S. N. Evaluating and informing the design of chatbots. In Proceedings of the 2018 designing interactive systems conference (2018), pp. 895–906. \[25\] Jell, L., List, C., and Kipp, M. Towards automated interactive tutoring-focussing on misconceptions and adaptive level-specific feedback. In Proceedings of the 5th European Conference on Software Engineering Education (2023), pp. 226–235. \[26\] Jiang, P., Rayan, J., Dow, S. P., and Xia, H. Graphologue: Exploring large language model responses with interactive diagrams. arXiv preprint arXiv:2305.11473 (2023). \[27\] Johnson, J. W. Benefits and pitfalls of jupyter notebooks in the classroom. In Proceedings of the 21st Annual Conference on Information Technology Education (2020), p. 32–37.
+- \[24\] Jain, M., KumaR, P., Kota, R., and Patel, S. N. Evaluating and informing the design of chatbots. In Proceedings of the 2018 designing interactive systems conference (2018), pp. 895–906.
+
+- \[25\] Jell, L., List, C., and Kipp, M. Towards automated interactive tutoring-focussing on misconceptions and adaptive level-specific feedback. In Proceedings of the 5th European Conference on Software Engineering Education (2023), pp. 226–235.
+
+- \[26\] Jiang, P., Rayan, J., Dow, S. P., and Xia, H. Graphologue: Exploring large language model responses with interactive diagrams. arXiv preprint arXiv:2305.11473 (2023).
+
+- \[27\] Johnson, J. W. Benefits and pitfalls of jupyter notebooks in the classroom. In Proceedings of the 21st Annual Conference on Information Technology Education (2020), p. 32–37.
 
 - \[28\] JoyneR, D. A. Chatgpt in education: Partner or pariah? XRDS: Crossroads, The ACM Magazine for Students 29, 3 (2023), 48–51.
 
 - \[29\] KazemitabaaR, M., Chow, J., Ma, C. K. T., ERicson, B. J., WeintRop, D., and GRossman, T. Studying the effect of ai code generators on supporting novice learners in introductory programming. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (2023), pp. 1–23.
 
-- \[30\] Kim, T. S., Lee, Y., Chang, M., and Kim, J. Cells, generators, and lenses: Design framework for object-oriented interaction with large language models. \[31\] KluyveR, T., Ragan-Kelley, B., PÉRez, F., GRangeR, B. E., BussonnieR, M., FRedeRic, J., Kelley, K., HamRicK, J. B., GRout, J., CoRlay, S., et al. Jupyter notebooks-a publishing format for reproducible computational workflows. Elpub 2016 (2016), 87–90. \[32\] Lee, C., Jung, S., Eun, J., Jeong, M., and Lee, G. G. A situation-based dialogue management using dialogue examples. In 2006 IEEE International Conference on Acoustics Speech and Signal Processing Proceedings (2006), vol. 1, IEEE, pp. I–I.
+- \[30\] Kim, T. S., Lee, Y., Chang, M., and Kim, J. Cells, generators, and lenses: Design framework for object-oriented interaction with large language models.
 
-- \[33\] Leinonen, J., Denny, P., MacNeil, S., SaRsa, S., BeRnstein, S., Kim, J., TRan, A., and Hellas, A. Comparing code explanations created by students and large language models. In Proceedings of the 2023 Conference on Innovation and Technology in Computer Science Education V. 1 (2023), p. 124–130. \[34\] Leinonen, J., Hellas, A., SaRsa, S., Reeves, B., Denny, P., PRatheR, J., and BecKeR, B. A. Using large language models to enhance programming error messages. In Proceedings of the 54th ACM Technical Symposium on Computer Science Education V. 1 (2023), p. 563–569.
+- \[31\] KluyveR, T., Ragan-Kelley, B., PÉRez, F., GRangeR, B. E., BussonnieR, M., FRedeRic, J., Kelley, K., HamRicK, J. B., GRout, J., CoRlay, S., et al. Jupyter notebooks-a publishing format for reproducible computational workflows. Elpub 2016 (2016), 87–90.
+
+- \[32\] Lee, C., Jung, S., Eun, J., Jeong, M., and Lee, G. G. A situation-based dialogue management using dialogue examples. In 2006 IEEE International Conference on Acoustics Speech and Signal Processing Proceedings (2006), vol. 1, IEEE, pp. I–I.
+
+- \[33\] Leinonen, J., Denny, P., MacNeil, S., SaRsa, S., BeRnstein, S., Kim, J., TRan, A., and Hellas, A. Comparing code explanations created by students and large language models. In Proceedings of the 2023 Conference on Innovation and Technology in Computer Science Education V. 1 (2023), p. 124–130.
+
+- \[34\] Leinonen, J., Hellas, A., SaRsa, S., Reeves, B., Denny, P., PRatheR, J., and BecKeR, B. A. Using large language models to enhance programming error messages. In Proceedings of the 54th ACM Technical Symposium on Computer Science Education V. 1 (2023), p. 563–569.
 
 - \[35\] Li, C.-H., Yeh, S.-F., Chang, T.-J., Tsai, M.-H., Chen, K., and Chang, Y.-J. A conversation analysis of non-progress and coping strategies with a banking task-oriented chatbot. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (2020), pp. 1–12.
 
@@ -847,16 +859,36 @@ Programming education at scale remains a vital challenge. Traditional materials 
 
 - \[48\] Reeves, B., SaRsa, S., PRatheR, J., Denny, P., BecKeR, B. A., Hellas, A., Kimmel, B., Powell, G., and Leinonen, J. Evaluating the performance of code generation models for solving parsons problems with small prompt variations. In Proceedings of the 2023 Conference on Innovation and Technology in Computer Science Education V. 1 (2023), p. 299–305.
 
-- \[49\] ResnicK, L. B., AsteRhan, C. S., ClaRKe, S. N., and Schantz, F. Next generation research in dialogic learning. Wiley handbook of teaching and learning (2018), 323–338. \[50\] Santos TeixeiRa, M., and DRagoni, M. A review of plan-based approaches for dialogue management. Cognitive Computation 14, 3 (2022), 1019– 1038. \[51\] SaRsa, S., Denny, P., Hellas, A., and Leinonen, J. Automatic generation of programming exercises and code explanations using large language models. In Proceedings of the 2022 ACM Conference on International Computing Education Research - Volume 1 (2022), p. 27–43. \[52\] ShaffeR, C. A., KaRaviRta, V., KoRhonen, A., and Naps, T. L. Opendsa: Beginning a community active-ebook project. In Proceedings of the 11th Koli Calling International Conference on Computing Education Research (2011), p. 112–117. \[53\] Smith, D. H., Hao, Q., Hundhausen, C. D., JagodzinsKi, F., MyeRs-Dean, J., and JaegeR, K. Towards modeling student engagement with interactive computing textbooks: An empirical study. In Proceedings of the 52nd ACM Technical Symposium on Computer Science Education (2021), p. 914–920. \[54\] Suh, S., Min, B., Palani, S., and Xia, H. Sensecape: Enabling multilevel exploration and sensemaking with large language models. arXiv preprint arXiv:2305.11483 (2023).
+- \[49\] ResnicK, L. B., AsteRhan, C. S., ClaRKe, S. N., and Schantz, F. Next generation research in dialogic learning. Wiley handbook of teaching and learning (2018), 323–338.
 
-- \[55\] Tang, J., Zhao, T., Xiong, C., Liang, X., Xing, E. P., and Hu, Z. Target-guided open-domain conversation. arXiv preprint arXiv:1905.11553 (2019). \[56\] TanpRaseRt, T., Fels, S. S., Sinnamon, L., and Yoon, D. Scripted vicarious dialogues: Educational video augmentation method for increasing isolated students’ engagement. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (2023), pp. 1–25. \[57\] Team, C. Character.ai, 2023. Accessed: 2023-09-01.
+- \[50\] Santos TeixeiRa, M., and DRagoni, M. A review of plan-based approaches for dialogue management. Cognitive Computation 14, 3 (2022), 1019– 1038.
+
+- \[51\] SaRsa, S., Denny, P., Hellas, A., and Leinonen, J. Automatic generation of programming exercises and code explanations using large language models. In Proceedings of the 2022 ACM Conference on International Computing Education Research - Volume 1 (2022), p. 27–43.
+
+- \[52\] ShaffeR, C. A., KaRaviRta, V., KoRhonen, A., and Naps, T. L. Opendsa: Beginning a community active-ebook project. In Proceedings of the 11th Koli Calling International Conference on Computing Education Research (2011), p. 112–117.
+
+- \[53\] Smith, D. H., Hao, Q., Hundhausen, C. D., JagodzinsKi, F., MyeRs-Dean, J., and JaegeR, K. Towards modeling student engagement with interactive computing textbooks: An empirical study. In Proceedings of the 52nd ACM Technical Symposium on Computer Science Education (2021), p. 914–920.
+
+- \[54\] Suh, S., Min, B., Palani, S., and Xia, H. Sensecape: Enabling multilevel exploration and sensemaking with large language models. arXiv preprint arXiv:2305.11483 (2023).
+
+- \[55\] Tang, J., Zhao, T., Xiong, C., Liang, X., Xing, E. P., and Hu, Z. Target-guided open-domain conversation. arXiv preprint arXiv:1905.11553 (2019).
+
+- \[56\] TanpRaseRt, T., Fels, S. S., Sinnamon, L., and Yoon, D. Scripted vicarious dialogues: Educational video augmentation method for increasing isolated students’ engagement. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (2023), pp. 1–25.
+
+- \[57\] Team, C. Character.ai, 2023. Accessed: 2023-09-01.
 
 - \[58\] Teo, P. Teaching for the 21st century: A case for dialogic pedagogy. Learning, Culture and Social Interaction 21 (2019), 170–178.
 
-- \[59\] Wang, A. Y., and Chilana, P. K. Designing curated conversation-driven explanations for communicating complex technical concepts. In 2019 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC) (2019), IEEE, pp. 211–215. \[60\] Wang, A. Y., Head, A., Zhang, A. G., Oney, S., and BRooKs, C. Colaroid: A literate programming approach for authoring explorable multi-stage tutorials. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (2023), pp. 1–22. \[61\] Wang, A. Y., Wu, Z., BRooKs, C., and Oney, S. Callisto: Capturing the ”why” by connecting conversations with computational narratives. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (2020), pp. 1–13.
+- \[59\] Wang, A. Y., and Chilana, P. K. Designing curated conversation-driven explanations for communicating complex technical concepts. In 2019 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC) (2019), IEEE, pp. 211–215.
+
+- \[60\] Wang, A. Y., Head, A., Zhang, A. G., Oney, S., and BRooKs, C. Colaroid: A literate programming approach for authoring explorable multi-stage tutorials. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (2023), pp. 1–22.
+
+- \[61\] Wang, A. Y., Wu, Z., BRooKs, C., and Oney, S. Callisto: Capturing the ”why” by connecting conversations with computational narratives. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (2020), pp. 1–13.
 
 - \[62\] WegeRif, R. Dialogic education and technology: Expanding the space of learning, vol. 7. Springer Science &amp; Business Media, 2007.
 
-- \[63\] Wood, A. K., Galloway, R. K., SinclaiR, C., and HaRdy, J. Teacher-student discourse in active learning lectures: case studies from undergraduate physics. Teaching in Higher Education 23, 7 (2018), 818–834. \[64\] Xie, T., Yang, X., Lin, A. S., Wu, F., Hashimoto, K., Q, J., Kang, Y. M., Yin, W., Wang, H., Yavuz, S., et al. Converse: A tree-based modular task-oriented dialogue system. arXiv preprint arXiv:2203.12187 (2022).
+- \[63\] Wood, A. K., Galloway, R. K., SinclaiR, C., and HaRdy, J. Teacher-student discourse in active learning lectures: case studies from undergraduate physics. Teaching in Higher Education 23, 7 (2018), 818–834.
+
+- \[64\] Xie, T., Yang, X., Lin, A. S., Wu, F., Hashimoto, K., Qu, J., Kang, Y. M., Yin, W., Wang, H., Yavuz, S., et al. Converse: A tree-based modular task-oriented dialogue system. arXiv preprint arXiv:2203.12187 (2022).
 
 - \[65\] ZamoRa, J. I’m sorry, dave, i’m afraid i can’t do that: Chatbot perception and expectations. In Proceedings of the 5th international conference on human agent interaction (2017), pp. 253–260.

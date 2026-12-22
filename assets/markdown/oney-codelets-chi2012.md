@@ -373,11 +373,9 @@ We thank Mira Dontcheva, Brad Myers, our participants, and the many researchers 
 
 - 1. Bergman, L., Castelli, V., Lau, T., and Oblinger, D. DocWizards: A System for Authoring Follow-me Documentation Wizards. In Proc. UIST, (2005), 191–200.
 
-- 2. Brandt, J., Dontcheva, M., Weskamp, M., Klemmer, S.R., and Francisco, S. Example-Centric Programming: Integrat-
-
 <a id="page-10"></a>
 
-ing Web Search into the Development Environment. In Proc. CHI, (2010), 513–522.
+- 2. Brandt, J., Dontcheva, M., Weskamp, M., Klemmer, S.R., and Francisco, S. Example-Centric Programming: Integrating Web Search into the Development Environment. In Proc. CHI, (2010), 513–522.
 
 - 3. Brandt, J., Guo, P.J., Lewenstein, J., Dontcheva, M., Klemmer, S.R., and Francisco, S. Two Studies of Opportunistic Programming: Interleaving Web Foraging, Learning, and Writing Code. In Proc. CHI, (2009), 1589–1598.
 

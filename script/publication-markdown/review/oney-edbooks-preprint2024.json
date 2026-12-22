@@ -4,7 +4,7 @@
   "publication_id": "edbooks_ai_enhanced_interactive_narratives_for_programming_education_2024",
   "pdf_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
   "markdown": "publications/oney-edbooks-preprint2024.md",
-  "markdown_sha256": "80cf4cf1aa2f380ebfb3660d8dc8e1998d58ffa17fe5e7d8ce0851856bed8079",
+  "markdown_sha256": "3deadcb29c884465b316c085c81962a6cda6dcb99726b169d5d154d3f0d75d58",
   "pages": 23,
   "blocks": [
     {
@@ -1528,7 +1528,7 @@
         503.6622314453125,
         681.3295288085938
       ],
-      "sha256": "22258f6ffa3a628ff3ec859649954fc67633134f111172c5ef87204c29ea9d5d",
+      "sha256": "04434602cf171b84b7f0930d96a686f5dc05420a7c14161437cbc165d79172cb",
       "kind": "figure",
       "alt": "Figure 5. A dialog message introduces clearing the current cache with the _write_to_file function and notes edits to file_1.py and file_2.py. A side-by-side code diff shows the earlier file on the left and the new version on the right, with a newly added clear_cache function highlighted in green."
     },
@@ -1565,12 +1565,12 @@
       "node": "1297:0",
       "page": 14,
       "bbox": [
-        392.8039855957031,
-        111.73584747314453,
-        541.525634765625,
-        249.11300659179688
+        398.5,
+        111.69999694824219,
+        541.5,
+        246.0
       ],
-      "sha256": "735f7507abd4a610d52a9a73ca7bf4226bea34ed1642b3590bdc7abb9eb24e97",
+      "sha256": "66e0df9565c8bd5ce6e0a3acd037ffc675a3885bcf819c81377b18186b24fbce",
       "kind": "figure",
       "alt": "Five pairs of box plots compare Web+GPT and EDBook: number of LLM questions, learning time, assessment time, assessment score, and attempts at example code. Mean values are respectively 3.45 versus 3.30 questions; 1389.90 versus 1817.85 seconds of learning; 575.0 versus 543.6 seconds of assessment; scores 1.35 versus 1.50; and 0.40 versus 0.95 example attempts. Learning time and example attempts differ significantly, as marked in Table 2."
     },
@@ -1717,6 +1717,10 @@
     "script_runs_positioned": 60,
     "reviewed_wrap_repairs": 2
   },
+  "cleanup": {
+    "references_separated": 16
+  },
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/oney-edbooks-preprint2024.json.gz",
   "source_tags_sha256": "6c50ccc3ec021d7d9f21ec066d3a4b12c3c3cc838ec317b2d0d601e7aaad3d38"

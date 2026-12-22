@@ -104,9 +104,7 @@ The authors thank Mengyan Wu and Chris Brooks for their work on the VSCode Telem
 
 - \[1\] Philip J. Guo. 2015. Codeopticon: Real-Time, One-To-Many Human Tutoring for Computer Programming. In Proceedings of the 28th Annual ACM Symposium on User Interface Software &amp; Technology (Charlotte, NC, USA) (UIST ’15). Association for Computing Machinery, New York, NY, USA, 599–608. [https://doi.org/10.1145/](<https://doi.org/10.1145/2807442.2807469>) [2807442.2807469](<https://doi.org/10.1145/2807442.2807469>)
 
-- \[2\] April Yi Wang, Yan Chen, John Joon Young Chung, Christopher Brooks, and Steve Oney. 2021. Puzzleme: Leveraging peer assessment for in-class programming exercises. Proceedings of the ACM on Human-Computer Interaction 5, CSCW2
-
-(2021), 1–24.
+- \[2\] April Yi Wang, Yan Chen, John Joon Young Chung, Christopher Brooks, and Steve Oney. 2021. Puzzleme: Leveraging peer assessment for in-class programming exercises. Proceedings of the ACM on Human-Computer Interaction 5, CSCW2 (2021), 1–24.
 
 - \[3\] Ashley Ge Zhang, Yan Chen, and Steve Oney. 2023. VizProg: Identifying Misunderstandings By Visualizing Students’ Coding Progress. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (, Hamburg, Germany,) (CHI ’23). Association for Computing Machinery, New York, NY, USA, Article 596, 16 pages. [https://doi.org/10.1145/3544548.3581516](<https://doi.org/10.1145/3544548.3581516>)
 

@@ -520,9 +520,7 @@ Special thanks to our colleagues Maarten Bos, Kelly Mack, and Aletta Hiemstra fo
 
 - \[21\] Juho Kim, Philip J Guo, Daniel T Seaton, Piotr Mitros, Krzysztof Z Gajos, and Robert C Miller. 2014. Understanding in-video dropouts and interaction peaks inonline lecture videos. In Proceedings of the first ACM conference on Learning@ scale conference. ACM, 31–40.
 
-- \[22\] Ranjay A Krishna, Kenji Hata, Stephanie Chen, Joshua Kravitz, David A Shamma, Li Fei-Fei, and Michael S Bernstein. 2016. Embracing error to enable rapid
-
-- crowdsourcing. In Proceedings of the 2016 CHI conference on human factors in computing systems. ACM, 3167–3179.
+- \[22\] Ranjay A Krishna, Kenji Hata, Stephanie Chen, Joshua Kravitz, David A Shamma, Li Fei-Fei, and Michael S Bernstein. 2016. Embracing error to enable rapid crowdsourcing. In Proceedings of the 2016 CHI conference on human factors in computing systems. ACM, 3167–3179.
 
 - \[23\] Gierad Laput, Walter S Lasecki, Jason Wiese, Robert Xiao, Jeffrey P Bigham, and Chris Harrison. 2015. Zensors: Adaptive, rapidly deployable, human-intelligent sensor feeds. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems. ACM, 1935–1944.
 
@@ -532,13 +530,19 @@ Special thanks to our colleagues Maarten Bos, Kelly Mack, and Aletta Hiemstra fo
 
 - \[26\] David Merritt, Jasmine Jones, Mark S Ackerman, and Walter S Lasecki. 2017. Kurator: Using The Crowd to Help Families With Personal Curation Tasks.. In CSCW. 1835–1849.
 
-- \[27\] Vikram Mohanty, David Thames, Sneha Mehta, and Kurt Luther. 2019. Photo sleuth: combining human expertise and face recognition to identify historical portraits. In Proceedings of the 24th International Conference on Intelligent User Interfaces. ACM, 547–557. \[28\] Alessandro Ortis, Giovanni Maria Farinella, Valeria D’amico, Luca Addesso, Giovanni Torrisi, and Sebastiano Battiato. 2015. RECfusion: Automatic Video Curation Driven by Visual Content Popularity. In Proceedings of the 23rd ACM International Conference on Multimedia (Brisbane, Australia) (MM ’15). ACM, New York, NY, USA, 1179–1182. [https://doi.org/10.1145/2733373.2806311](<https://doi.org/10.1145/2733373.2806311>) \[29\] Amy Pavel, Dan B Goldman, Björn Hartmann, and Maneesh Agrawala. 2016. VidCrit: Video-based Asynchronous Video Review. In Proceedings of the 29th Annual Symposium on User Interface Software and Technology. ACM, 517–528.
+- \[27\] Vikram Mohanty, David Thames, Sneha Mehta, and Kurt Luther. 2019. Photo sleuth: combining human expertise and face recognition to identify historical portraits. In Proceedings of the 24th International Conference on Intelligent User Interfaces. ACM, 547–557.
+
+- \[28\] Alessandro Ortis, Giovanni Maria Farinella, Valeria D’amico, Luca Addesso, Giovanni Torrisi, and Sebastiano Battiato. 2015. RECfusion: Automatic Video Curation Driven by Visual Content Popularity. In Proceedings of the 23rd ACM International Conference on Multimedia (Brisbane, Australia) (MM ’15). ACM, New York, NY, USA, 1179–1182. [https://doi.org/10.1145/2733373.2806311](<https://doi.org/10.1145/2733373.2806311>)
+
+- \[29\] Amy Pavel, Dan B Goldman, Björn Hartmann, and Maneesh Agrawala. 2016. VidCrit: Video-based Asynchronous Video Review. In Proceedings of the 29th Annual Symposium on User Interface Software and Technology. ACM, 517–528.
 
 - \[30\] Reddit. 2019. Reddit Video. https://www.reddit.com/r/videos/.
 
 - \[31\] Miriam Redi, Neil OHare, Rossano Schifanella, Michele Trevisiol, and Alejandro Jaimes. 2014. 6 seconds of sound and vision: Creativity in micro-videos. In Computer Vision and Pattern Recognition (CVPR), 2014 IEEE Conference on. IEEE, 4272–4279.
 
-- \[32\] Elliot Salisbury, Sebastian Stein, and Sarvapali Ramchurn. 2015. Crowdar: augmenting live video with a real-time crowd. In Third AAAI Conference on Human Computation and Crowdsourcing. \[33\] David A Shamma, Lyndon Kennedy, Jia Li, Bart Thomee, Haojian Jin, and Jeff Yuan. 2016. Finding weather photos: Community-supervised methods for editorial curation of online sources. In Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work &amp; Social Computing. 86–96.
+- \[32\] Elliot Salisbury, Sebastian Stein, and Sarvapali Ramchurn. 2015. Crowdar: augmenting live video with a real-time crowd. In Third AAAI Conference on Human Computation and Crowdsourcing.
+
+- \[33\] David A Shamma, Lyndon Kennedy, Jia Li, Bart Thomee, Haojian Jin, and Jeff Yuan. 2016. Finding weather photos: Community-supervised methods for editorial curation of online sources. In Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work &amp; Social Computing. 86–96.
 
 - \[34\] Snap. 2018. Brand Safety. https://support.snapchat.com/en-US/a/brand-safety.
 

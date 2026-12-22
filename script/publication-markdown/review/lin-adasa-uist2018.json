@@ -4,7 +4,7 @@
   "publication_id": "adasa_a_conversational_in_vehicle_digital_assistant_for_advanced_driver_assistance_features_2018",
   "pdf_sha256": "06528e3eff09a79b3b1d5cf0becadd29c76a0f50c26a02b33dc087ca6d72e90f",
   "markdown": "publications/lin-adasa-uist2018.md",
-  "markdown_sha256": "b15b9b3cff81d13a5b6957dddfdc7ea65e3f5788f9008216f61910fae5b3cfa2",
+  "markdown_sha256": "3d4b3c9aee632d92bb4d8251a7c74f8aedee7fc7712b04712c7743897351d0da",
   "pages": 12,
   "blocks": [
     {
@@ -1236,6 +1236,11 @@
     "reviewed_wrap_repairs": 7,
     "script_runs_positioned": 11
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/lin-adasa-uist2018.json.gz",
   "source_tags_sha256": "1409597cbeddd675645b131f34c3c89ee6b93d1464324598d11fb80984c0dbff"

@@ -4,7 +4,7 @@
   "publication_id": "improving_advising_relationships_between_phd_students_and_faculty_in_human_computer_interaction_2024",
   "pdf_sha256": "a6418fdb68574726d8f88b19580d0c016a5e5134e25a2ff411cc41107b16cf13",
   "markdown": "publications/im-improving-advising-relationships-chiea2024.md",
-  "markdown_sha256": "3128e3a4330c0d82c6938001cb3286921ed69dedb6cff28e90998197af65a322",
+  "markdown_sha256": "2512c41b1bf3ac04c7e930b49e15f88f614ec2ff960c31626837cd8e782123fe",
   "pages": 4,
   "blocks": [
     {
@@ -589,6 +589,11 @@
     "reviewed_wrap_repairs": 2,
     "script_runs_positioned": 2
   },
+  "cleanup": {
+    "reference_fragments_joined": 2,
+    "sentence_links_narrowed": 15
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/im-improving-advising-relationships-chiea2024.json.gz",
   "source_tags_sha256": "cf063854d3d89ef56a5f052c59c3c92d7c0c346653f48894a4ae002927f0f0a3"

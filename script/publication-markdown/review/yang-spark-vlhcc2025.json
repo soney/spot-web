@@ -4,7 +4,7 @@
   "publication_id": "spark_real_time_monitoring_of_multi_faceted_programming_exercises_2025",
   "pdf_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
   "markdown": "publications/yang-spark-vlhcc2025.md",
-  "markdown_sha256": "3e13e4c3859b2d0ba57cbd4bf398255acdd86df6c64d50da850fe242170a65d4",
+  "markdown_sha256": "3031117b6c7f2adac9397011576f7192a61ba2bedb31a4fa8a3781d606d8bd78",
   "pages": 12,
   "blocks": [
     {
@@ -1270,6 +1270,10 @@
     "line_wrap_hyphens_retained": 22,
     "script_runs_positioned": 3
   },
+  "cleanup": {
+    "references_separated": 5
+  },
+  "reviewed_edits": 7,
   "review_notes": [],
   "source_tags": "source-tags/yang-spark-vlhcc2025.json.gz",
   "source_tags_sha256": "20028035ef44a93d197e4ad9c90385226ff5f3a79e4591f3fd98bc5699e02517"

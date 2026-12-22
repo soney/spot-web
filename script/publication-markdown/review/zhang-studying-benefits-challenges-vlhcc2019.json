@@ -625,6 +625,8 @@
     "line_wrap_hyphens_retained": 5,
     "script_runs_positioned": 2
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-studying-benefits-challenges-vlhcc2019.json.gz",
   "source_tags_sha256": "c5cd19572bec23bd286f86f978c91a7507f840ab3c97fd125b283b26b969150c"

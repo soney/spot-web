@@ -40,8 +40,6 @@ Figure 1: System Overview of VRCopilot. 1) Automatic Creation: Users can use voi
 
 Immersive authoring provides an intuitive medium for users to create 3D scenes via direct manipulation in Virtual Reality (VR). Recent advances in generative AI have enabled the automatic creation of realistic 3D layouts. However, it is unclear how capabilities of generative AI can be used in immersive authoring to support fluid interactions, user agency, and creativity. We introduce VRCopilot, a mixed-initiative system that integrates pre-trained generative AI models into immersive authoring to facilitate human-AI co-creation in VR. VRCopilot presents multimodal interactions to support rapid prototyping and iterations with AI, and intermediate representations such as wireframes to augment user controllability over the created content. Through a series of user studies, we evaluated the potential and challenges in manual, scaffolded, and automatic creation in immersive authoring. We found that scaffolded creation using wireframes enhanced the user agency compared to automatic creation. We also found that manual creation via multimodal specification offers the highest sense of creativity and agency.
 
-
-
 ## CCS CONCEPTS
 
 - Human-centered computing → Interactive systems and tools; Virtual reality.
@@ -450,9 +448,7 @@ We would like to thank Bella Palumbi for her help in system implementation. We w
 
 - \[21\] Huan Fu, Bowen Cai, Lin Gao, Ling-Xiao Zhang, Jiaming Wang, Cao Li, Qixun Zeng, Chengyue Sun, Rongfei Jia, Binqiang Zhao, et al. 2021. 3d-front: 3d furnished rooms with layouts and semantics. In Proceedings of the IEEE/CVF International Conference on Computer Vision. 10933–10942.
 
-- \[22\] Jun Gao, Tianchang Shen, Zian Wang, Wenzheng Chen, Kangxue Yin, Daiqing Li, Or Litany, Zan Gojcic, and Sanja Fidler. 2022. Get3d: A generative model of high quality 3d textured shapes learned from images. Advances In Neural Information
-
-  - Processing Systems 35 (2022), 31841–31854.
+- \[22\] Jun Gao, Tianchang Shen, Zian Wang, Wenzheng Chen, Kangxue Yin, Daiqing Li, Or Litany, Zan Gojcic, and Sanja Fidler. 2022. Get3d: A generative model of high quality 3d textured shapes learned from images. Advances In Neural Information Processing Systems 35 (2022), 31841–31854.
 
 - \[23\] Google. 2016. Google Tilt Brush. [https://www.tiltbrush.com/](<https://www.tiltbrush.com/>)
 
@@ -524,9 +520,7 @@ We would like to thank Bella Palumbi for her help in system implementation. We w
 
 - \[56\] Unreal. 2022. Unreal Editor VR Mode. [https://docs.unrealengine.com/5.0/en-](<https://docs.unrealengine.com/5.0/en-US/vr-mode-in-unreal-editor/>) [US/vr-mode-in-unreal-editor/](<https://docs.unrealengine.com/5.0/en-US/vr-mode-in-unreal-editor/>)
 
-- \[57\] Kai Wang, Yu-An Lin, Ben Weissmann, Manolis Savva, Angel X Chang, and Daniel Ritchie. 2019. Planit: Planning and instantiating indoor scenes with
-
-  relation graph and spatial prior networks. ACM Transactions on Graphics (TOG) 38, 4 (2019), 1–15.
+- \[57\] Kai Wang, Yu-An Lin, Ben Weissmann, Manolis Savva, Angel X Chang, and Daniel Ritchie. 2019. Planit: Planning and instantiating indoor scenes with relation graph and spatial prior networks. ACM Transactions on Graphics (TOG) 38, 4 (2019), 1–15.
 
 - \[58\] Kai Wang, Manolis Savva, Angel X Chang, and Daniel Ritchie. 2018. Deep convolutional priors for indoor scene synthesis. ACM Transactions on Graphics (TOG) 37, 4 (2018), 1–14.
 

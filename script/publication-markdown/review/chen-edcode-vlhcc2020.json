@@ -4,7 +4,7 @@
   "publication_id": "edcode_towards_personalized_support_at_scale_for_remote_assistance_in_cs_education_2020",
   "pdf_sha256": "5d560237b2fad4e68048792072e8877f9aa07a7a9a6dc73d790a128c7de05b1c",
   "markdown": "publications/chen-edcode-vlhcc2020.md",
-  "markdown_sha256": "9ec6e7aa8096ef2721e04010593861b506309b067ada841c9aec5308ac7e0952",
+  "markdown_sha256": "e312087e550a03ebff7253258095147a15f9c5310671671be33e2c32286012ab",
   "pages": 5,
   "blocks": [
     {
@@ -553,6 +553,8 @@
     "line_wrap_hyphens_retained": 3,
     "script_runs_positioned": 2
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/chen-edcode-vlhcc2020.json.gz",
   "source_tags_sha256": "0b9279785d6279498264e2fe3288fb323363cf1aff589e7ab23d41c1df46e277"

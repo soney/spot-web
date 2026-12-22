@@ -50,10 +50,10 @@ Previous studies have pointed out that today’s tools are not suitable for inte
 
 ## 6. References
 
-\[1\] B. A. Myers, S. Y. Park, Y. Nakano et al., “How Designers Design and Program Interactive Behaviors,” IEEE Symposium on Visual Languages and Human-Centric Computing,, pp. 177-184, 2008.
+- \[1\] B. A. Myers, S. Y. Park, Y. Nakano et al., “How Designers Design and Program Interactive Behaviors,” IEEE Symposium on Visual Languages and Human-Centric Computing,, pp. 177-184, 2008.
 
-\[2\] J. Brandt, P. J. Guo, J. Lewenstein et al., “Two studies of opportunistic programming: interleaving web foraging, learning, and writing code,” Proceedings of the 27th international conference on Human factors in computing systems, 2009.
+- \[2\] J. Brandt, P. J. Guo, J. Lewenstein et al., “Two studies of opportunistic programming: interleaving web foraging, learning, and writing code,” Proceedings of the 27th international conference on Human factors in computing systems, 2009.
 
-\[3\] S. Y. Park, B. Myers, and A. Ko, “Designers' Natural Descriptions of Interactive Behaviors,” IEEE Symposium on Visual Languages and Human-Centric Computing, pp. 185- 188, 2008.
+- \[3\] S. Y. Park, B. Myers, and A. Ko, “Designers' Natural Descriptions of Interactive Behaviors,” IEEE Symposium on Visual Languages and Human-Centric Computing, pp. 185- 188, 2008.
 
-\[4\] S. Oney, and B. Myers, “FireCrystal: Understanding Interactive Behaviors in Dynamic Web Pages,” Visual Languages and Human-Centric Computing, 2009 (to appear).
+- \[4\] S. Oney, and B. Myers, “FireCrystal: Understanding Interactive Behaviors in Dynamic Web Pages,” Visual Languages and Human-Centric Computing, 2009 (to appear).

@@ -4,7 +4,7 @@
   "publication_id": "convomap_interactive_visualizations_for_exploring_complex_conversations_in_multi_agent_systems_2025",
   "pdf_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
   "markdown": "publications/zhang-convomap-vlhcc2025.md",
-  "markdown_sha256": "0e39ae542b5dd178f54d62606498778fb5bacf85e939850d0a86e31b5ec48cac",
+  "markdown_sha256": "e0b014fc90dc5de2f4c66c7e984e77bf329ef1755071785a6c19991a8a14c2f3",
   "pages": 12,
   "blocks": [
     {
@@ -1198,6 +1198,10 @@
     "reviewed_wrap_repairs": 2,
     "script_runs_positioned": 45
   },
+  "cleanup": {
+    "references_separated": 1
+  },
+  "reviewed_edits": 6,
   "review_notes": [],
   "source_tags": "source-tags/zhang-convomap-vlhcc2025.json.gz",
   "source_tags_sha256": "2b44a75c01bfe874a094018aae6d2dc5ed6e11808c6f4a1d314675364e285beb"

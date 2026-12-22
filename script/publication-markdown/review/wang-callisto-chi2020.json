@@ -4,7 +4,7 @@
   "publication_id": "callisto_capturing_the_why_by_connecting_conversations_with_computational_narratives_2020",
   "pdf_sha256": "d45d8f39953a038dceb2395a2d9b61263fbb1df531d88f05df80cef886064c79",
   "markdown": "publications/wang-callisto-chi2020.md",
-  "markdown_sha256": "c2053ad9a0782df67fe47dcdd73e022b02c32349611a6ebd044cbc821d1b506f",
+  "markdown_sha256": "ed8506373a8f3f86fb40ae5e4f373b26bc18313de9c7052146651c76a7768e5e",
   "pages": 13,
   "blocks": [
     {
@@ -2022,12 +2022,17 @@
   "code_layout": [],
   "normalization": {
     "frontmatter_notices_grouped": 1,
-    "line_wrap_hyphens_removed": 218,
+    "line_wrap_hyphens_removed": 221,
     "paragraph_fragments_joined": 13,
-    "line_wrap_hyphens_retained": 11,
+    "line_wrap_hyphens_retained": 12,
     "reviewed_wrap_repairs": 5,
     "script_runs_positioned": 13
   },
+  "cleanup": {
+    "reference_fragments_joined": 15,
+    "sentence_links_narrowed": 36
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-callisto-chi2020.json.gz",
   "source_tags_sha256": "c59b00a8f1cf63bf21e31e7756ec7c9d1002efcccaa921fbd856f8373cd20530"

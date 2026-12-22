@@ -4,7 +4,7 @@
   "publication_id": "improving_crowd_supported_gui_testing_with_structural_guidance_2020",
   "pdf_sha256": "af864c8939000d55dab47cbe23ae54e19042792d6296505c480fdd49e37f71bc",
   "markdown": "publications/chen-improving-crowd-supported-gui-chi2020.md",
-  "markdown_sha256": "4f777c5c50be9a867707c6bbdfc5760f8320442043db25722950bdb52271f2c6",
+  "markdown_sha256": "0e985aced157fca3ba5b9edb40d0bd0f144226ccbc94ce91312cf157e2875fe3",
   "pages": 13,
   "blocks": [
     {
@@ -1228,10 +1228,14 @@
   "code_layout": [],
   "normalization": {
     "frontmatter_notices_grouped": 1,
-    "line_wrap_hyphens_removed": 134,
+    "line_wrap_hyphens_removed": 143,
     "line_wrap_hyphens_retained": 12,
     "script_runs_positioned": 40
   },
+  "cleanup": {
+    "sentence_links_narrowed": 44
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/chen-improving-crowd-supported-gui-chi2020.json.gz",
   "source_tags_sha256": "651afc7af82056d48294bbcd8b447ec939c75794e2834c6bafc46792dc391b8e"

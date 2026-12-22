@@ -4,7 +4,7 @@
   "publication_id": "expert_crowd_support_systems_for_software_developers_2016",
   "pdf_sha256": "ccb706263b3430d2c5a6dedaa8e00744e3761731640a82bf40e93ae39ef7a0b9",
   "markdown": "publications/chen-expert-crowd-support-ci2016.md",
-  "markdown_sha256": "fc10f227258a2ef9ea7a471d0fe6a28fc8d884190560998b9dd05939fca09f04",
+  "markdown_sha256": "fc39368c0c8386dbad18ab6e9e2b51a9d03fe039004e43c414d9ca22178e9d3c",
   "pages": 4,
   "blocks": [
     {
@@ -401,6 +401,8 @@
     "line_wrap_hyphens_removed": 33,
     "line_wrap_hyphens_retained": 9
   },
+  "cleanup": {},
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/chen-expert-crowd-support-ci2016.json.gz",
   "source_tags_sha256": "3559b1c1dd09a8f2ab7dea0340687e378cb743c36f1896025f07024eb71e3d0f"

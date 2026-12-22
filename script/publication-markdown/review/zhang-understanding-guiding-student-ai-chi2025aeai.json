@@ -4,7 +4,7 @@
   "publication_id": "understanding_and_guiding_student_ai_interaction_in_future_programming_education_2025",
   "pdf_sha256": "2b5954538ebf495d1cc1302a23302f13333046adc46d28e43074e5b6288b6965",
   "markdown": "publications/zhang-understanding-guiding-student-ai-chi2025aeai.md",
-  "markdown_sha256": "59c1690300df528ccc68678864ab7b5294a27c903491e5976d09bc5aa7774725",
+  "markdown_sha256": "ece22e1ef6282b0ad49b35ab822c6594f51ed41ce990c340da85c1e4feb6bb82",
   "pages": 4,
   "blocks": [
     {
@@ -475,12 +475,12 @@
       "node": "523:0",
       "page": 3,
       "bbox": [
-        51.79800033569336,
-        81.68460083007812,
-        459.33172607421875,
-        249.68600463867188
+        51.79999923706055,
+        81.69999694824219,
+        425.0,
+        249.6999969482422
       ],
-      "sha256": "b71c02d8667e162ae7a18dcb222f7286b1c9da0639eb36c489d7d2cc4970001e",
+      "sha256": "2bc174e9fc72185552ce1396fedfc718978db9f4eacaaaa21e2b00883403bb59",
       "kind": "figure",
       "alt": "Figure 1. Proposed instructor dashboard. The class overview has an AI-use frequency bar chart; topic badges for debugging, conceptual explanation, and syntax help; and red alerts for potential plagiarism, suspicious patterns, and under-utilization. The individual-student view groups students into clusters and shows a timeline of AI queries above plus and minus symbols for code edits. A syntax-help query and a potential-plagiarism alert are attached to one student’s timeline."
     }
@@ -495,6 +495,10 @@
     "reviewed_wrap_repairs": 2,
     "line_wrap_hyphens_retained": 1
   },
+  "cleanup": {
+    "references_separated": 2
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-understanding-guiding-student-ai-chi2025aeai.json.gz",
   "source_tags_sha256": "677a6163ab89300bf36b74b2625b2d6f1869bc8398db3ac4f825b2e073d29e62"

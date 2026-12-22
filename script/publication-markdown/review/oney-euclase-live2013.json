@@ -581,6 +581,8 @@
     "reviewed_wrap_repairs": 2,
     "script_runs_positioned": 3
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-euclase-live2013.json.gz",
   "source_tags_sha256": "21298582b58e88db91c6813050ca643b3562dcabebe02676a9d0300c8c4f6798"

@@ -318,7 +318,7 @@ Figure [5](<#page-6>)(d) shows the reverse process, in which the model computes 
 
 Table 4. Top-ranked NL utterances based on code context. The code context is plt.hist@log. The collection of NL utterances are extracted from the titles of the Stack Overflow posts that are tagged matplotlib.
 
-In addition to being able to perform the above prediction tasks, the vectors learned by the neural network also captures the regularities of the code elements. One aspect of such regularities is analogous relations between code n- grams. Figure [6](<#page-7>) demonstrates this feature. The vectors V<sub>X</sub>’s of four “symmetric” pairs of functions are visualized in a 2D plot. Such relations can be potentially used to complete a prediction based on existing context. For example, if the user has called plt.xlim, plt.ylim, plt.xlabel, then the model can complete the analogy and recommend plt.ylabel.
+In addition to being able to perform the above prediction tasks, the vectors learned by the neural network also captures the regularities of the code elements. One aspect of such regularities is analogous relations between code n-grams. Figure [6](<#page-7>) demonstrates this feature. The vectors V<sub>X</sub>’s of four “symmetric” pairs of functions are visualized in a 2D plot. Such relations can be potentially used to complete a prediction based on existing context. For example, if the user has called plt.xlim, plt.ylim, plt.xlabel, then the model can complete the analogy and recommend plt.ylabel.
 
 ## USER INTERFACE
 
@@ -479,11 +479,9 @@ We thank Adobe for providing funding for this research. We also thank our review
 
 - 2. Allamanis, M., Tarlow, D., Gordon, A., and Wei, Y. Bimodal modelling of source code and natural language. In Proceedings of The 32<sup>nd</sup> International Conference on Machine Learning (2015), 2123–2132.
 
-- 3. Bajracharya, S. K., Ossher, J., and Lopes, C. V. Leveraging usage similarity for effective retrieval of examples in code repositories. In Proceedings of the
-
 <a id="page-11"></a>
 
-18<sup>th</sup> ACM SIGSOFT International Symposium on Foundations of Software Engineering, FSE ’10, ACM (2010), 157–166.
+- 3. Bajracharya, S. K., Ossher, J., and Lopes, C. V. Leveraging usage similarity for effective retrieval of examples in code repositories. In Proceedings of the 18<sup>th</sup> ACM SIGSOFT International Symposium on Foundations of Software Engineering, FSE ’10, ACM (2010), 157–166.
 
 - 4. Bielik, P., Raychev, V., and Vechev, M. Programming with “Big Code”: Lessons, Techniques and Applications. 1<sup>st</sup> Summit on Advances in Programming Languages (2015), 41.
 
@@ -509,7 +507,7 @@ We thank Adobe for providing funding for this research. We also thank our review
 
 - 15. Hartmann, B., MacDougall, D., Brandt, J., and Klemmer, S. R. What would other programmers do: suggesting solutions to error messages. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, ACM (2010), 1019–1028.
 
-- 16. Hey, T., Hey, A. J., and Papay,´ G. The computing universe: a journey through a revolution. Cambridge University Press, 2014.
+- 16. Hey, T., Hey, A. J., and Pápay, G. The computing universe: a journey through a revolution. Cambridge University Press, 2014.
 
 - 17. Hindle, A., Barr, E. T., Su, Z., Gabel, M., and Devanbu, P. On the naturalness of software. In Proceedings of the 34<sup>th</sup> International Conference on Software Engineering, ICSE ’12, IEEE Press (2012), 837–847.
 
@@ -531,7 +529,7 @@ We thank Adobe for providing funding for this research. We also thank our review
 
 - 26. Little, G., and Miller, R. C. Keyword programming in Java. Automated Software Engineering 16, 1 (2009), 37–71.
 
-- 27. ´ Mandelin, D., Xu, L., Bodık, R., and Kimelman, D. Jungloid mining: Helping to navigate the API jungle. ACM SIGPLAN Notices 40, 6 (2005), 48–61.
+- 27. Mandelin, D., Xu, L., Bodík, R., and Kimelman, D. Jungloid mining: Helping to navigate the API jungle. ACM SIGPLAN Notices 40, 6 (2005), 48–61.
 
 - 28. Mayer, M., Soares, G., Grechkin, M., Le, V., Marron, M., Polozov, A., Singh, R., Zorn, B., and Gulwani, S. User interaction models for disambiguation in programming by example. In 28th ACM User Interface Software and Technology Symposium (2015).
 

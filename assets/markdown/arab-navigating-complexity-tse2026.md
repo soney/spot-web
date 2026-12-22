@@ -1041,7 +1041,7 @@ We have argued that debugging is best understood as a context-sensitive strategi
 
 - \[2\] ——, Code reading: the open source perspective. Boston: Addison- Wesley Professional, 2003.
 
-- \[3\] M. Bohme,¨ E. O. Soremekun, S. Chattopadhyay, E. Ugherughe, and A. Zeller, “Where is the bug and how is it fixed? an experiment with practitioners,” in Proceedings of the 2017 11th joint meeting on foundations of software engineering, 2017, pp. 117–128.
+- \[3\] M. Böhme, E. O. Soremekun, S. Chattopadhyay, E. Ugherughe, and A. Zeller, “Where is the bug and how is it fixed? an experiment with practitioners,” in Proceedings of the 2017 11th joint meeting on foundations of software engineering, 2017, pp. 117–128.
 
 - \[4\] M. P. Robillard, W. Coelho, and G. C. Murphy, “How effective developers investigate source code: An exploratory study,” IEEE Transactions on software engineering, vol. 30, no. 12, pp. 889–903, 2004.
 
@@ -1055,7 +1055,7 @@ We have argued that debugging is best understood as a context-sensitive strategi
 
 - \[9\] A. J. Ko and B. A. Myers, “Designing the whyline: a debugging interface for asking questions about program behavior,” in Proceedings of the SIGCHI conference on Human factors in computing systems, 2004, pp. 151–158.
 
-- \[10\] ´ B. Lewis and M. Ducasse, “Using events to debug java programs backwards in time,” in Companion of the 18th annual ACM SIGPLAN conference on Object-oriented programming, systems, languages, and applications, 2003, pp. 96–97.
+- \[10\] B. Lewis and M. Ducassé, “Using events to debug java programs backwards in time,” in Companion of the 18th annual ACM SIGPLAN conference on Object-oriented programming, systems, languages, and applications, 2003, pp. 96–97.
 
 - \[11\] F. Lukey, “Understanding and debugging programs,” International Journal of Man-Machine Studies, vol. 12, no. 2, pp. 189–202, 1980.
 

@@ -4,7 +4,7 @@
   "publication_id": "what_makes_a_well_documented_notebook_a_case_study_of_data_scientists_documentation_practices_in_kaggle_2021",
   "pdf_sha256": "ea606635142e427d0663e8b6f9bc1067ae8c79e56d27d914a967ba35fca2a1cc",
   "markdown": "publications/wang-what-makes-well-documented-chiea2021.md",
-  "markdown_sha256": "7c91f9889a1e0cc75950caeed02ab8485eba582d999ed46a0b4b1dbe7c6bc593",
+  "markdown_sha256": "e16b9bdceecae8ebc193578e42c9c7ab9dc1d58f8972ea993298a52285a75d87",
   "pages": 7,
   "blocks": [
     {
@@ -1010,6 +1010,10 @@
     "reviewed_wrap_repairs": 2,
     "script_runs_positioned": 2
   },
+  "cleanup": {
+    "sentence_links_narrowed": 6
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-what-makes-well-documented-chiea2021.json.gz",
   "source_tags_sha256": "b4a62d6b20d2d5edf26572697815b343a65ed3de4504d8214a4c3356202061ea"

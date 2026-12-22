@@ -10,7 +10,7 @@
       "publication_id": "co_advisor_learning_programming_strategies_in_context_2025",
       "pdf_sha256": "1a28606998b0d723230e699c3539f81d630646be90e720648dc08648c6c908a3",
       "markdown": "publications/arab-co-advisor-vlhcc2025.md",
-      "markdown_sha256": "b212f4d7e673d810e5e5fa2ec5d62150654fa90a0359bcd7517eb6cceaab5390",
+      "markdown_sha256": "451c6eac5a4a8a33cba3c6a9a5ae5eb4c05787180a4749c7b4b60f924eab6d8d",
       "pages": 12,
       "blocks": [
         {
@@ -1565,10 +1565,15 @@
       "code_layout": [],
       "normalization": {
         "line_wrap_hyphens_removed": 186,
-        "line_wrap_hyphens_retained": 43,
+        "line_wrap_hyphens_retained": 44,
         "paragraph_fragments_joined": 6,
         "reviewed_wrap_repairs": 3
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "references_separated": 1
+      },
+      "reviewed_edits": 3,
       "review_notes": [],
       "source_tags": "source-tags/arab-co-advisor-vlhcc2025.json.gz",
       "source_tags_sha256": "34db2c7131576e865aa1fcc070cf51605b518a24d44ba6119f105bcf94b027e0"
@@ -1579,7 +1584,7 @@
       "publication_id": "navigating_complexity_how_context_shapes_debugging_strategy_choices_among_expert_developers_2026",
       "pdf_sha256": "b619fd8e204e7e6ee2f4ac6721190759314f06bb72ff18970af6274c91b6656d",
       "markdown": "publications/arab-navigating-complexity-tse2026.md",
-      "markdown_sha256": "93bb0d764082b878a0a8b734afe157ab340d53e55a135531aded6a43bcde78e3",
+      "markdown_sha256": "fe745620036673d71d42bbd994fdff9d83a045a973f7b38d9183ace9a96cdc83",
       "pages": 18,
       "blocks": [
         {
@@ -3761,6 +3766,8 @@
         "line_wrap_hyphens_retained": 97,
         "script_runs_positioned": 1
       },
+      "cleanup": {},
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/arab-navigating-complexity-tse2026.json.gz",
       "source_tags_sha256": "bac77ed58f8f01734b0fe159e256270151730096d26d7241e4f32f262838e87e"
@@ -3771,7 +3778,7 @@
       "publication_id": "cocapture_effectively_communicating_ui_behaviors_on_existing_websites_by_demonstrating_and_remixing_2021",
       "pdf_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
       "markdown": "publications/chen-cocapture-chi2021.md",
-      "markdown_sha256": "73c87770531fe3fa70962c76e15cd8ccc1d3ee00cfb1273b528437b38056c668",
+      "markdown_sha256": "68963ce398ce16ba97ea68c1603c57b0260780e3c65dc60ed4e99ebd6d3a893c",
       "pages": 14,
       "blocks": [
         {
@@ -5275,6 +5282,10 @@
         "script_runs_positioned": 30,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "references_separated": 6
+      },
+      "reviewed_edits": 8,
       "review_notes": [],
       "source_tags": "source-tags/chen-cocapture-chi2021.json.gz",
       "source_tags_sha256": "3fbad3900029f1d7b505ec33bf46544a4453f160b040696204bbf76d25aab38f"
@@ -6689,6 +6700,8 @@
         "reviewed_wrap_repairs": 3,
         "script_runs_positioned": 10
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-codeon-chi2017.json.gz",
       "source_tags_sha256": "289c2ae8c274f7502f66ec7f8bd4d1194be1ea05071eb0c386215bff875db52d"
@@ -6699,7 +6712,7 @@
       "publication_id": "edcode_towards_personalized_support_at_scale_for_remote_assistance_in_cs_education_2020",
       "pdf_sha256": "5d560237b2fad4e68048792072e8877f9aa07a7a9a6dc73d790a128c7de05b1c",
       "markdown": "publications/chen-edcode-vlhcc2020.md",
-      "markdown_sha256": "9ec6e7aa8096ef2721e04010593861b506309b067ada841c9aec5308ac7e0952",
+      "markdown_sha256": "e312087e550a03ebff7253258095147a15f9c5310671671be33e2c32286012ab",
       "pages": 5,
       "blocks": [
         {
@@ -7248,6 +7261,8 @@
         "line_wrap_hyphens_retained": 3,
         "script_runs_positioned": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-edcode-vlhcc2020.json.gz",
       "source_tags_sha256": "0b9279785d6279498264e2fe3288fb323363cf1aff589e7ab23d41c1df46e277"
@@ -7258,7 +7273,7 @@
       "publication_id": "expert_crowd_support_systems_for_software_developers_2016",
       "pdf_sha256": "ccb706263b3430d2c5a6dedaa8e00744e3761731640a82bf40e93ae39ef7a0b9",
       "markdown": "publications/chen-expert-crowd-support-ci2016.md",
-      "markdown_sha256": "fc10f227258a2ef9ea7a471d0fe6a28fc8d884190560998b9dd05939fca09f04",
+      "markdown_sha256": "fc39368c0c8386dbad18ab6e9e2b51a9d03fe039004e43c414d9ca22178e9d3c",
       "pages": 4,
       "blocks": [
         {
@@ -7655,6 +7670,8 @@
         "line_wrap_hyphens_removed": 33,
         "line_wrap_hyphens_retained": 9
       },
+      "cleanup": {},
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/chen-expert-crowd-support-ci2016.json.gz",
       "source_tags_sha256": "3559b1c1dd09a8f2ab7dea0340687e378cb743c36f1896025f07024eb71e3d0f"
@@ -7665,7 +7682,7 @@
       "publication_id": "a_hybrid_crowd_machine_workflow_for_program_synthesis_2020",
       "pdf_sha256": "2314b323f248936c1e2d6fe7db9ff69e50d2203a679749b737a9098f83a6b0db",
       "markdown": "publications/chen-hybrid-crowd-machine-workflow-vlhcc2020.md",
-      "markdown_sha256": "afc3563ccc35a0a0d042954f1a62fb3314dc063f5b6135a6ac491e6141e4adcb",
+      "markdown_sha256": "d099ee4cfb0ce93873d71fcde5221dae25816a67d0312e1a3f079ccee96b3614",
       "pages": 8,
       "blocks": [
         {
@@ -8481,6 +8498,11 @@
         "paragraph_fragments_joined": 6,
         "script_runs_positioned": 1
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "references_separated": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-hybrid-crowd-machine-workflow-vlhcc2020.json.gz",
       "source_tags_sha256": "4996314876d54cfcd331ac0eb451f7ec2e82ac420544784082e6c29a46c88956"
@@ -8491,7 +8513,7 @@
       "publication_id": "improving_crowd_supported_gui_testing_with_structural_guidance_2020",
       "pdf_sha256": "af864c8939000d55dab47cbe23ae54e19042792d6296505c480fdd49e37f71bc",
       "markdown": "publications/chen-improving-crowd-supported-gui-chi2020.md",
-      "markdown_sha256": "4f777c5c50be9a867707c6bbdfc5760f8320442043db25722950bdb52271f2c6",
+      "markdown_sha256": "0e985aced157fca3ba5b9edb40d0bd0f144226ccbc94ce91312cf157e2875fe3",
       "pages": 13,
       "blocks": [
         {
@@ -9715,10 +9737,14 @@
       "code_layout": [],
       "normalization": {
         "frontmatter_notices_grouped": 1,
-        "line_wrap_hyphens_removed": 134,
+        "line_wrap_hyphens_removed": 143,
         "line_wrap_hyphens_retained": 12,
         "script_runs_positioned": 40
       },
+      "cleanup": {
+        "sentence_links_narrowed": 44
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-improving-crowd-supported-gui-chi2020.json.gz",
       "source_tags_sha256": "651afc7af82056d48294bbcd8b447ec939c75794e2834c6bafc46792dc391b8e"
@@ -10023,6 +10049,8 @@
         "frontmatter_notices_grouped": 2,
         "line_wrap_hyphens_removed": 5
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-on-demand-collaboration-programming-msnfws2020.json.gz",
       "source_tags_sha256": "6d53c7a55f0ee18a0d3824e90b471e87dc7cb47b2001ff9f1abc815aa3a5e37b"
@@ -10033,7 +10061,7 @@
       "publication_id": "towards_providing_on_demand_expert_support_for_software_developers_2016",
       "pdf_sha256": "663aa661768a6bd8b4af745ff8388f9d62e477b1c67fc5ad06db380740d1e5e8",
       "markdown": "publications/chen-providing-on-demand-expert-chi2016.md",
-      "markdown_sha256": "3adde04c8b5a4d5f3adb10d5086f98f8c9fbe3c3751c213852d43c09f3aafd6b",
+      "markdown_sha256": "bf5fea8be09bd1f162158c25645097cdc86fb21f9e07e8d6f30b96467e227d03",
       "pages": 13,
       "blocks": [
         {
@@ -11784,6 +11812,10 @@
         "script_runs_positioned": 7,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 5,
       "review_notes": [],
       "source_tags": "source-tags/chen-providing-on-demand-expert-chi2016.json.gz",
       "source_tags_sha256": "f378d91da4fe2325be77c386beb2400a0716d6684b5c1c329557deb664bb6ed5"
@@ -11794,7 +11826,7 @@
       "publication_id": "sifter_a_hybrid_workflow_for_theme_based_video_curation_at_scale_2020",
       "pdf_sha256": "a7733ba7384c7b97c6f108535d9a8d66c18dec7b9ad01b4a5c157e2f545c39bb",
       "markdown": "publications/chen-sifter-imx2020.md",
-      "markdown_sha256": "ca538574a9a7260d398f4726abdab7a0713e6f76dd4ec589626805bfc085417a",
+      "markdown_sha256": "3e31977bfe4880d2ff9539f01ac956e5489feebfafe0ee6e226e1d9b8d48f866",
       "pages": 9,
       "blocks": [
         {
@@ -13068,6 +13100,11 @@
         "line_wrap_hyphens_retained": 9,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "references_separated": 3,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/chen-sifter-imx2020.json.gz",
       "source_tags_sha256": "4448c90b026e5e411711ab0569115e0abaf0a6808aaa7bd86969daa6d591b84d"
@@ -13078,7 +13115,7 @@
       "publication_id": "improving_advising_relationships_between_phd_students_and_faculty_in_human_computer_interaction_2024",
       "pdf_sha256": "a6418fdb68574726d8f88b19580d0c016a5e5134e25a2ff411cc41107b16cf13",
       "markdown": "publications/im-improving-advising-relationships-chiea2024.md",
-      "markdown_sha256": "3128e3a4330c0d82c6938001cb3286921ed69dedb6cff28e90998197af65a322",
+      "markdown_sha256": "2512c41b1bf3ac04c7e930b49e15f88f614ec2ff960c31626837cd8e782123fe",
       "pages": 4,
       "blocks": [
         {
@@ -13663,6 +13700,11 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 2
       },
+      "cleanup": {
+        "reference_fragments_joined": 2,
+        "sentence_links_narrowed": 15
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/im-improving-advising-relationships-chiea2024.json.gz",
       "source_tags_sha256": "cf063854d3d89ef56a5f052c59c3c92d7c0c346653f48894a4ae002927f0f0a3"
@@ -13673,7 +13715,7 @@
       "publication_id": "expresso_building_responsive_interfaces_with_keyframes_2018",
       "pdf_sha256": "634251978705db5718dceb4e26d5234760d2b5d3bb7af31eb1462ef1cd20c75d",
       "markdown": "publications/krosnick-expresso-vlhcc2018.md",
-      "markdown_sha256": "62140747b8718c4604dffb27c24b63392da324496bb2fc0fa6d34574962c7c7b",
+      "markdown_sha256": "617c8b5a7e6166cbc2386aa6b4c1b9da976c7d32df4cae775947e751da99f7f0",
       "pages": 9,
       "blocks": [
         {
@@ -14758,6 +14800,8 @@
         "line_wrap_hyphens_retained": 11,
         "script_runs_positioned": 83
       },
+      "cleanup": {},
+      "reviewed_edits": 3,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-expresso-vlhcc2018.json.gz",
       "source_tags_sha256": "5bf9fc2f769de0c3c9c476120c46544b0468fbe328e1b20d917f4b76f748080b"
@@ -14768,7 +14812,7 @@
       "publication_id": "parammacros_creating_ui_automation_leveraging_end_user_natural_language_parameterization_2022",
       "pdf_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
       "markdown": "publications/krosnick-parammacros-vlhcc2022.md",
-      "markdown_sha256": "269d4edaa1e91d5ece1db3abe0c466e0f662128ab4e79c9b05eacbf15e6221d6",
+      "markdown_sha256": "6ffd8622c1ccb4932628c901e55b021513d62b916ba20314d0187b251378644e",
       "pages": 10,
       "blocks": [
         {
@@ -15693,6 +15737,11 @@
         "script_runs_positioned": 26,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "empty_list_items_removed": 16,
+        "references_separated": 45
+      },
+      "reviewed_edits": 5,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-parammacros-vlhcc2022.json.gz",
       "source_tags_sha256": "70826c0ac0168bb6a238e54f1122eb6d82bc978ce1ef0f017eab893d30bc8c92"
@@ -15703,7 +15752,7 @@
       "publication_id": "promises_and_pitfalls_of_using_llms_for_scraping_web_uis_2023",
       "pdf_sha256": "00c4c8f64cd79c5dbfddfc0d0797c515b94ac003158af4b1afb68e0f2b9ad516",
       "markdown": "publications/krosnick-promises-pitfalls-llms-chi2023compui.md",
-      "markdown_sha256": "16abc5565e90a3344d5e333400eeb36f5e378660aea262a5b6662af92fc00921",
+      "markdown_sha256": "6e18ed45277354105526ddc3a277818ffbf48f1f7896e89d38fd183e2e809916",
       "pages": 4,
       "blocks": [
         {
@@ -16125,6 +16174,10 @@
         "reviewed_wrap_repairs": 3,
         "line_wrap_hyphens_retained": 3
       },
+      "cleanup": {
+        "references_separated": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-promises-pitfalls-llms-chi2023compui.json.gz",
       "source_tags_sha256": "5a368a90d6ffa7716dab06ae6b2cddc6f925183ec21f7cd211637cc366725375"
@@ -16827,6 +16880,8 @@
         "line_wrap_hyphens_removed": 46,
         "paragraph_fragments_joined": 4
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-providing-live-feedback-live2020.json.gz",
       "source_tags_sha256": "6a5dda46d557bdd96fc0df9342b78ff82e1ec96b2b43a5f5b4775a761d271f2e"
@@ -17581,6 +17636,8 @@
         "script_runs_positioned": 13,
         "line_wrap_hyphens_retained": 1
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-scrapeviz-vlhcc2024.json.gz",
       "source_tags_sha256": "a8f91ab1241c5296927d0f8e3a8ee9b7049ea93d604dad43bc0f1e544e78128a"
@@ -17591,7 +17648,7 @@
       "publication_id": "think_aloud_computing_supporting_rich_and_low_effort_knowledge_capture_2021",
       "pdf_sha256": "1d5755f2c17b14707564e8ada0be5ce1b3a5924221d9578d434875631df44fe6",
       "markdown": "publications/krosnick-think-aloud-computing-chi2021.md",
-      "markdown_sha256": "53f5c2b67e68cad572b4c822e391c50e48d6831649e58c46c20fb2010f9c54ea",
+      "markdown_sha256": "8920175636134ce47db4741d8cf7726af2d02934e077709623e177926b641864",
       "pages": 13,
       "blocks": [
         {
@@ -19261,6 +19318,12 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 1
       },
+      "cleanup": {
+        "empty_list_items_removed": 1,
+        "reference_fragments_joined": 1,
+        "sentence_links_narrowed": 37
+      },
+      "reviewed_edits": 10,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-think-aloud-computing-chi2021.json.gz",
       "source_tags_sha256": "848d9d912712dda33e28c1faf62feeaf2f00ef4726a8adc1bfcc28817923ccd9"
@@ -19271,7 +19334,7 @@
       "publication_id": "understanding_the_challenges_and_needs_of_programmers_writing_web_automation_scripts_2021",
       "pdf_sha256": "3eb44ddab765986a1db3e5dc81410ea0e7160c39877daf65f736efeb492ad0dd",
       "markdown": "publications/krosnick-understanding-challenges-needs-vlhcc2021.md",
-      "markdown_sha256": "49adab7689526fd8e4a419abe76c047198bbbd7776753c16a85ed276a8918471",
+      "markdown_sha256": "ced87aabe6e29e9a2da15cee9645071d7676b8c1f994419e6f2600ce31be8f66",
       "pages": 12,
       "blocks": [
         {
@@ -20741,6 +20804,11 @@
         "paragraph_fragments_joined": 2,
         "script_runs_positioned": 7
       },
+      "cleanup": {
+        "reference_fragments_joined": 2,
+        "sentence_links_narrowed": 17
+      },
+      "reviewed_edits": 4,
       "review_notes": [],
       "source_tags": "source-tags/krosnick-understanding-challenges-needs-vlhcc2021.json.gz",
       "source_tags_sha256": "f38f4278611eb6ea7e881929858e1ac05f71387cc86905a0ced3742b9f641d71"
@@ -20751,7 +20819,7 @@
       "publication_id": "adasa_a_conversational_in_vehicle_digital_assistant_for_advanced_driver_assistance_features_2018",
       "pdf_sha256": "06528e3eff09a79b3b1d5cf0becadd29c76a0f50c26a02b33dc087ca6d72e90f",
       "markdown": "publications/lin-adasa-uist2018.md",
-      "markdown_sha256": "b15b9b3cff81d13a5b6957dddfdc7ea65e3f5788f9008216f61910fae5b3cfa2",
+      "markdown_sha256": "3d4b3c9aee632d92bb4d8251a7c74f8aedee7fc7712b04712c7743897351d0da",
       "pages": 12,
       "blocks": [
         {
@@ -21983,6 +22051,11 @@
         "reviewed_wrap_repairs": 7,
         "script_runs_positioned": 11
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/lin-adasa-uist2018.json.gz",
       "source_tags_sha256": "1409597cbeddd675645b131f34c3c89ee6b93d1464324598d11fb80984c0dbff"
@@ -21993,7 +22066,7 @@
       "publication_id": "creativity_support_in_authoring_and_backtracking_2013",
       "pdf_sha256": "5896c2425f702d93a96791e1c9a64f4d21ecb837f40ab81dff5cd4b297976222",
       "markdown": "publications/myers-creativity-support-authoring-chi2013workshoponevaluationmethodsforcreativitysupportenvironments.md",
-      "markdown_sha256": "79d3c0b68300485e62f7c00dce7ddf04ebd0193a8d2043e6e6858b97932984ee",
+      "markdown_sha256": "ba3a311fbd619a30741c6bb8dd0082316a62237c461f58e1cb9ae7a755eeb1f3",
       "pages": 4,
       "blocks": [
         {
@@ -22665,6 +22738,8 @@
         "line_wrap_hyphens_removed": 108,
         "line_wrap_hyphens_retained": 3
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/myers-creativity-support-authoring-chi2013workshoponevaluationmethodsforcreativitysupportenvironments.json.gz",
       "source_tags_sha256": "023e3ad1c25ceba6b48e921750436205cf397f4f94a2a5c6c63a0895e5f1803b"
@@ -23519,7 +23594,7 @@
             256.21099853515625,
             569.3829956054688
           ],
-          "sha256": "2d1c346d9003798e4e141370547a878ba6b4d69052d66988b03b04456fc36c17",
+          "sha256": "2959caf1207404f998a77908f856b2fed26c1fbf1a9b6d3362b8535ec1300b86",
           "kind": "figure",
           "alt": "Figure 4: Gneiss visual web-application builder. The numbered areas show a web API's JSON source, a spreadsheet populated from that source, a drag-and-drop web interface preview, the widget toolbox, and widget properties. The example builds a map and list of New York City jazz venues. The API query refers to TextBox1.Value in the spreadsheet, so changing the search text updates the returned data and the interface."
         },
@@ -23589,6 +23664,8 @@
         "reviewed_wrap_repairs": 3,
         "script_runs_positioned": 8
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/myers-making-end-user-eud2017.json.gz",
       "source_tags_sha256": "c334a1ce77fb61a7d340f281dde03410935173bcb9d4a29e6d9bfc3c152f9fc4"
@@ -23599,7 +23676,7 @@
       "publication_id": "arboretum_and_arbility_improving_web_accessibility_through_a_shared_browsing_architecture_2018",
       "pdf_sha256": "cb9eb25030c707edcaecfb2a5e066c557f884de7eba9a26a1bc55a4b0ef8575d",
       "markdown": "publications/oney-arboretum-and-arbility-uist2018.md",
-      "markdown_sha256": "1053df0dd4e9b0675a1cc57d6538df71e16de39f54a4c3ce1bf91f3ee5c9713f",
+      "markdown_sha256": "0e59056fdc9f0bb5a0b09a6e93438a85dac9ceacfe9ea6d4e7b09abba335b098",
       "pages": 13,
       "blocks": [
         {
@@ -25654,6 +25731,11 @@
         "reviewed_wrap_repairs": 3,
         "script_runs_positioned": 11
       },
+      "cleanup": {
+        "empty_list_items_removed": 1,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-arboretum-and-arbility-uist2018.json.gz",
       "source_tags_sha256": "320744271a53a6e424d52354600d4a157f12a0c6b4425b40a35aa3125f8beaeb"
@@ -25664,7 +25746,7 @@
       "publication_id": "codelets_linking_interactive_documentation_and_example_code_in_the_editor_2012",
       "pdf_sha256": "d5e42aca50103365ff5742f7bff7609cc53cc78f098b9e32acb89d0281c2ae21",
       "markdown": "publications/oney-codelets-chi2012.md",
-      "markdown_sha256": "c3306321c24ae604361fd910c11a26e02a989d62033bd1376a0eae7ac39b77ae",
+      "markdown_sha256": "174f19b005a92d8427bbd64d524e379faf3d010464ddce2f910fd901c4a78fd6",
       "pages": 10,
       "blocks": [
         {
@@ -26937,12 +27019,16 @@
       ],
       "normalization": {
         "frontmatter_notices_grouped": 2,
-        "line_wrap_hyphens_removed": 318,
+        "line_wrap_hyphens_removed": 319,
         "paragraph_fragments_joined": 6,
         "reviewed_wrap_repairs": 9,
         "line_wrap_hyphens_retained": 29,
         "script_runs_positioned": 6
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-codelets-chi2012.json.gz",
       "source_tags_sha256": "8fbdaa450ee3041c4fe9e5d57c3c542d6918d4180fad7134b67668c55e18803a"
@@ -26953,7 +27039,7 @@
       "publication_id": "constraintjs_programming_interactive_behaviors_for_the_web_by_integrating_constraints_and_states_2012",
       "pdf_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
       "markdown": "publications/oney-constraintjs-uist2012.md",
-      "markdown_sha256": "853c936be4d3e9623823f157d3240d6a06f1c1aae0584cfe78d802b12f923b94",
+      "markdown_sha256": "08f58d558de1fa307e1e63d433c1d391696a51a8b1fea84ba68564fa2f0f0b63",
       "pages": 10,
       "blocks": [
         {
@@ -27554,11 +27640,11 @@
         },
         {
           "node": "349:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             5
           ],
-          "characters": 40
+          "characters": 47
         },
         {
           "node": "350:0",
@@ -27634,11 +27720,11 @@
         },
         {
           "node": "378:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             5
           ],
-          "characters": 157
+          "characters": 230
         },
         {
           "node": "379:0",
@@ -27666,11 +27752,11 @@
         },
         {
           "node": "400:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             5
           ],
-          "characters": 78
+          "characters": 89
         },
         {
           "node": "401:0",
@@ -27698,11 +27784,11 @@
         },
         {
           "node": "405:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             6
           ],
-          "characters": 32
+          "characters": 40
         },
         {
           "node": "406:0",
@@ -27923,19 +28009,19 @@
         },
         {
           "node": "442:0",
-          "role": "P",
+          "role": "Code",
+          "pages": [
+            7
+          ],
+          "characters": 114
+        },
+        {
+          "node": "443:0",
+          "role": "Code",
           "pages": [
             7
           ],
           "characters": 126
-        },
-        {
-          "node": "443:0",
-          "role": "P",
-          "pages": [
-            7
-          ],
-          "characters": 101
         },
         {
           "node": "444:0",
@@ -27967,7 +28053,7 @@
           "pages": [
             7
           ],
-          "characters": 173
+          "characters": 138
         },
         {
           "node": "448:0",
@@ -28027,19 +28113,19 @@
         },
         {
           "node": "455:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             7
           ],
-          "characters": 151
+          "characters": 203
         },
         {
           "node": "456:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             7
           ],
-          "characters": 117
+          "characters": 126
         },
         {
           "node": "457:0",
@@ -28059,19 +28145,19 @@
         },
         {
           "node": "460:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 117
+          "characters": 144
         },
         {
           "node": "461:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 140
+          "characters": 168
         },
         {
           "node": "462:0",
@@ -28099,11 +28185,11 @@
         },
         {
           "node": "465:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 27
+          "characters": 35
         },
         {
           "node": "466:0",
@@ -28115,11 +28201,11 @@
         },
         {
           "node": "467:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 51
+          "characters": 57
         },
         {
           "node": "468:0",
@@ -28130,28 +28216,36 @@
           "characters": 48
         },
         {
-          "node": "joined-469:0",
+          "node": "469:0",
+          "role": "Code",
+          "pages": [
+            8
+          ],
+          "characters": 64
+        },
+        {
+          "node": "470:0",
           "role": "P",
           "pages": [
             8
           ],
-          "characters": 510
+          "characters": 451
         },
         {
           "node": "471:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 151
+          "characters": 178
         },
         {
           "node": "472:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 65
+          "characters": 98
         },
         {
           "node": "473:0",
@@ -28211,11 +28305,11 @@
         },
         {
           "node": "481:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             8
           ],
-          "characters": 501
+          "characters": 625
         },
         {
           "node": "482:0",
@@ -28436,12 +28530,12 @@
           "node": "171:0",
           "page": 1,
           "bbox": [
-            52.813819885253906,
-            165.6636962890625,
-            294.0638122558594,
-            333.4136962890625
+            52.79999923706055,
+            165.6999969482422,
+            294.0,
+            328.0
           ],
-          "sha256": "81fdd17efb8359f1edcb5662657803b27f2ea34cad726d5c82b5984daeb6d63d",
+          "sha256": "36ca29cdbeb1c20d56c29c08a77e025bf3d1af4accff0f0f90b1615dd6570a80",
           "kind": "figure",
           "alt": "Figure 1: The code on the right produces the interface on the left. Here, asynchronous calls are made to the Facebook API using the fb_request function to fetch a list of friends (line 1) and a profile picture for each friend (lines 2—5). These values are placed into the friends and pics constraint variables respectively. Lines 9—21 declare a template that depends on these variables. As the list of friends is loading, friends.state will be pending, so the message “Loading friends…” is displayed (line 10). After the list of friends has loaded (lines 12—20) the picture for each friend is displayed alongside their name. While the application is waiting for the Facebook API to return a picture URL for a friend, a loading image (loading.gif) is displayed (line 15). The code also correctly notifies the user of any errors (lines 11, 17)."
         },
@@ -28676,6 +28770,74 @@
           "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
         },
         {
+          "node": "349:0",
+          "pages": [
+            5
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 3.9994,
+          "relative_median_deviation": 0.0,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "378:0",
+          "pages": [
+            5
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 6,
+          "character_pitch": 3.9986,
+          "relative_median_deviation": 0.0001,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 1,
+          "inserted_leading_spaces": 65,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "400:0",
+          "pages": [
+            5
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 3,
+          "character_pitch": 3.9937,
+          "relative_median_deviation": 0.0008,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 3,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "405:0",
+          "pages": [
+            6
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 3.9941,
+          "relative_median_deviation": 0.0003,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 1,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
           "node": "409:0",
           "pages": [
             6
@@ -28761,6 +28923,40 @@
           "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
         },
         {
+          "node": "442:0",
+          "pages": [
+            7
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 4,
+          "character_pitch": 3.9941,
+          "relative_median_deviation": 0.0013,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 4,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "443:0",
+          "pages": [
+            7
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 4,
+          "character_pitch": 3.9937,
+          "relative_median_deviation": 0.0008,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 1,
+          "inserted_leading_spaces": 17,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
           "node": "445:0",
           "pages": [
             7
@@ -28829,6 +29025,176 @@
           "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
         },
         {
+          "node": "455:0",
+          "pages": [
+            7
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 6,
+          "character_pitch": 3.9946,
+          "relative_median_deviation": 0.001,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 1,
+          "inserted_leading_spaces": 47,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "456:0",
+          "pages": [
+            7
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 3,
+          "character_pitch": 3.9964,
+          "relative_median_deviation": 0.0006,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 2,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "460:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 5,
+          "character_pitch": 3.998,
+          "relative_median_deviation": 0.0002,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 5,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "461:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 5,
+          "character_pitch": 3.9977,
+          "relative_median_deviation": 0.0008,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 41,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "465:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 3.9989,
+          "relative_median_deviation": 0.0,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "467:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 3.9996,
+          "relative_median_deviation": 0.0,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "469:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 3.9969,
+          "relative_median_deviation": 0.0004,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "471:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 5,
+          "character_pitch": 3.9971,
+          "relative_median_deviation": 0.0005,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 23,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "472:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 3,
+          "character_pitch": 3.9986,
+          "relative_median_deviation": 0.0002,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 26,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "481:0",
+          "pages": [
+            8
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 18,
+          "character_pitch": 3.9978,
+          "relative_median_deviation": 0.0004,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 117,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
           "node": "491:0",
           "pages": [
             9
@@ -28848,12 +29214,13 @@
       ],
       "normalization": {
         "frontmatter_notices_grouped": 2,
-        "line_wrap_hyphens_removed": 272,
+        "line_wrap_hyphens_removed": 251,
         "line_wrap_hyphens_retained": 10,
-        "paragraph_fragments_joined": 1,
         "script_runs_positioned": 17,
         "reviewed_wrap_repairs": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 20,
       "review_notes": [],
       "source_tags": "source-tags/oney-constraintjs-uist2012.json.gz",
       "source_tags_sha256": "f7eb7cd5821b39dd8a0850f737bb4ecb52ede4de4d15cd1763e223ccb2aff7f7"
@@ -28864,7 +29231,7 @@
       "publication_id": "creating_guided_code_explanations_with_chat_codes_2018",
       "pdf_sha256": "ac954034a689a340c977339940c6f224ca123870e1e28f5473f917fd55b4be67",
       "markdown": "publications/oney-creating-guided-code-cscw2018.md",
-      "markdown_sha256": "4e200e0c816b7cc43431d9c3da4332cf54ed05932b4caff0cbee5c63f846e2bc",
+      "markdown_sha256": "e9b84f0ccc2579ba217f4c04baee52e4517231d1ef606c62913a96dbe68f8a6c",
       "pages": 20,
       "blocks": [
         {
@@ -30284,12 +30651,12 @@
           "node": "378:0",
           "page": 3,
           "bbox": [
-            30.677000045776367,
-            82.67912292480469,
-            429.028564453125,
-            281.84698486328125
+            30.700000762939453,
+            82.69999694824219,
+            429.0,
+            266.0
           ],
-          "sha256": "0f62562042a10a973ecee8c1abce8636f8cdce87d3860bf947c4163aeec5676f",
+          "sha256": "e2aa6981dad6744415de885354186e1a424a4196830fc89108b57a24ed521ebd",
           "kind": "figure",
           "alt": "Fig. 1. chat.codes is a communication tool for programmers that combines a shared editor (left) with synchronous text chat (right). Users can click on any given message to see the state of the code when that message was sent (A). chat.codes also allows programmers to see when code was edited by displaying edit messages in-line with chat messages (B). These messages can be expanded to reveal a full diff (Figure 5 shows what clicking the ‘(more)’ button displays). Users can also easily “point” to regions of code through a simple highlighting interaction (as Figure 3 illustrates)."
         },
@@ -30392,6 +30759,8 @@
         "script_runs_positioned": 28,
         "line_wrap_hyphens_retained": 3
       },
+      "cleanup": {},
+      "reviewed_edits": 1,
       "review_notes": [],
       "source_tags": "source-tags/oney-creating-guided-code-cscw2018.json.gz",
       "source_tags_sha256": "0bdef3a7215822d9b8ab5b4959617522bab1e8d1b5fc845f59b69201ad3069ed"
@@ -30574,6 +30943,8 @@
       "normalization": {
         "line_wrap_hyphens_removed": 65
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-democratizing-computational-tools-vlhccgc2010.json.gz",
       "source_tags_sha256": "cc1e76f1ff2e94cec9cbfccab76e3f9d6d0a045ce4c1340f26788c4d2e8e9f71"
@@ -30830,6 +31201,8 @@
         "line_wrap_hyphens_retained": 4,
         "script_runs_positioned": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-development-tools-interactive-iseuddc2011.json.gz",
       "source_tags_sha256": "b32af81a83be07fb128134555d1b753e859c250a45500ccfa03e12a9cc644022"
@@ -30840,7 +31213,7 @@
       "publication_id": "edbooks_ai_enhanced_interactive_narratives_for_programming_education_2024",
       "pdf_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
       "markdown": "publications/oney-edbooks-preprint2024.md",
-      "markdown_sha256": "80cf4cf1aa2f380ebfb3660d8dc8e1998d58ffa17fe5e7d8ce0851856bed8079",
+      "markdown_sha256": "3deadcb29c884465b316c085c81962a6cda6dcb99726b169d5d154d3f0d75d58",
       "pages": 23,
       "blocks": [
         {
@@ -32364,7 +32737,7 @@
             503.6622314453125,
             681.3295288085938
           ],
-          "sha256": "22258f6ffa3a628ff3ec859649954fc67633134f111172c5ef87204c29ea9d5d",
+          "sha256": "04434602cf171b84b7f0930d96a686f5dc05420a7c14161437cbc165d79172cb",
           "kind": "figure",
           "alt": "Figure 5. A dialog message introduces clearing the current cache with the _write_to_file function and notes edits to file_1.py and file_2.py. A side-by-side code diff shows the earlier file on the left and the new version on the right, with a newly added clear_cache function highlighted in green."
         },
@@ -32401,12 +32774,12 @@
           "node": "1297:0",
           "page": 14,
           "bbox": [
-            392.8039855957031,
-            111.73584747314453,
-            541.525634765625,
-            249.11300659179688
+            398.5,
+            111.69999694824219,
+            541.5,
+            246.0
           ],
-          "sha256": "735f7507abd4a610d52a9a73ca7bf4226bea34ed1642b3590bdc7abb9eb24e97",
+          "sha256": "66e0df9565c8bd5ce6e0a3acd037ffc675a3885bcf819c81377b18186b24fbce",
           "kind": "figure",
           "alt": "Five pairs of box plots compare Web+GPT and EDBook: number of LLM questions, learning time, assessment time, assessment score, and attempts at example code. Mean values are respectively 3.45 versus 3.30 questions; 1389.90 versus 1817.85 seconds of learning; 575.0 versus 543.6 seconds of assessment; scores 1.35 versus 1.50; and 0.40 versus 0.95 example attempts. Learning time and example attempts differ significantly, as marked in Table 2."
         },
@@ -32553,6 +32926,10 @@
         "script_runs_positioned": 60,
         "reviewed_wrap_repairs": 2
       },
+      "cleanup": {
+        "references_separated": 16
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/oney-edbooks-preprint2024.json.gz",
       "source_tags_sha256": "6c50ccc3ec021d7d9f21ec066d3a4b12c3c3cc838ec317b2d0d601e7aaad3d38"
@@ -32563,7 +32940,7 @@
       "publication_id": "empowering_designers_with_creativity_support_tools_2009",
       "pdf_sha256": "14ed117754f63aeb099170a98d8aafea4c7843b1cbd76f897f94a8b9ea23aee0",
       "markdown": "publications/oney-empowering-designers-creativity-vlhccgc2009.md",
-      "markdown_sha256": "677e1b31552c0a2c0b416bcd828055296ab1f332450188ea1c6d73e30373d0f0",
+      "markdown_sha256": "535ab1a042d904b52c675fd8db9db02c66b2a40a4d839ff73ac77416fa971ae8",
       "pages": 2,
       "blocks": [
         {
@@ -32782,6 +33159,8 @@
       "tables": [],
       "code_layout": [],
       "normalization": {},
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-empowering-designers-creativity-vlhccgc2009.json.gz",
       "source_tags_sha256": "8f5877ddaffbd2d9a0333fc9e24bcea7adc0099674cca8029d943cc2da7e9aa2"
@@ -33369,6 +33748,8 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 3
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-euclase-live2013.json.gz",
       "source_tags_sha256": "21298582b58e88db91c6813050ca643b3562dcabebe02676a9d0300c8c4f6798"
@@ -33379,7 +33760,7 @@
       "publication_id": "expressing_interactivity_with_states_and_constraints_2015",
       "pdf_sha256": "47da5d2bea7741f63c63db30ced99a6bc4e2dde8b8c2410554b9fe7b81b67376",
       "markdown": "publications/oney-expressing-interactivity-states-cmu2015.md",
-      "markdown_sha256": "3f40c0c7a6670b816680f73c523b19fffd0e4f8170b988cfad59b3eed2f985ad",
+      "markdown_sha256": "5bce896ec8d8d6b0aef463f1f5d38b76d7ce656bdcf8a26c0ac5d929de5fcdbe",
       "pages": 227,
       "blocks": [
         {
@@ -36657,12 +37038,20 @@
           "characters": 440
         },
         {
+          "node": "1873:0",
+          "role": "Code",
+          "pages": [
+            20
+          ],
+          "characters": 725
+        },
+        {
           "node": "1872:0",
           "role": "L",
           "pages": [
             20
           ],
-          "characters": 605
+          "characters": 747
         },
         {
           "node": "1875:0",
@@ -38392,11 +38781,11 @@
         },
         {
           "node": "2182:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             52
           ],
-          "characters": 478
+          "characters": 505
         },
         {
           "node": "2183:0",
@@ -58793,6 +59182,32 @@
       ],
       "code_layout": [
         {
+          "node": "1873:0",
+          "pages": [
+            20
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 19,
+          "character_pitch": 4.9798,
+          "relative_median_deviation": 0.0029,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 197,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [
+            13,
+            45,
+            12,
+            19,
+            19,
+            19,
+            12,
+            12
+          ],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
           "node": "2089:0",
           "pages": [
             42
@@ -59177,6 +59592,23 @@
           "pitch_consistency": 1.0,
           "inserted_gap_spaces": 0,
           "inserted_leading_spaces": 8,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "2182:0",
+          "pages": [
+            52
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": true,
+          "source_line_count": 19,
+          "character_pitch": 5.9906,
+          "relative_median_deviation": 0.0009,
+          "pitch_consistency": 0.9412,
+          "inserted_gap_spaces": 4,
+          "inserted_leading_spaces": 59,
           "large_gap_columns": [],
           "glyph_sequence_preserved": true,
           "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
@@ -66507,6 +66939,10 @@
         "paragraph_fragments_joined": 1,
         "script_runs_positioned": 23
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 4
+      },
+      "reviewed_edits": 9,
       "review_notes": [],
       "source_tags": "source-tags/oney-expressing-interactivity-states-cmu2015.json.gz",
       "source_tags_sha256": "e4c94a08b556a7172ba80a634ad485e0e088a92292d5afb17e0613098a523cbe"
@@ -66892,12 +67328,12 @@
           "node": "49:0",
           "page": 2,
           "bbox": [
-            67.95999908447266,
-            70.18009948730469,
+            68.0,
+            70.0,
             540.2000122070312,
-            452.18011474609375
+            358.5
           ],
-          "sha256": "741a8b6cb48c78f8684f95d24c12190010d6622635ec0551f0599bc76a7e5fb7",
+          "sha256": "658f3f36d41229ce0be0f7f2a0f1d933fd84152f6dde4dddf6194d307f6b3268",
           "kind": "figure",
           "alt": "Figure 1 - FireCrystal replaying an interaction with an article on the New York Times website (http://www.nytimes.com/). In this interaction, the question mark box (outlined in red) appears after the user has highlighted a phrase (“great alumni” in this case). The timeline on the bottom of the screen shows user input events (in blue, from left: mouse down and up events, keyboard keys down and up, and window resizing, etc.) and DOM changes (as yellow bars). As the user drags the timeline handle (in red) to different times, a callout box gives more details on the event, the interaction is shown on a clone of the web page (left panel), and relevant code (Javascript, HTML, or CSS) is highlighted (right panel)"
         }
@@ -66908,6 +67344,8 @@
         "paragraph_fragments_joined": 5,
         "line_wrap_hyphens_retained": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-firecrystal-vlhcc2009.json.gz",
       "source_tags_sha256": "0ea2dbf153c8394a366aaf12d65bd1a11ee7911048b939b6a6434b89851c9672"
@@ -66918,7 +67356,7 @@
       "publication_id": "implementing_multi_touch_gestures_with_touch_groups_and_cross_events_2019",
       "pdf_sha256": "6b9444548830a34e98df1b764480f1ecf01dd4e0f166bbb49d3645ead6e185a4",
       "markdown": "publications/oney-implementing-multi-touch-gestures-chi2019.md",
-      "markdown_sha256": "0ef555dedb53511cf8ad05444397af878d5bbd7471862b9656fb0c9639aa6678",
+      "markdown_sha256": "34a885557505ec4d2d4426c83368944b682a90c9ee72455604654ea76ea80fd3",
       "pages": 12,
       "blocks": [
         {
@@ -67342,11 +67780,11 @@
         },
         {
           "node": "375:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             4
           ],
-          "characters": 31
+          "characters": 39
         },
         {
           "node": "376:0",
@@ -67366,11 +67804,11 @@
         },
         {
           "node": "378:0",
-          "role": "P",
+          "role": "Code",
           "pages": [
             4
           ],
-          "characters": 163
+          "characters": 170
         },
         {
           "node": "379:0",
@@ -68444,15 +68882,55 @@
           "node": "604:0"
         }
       ],
-      "code_layout": [],
+      "code_layout": [
+        {
+          "node": "375:0",
+          "pages": [
+            4
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 1,
+          "character_pitch": 4.8018,
+          "relative_median_deviation": 0.0001,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        },
+        {
+          "node": "378:0",
+          "pages": [
+            4
+          ],
+          "method": "printed_geometry_whitespace",
+          "changed": false,
+          "source_line_count": 4,
+          "character_pitch": 4.8009,
+          "relative_median_deviation": 0.0001,
+          "pitch_consistency": 1.0,
+          "inserted_gap_spaces": 0,
+          "inserted_leading_spaces": 0,
+          "large_gap_columns": [],
+          "glyph_sequence_preserved": true,
+          "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+        }
+      ],
       "normalization": {
         "frontmatter_notices_grouped": 2,
-        "line_wrap_hyphens_removed": 316,
-        "line_wrap_hyphens_retained": 44,
+        "line_wrap_hyphens_removed": 313,
+        "line_wrap_hyphens_retained": 43,
         "paragraph_fragments_joined": 6,
-        "reviewed_wrap_repairs": 5,
+        "reviewed_wrap_repairs": 4,
         "script_runs_positioned": 1
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/oney-implementing-multi-touch-gestures-chi2019.json.gz",
       "source_tags_sha256": "ba81afcb37b16404a25b0ebd60e4879b131f9eb80b6357da8809bc8b7a9f5dc4"
@@ -68463,7 +68941,7 @@
       "publication_id": "interstate_a_language_and_environment_for_expressing_interface_behavior_2014",
       "pdf_sha256": "87a2858b850eb9be342920a1ab4a68ade782d40427925139b45a759c0f4f875b",
       "markdown": "publications/oney-interstate-uist2014.md",
-      "markdown_sha256": "bab379b92ad9245573e04596dcf6eb3abd0e7615e24e9e2ddf8c44d8c843c618",
+      "markdown_sha256": "30eb61a92ccd9b99595324401e3bc93d9c6e1034da4b04b901977d64d665cc4c",
       "pages": 10,
       "blocks": [
         {
@@ -69736,12 +70214,12 @@
           "node": "326:0",
           "page": 5,
           "bbox": [
-            356.8943786621094,
-            60.544097900390625,
-            532.6716918945312,
-            245.56985473632812
+            364.0,
+            60.0,
+            520.0,
+            199.0
           ],
-          "sha256": "ecdac96a77275cc76a3d946b9eec04bd4a3a6a62e0158eea695535aa8d806175",
+          "sha256": "52a2c5166fa1c4e8c44918e3b9026f8e86200c51da7a6e7092e4ecfa259e591f",
           "kind": "figure",
           "alt": "Figure 3. The prototype square defines width as 10 + 5 and height as width, so both evaluate to 15. The instance my_square lists square as its prototype and overrides width with 20. It inherits the expression height = width rather than the fixed value 15, so its height evaluates to its own width, 20. Inherited expressions are displayed in gray."
         },
@@ -69857,6 +70335,10 @@
         "paragraph_fragments_joined": 9,
         "script_runs_positioned": 1
       },
+      "cleanup": {
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/oney-interstate-uist2014.json.gz",
       "source_tags_sha256": "996c2e5a9451a859062ca6cfeb8fa53022f03b899dd24ebcdd4a4faba99ce8d6"
@@ -69867,7 +70349,7 @@
       "publication_id": "natural_language_search_of_structured_documents_2008",
       "pdf_sha256": "30a26a268148fb1b963b6b4a17c4eba1681b80a957af4909bfdc894a56d98fa4",
       "markdown": "publications/oney-natural-language-search-mit2008.md",
-      "markdown_sha256": "47180830ef7faabde7cf7f7250e391cb529701644d532c0ebac90b17a11c3d11",
+      "markdown_sha256": "f2e46fa4ecfc1620e1cf2372dab68247c5a120aab6cc89c5a51b81612a99caff",
       "pages": 48,
       "blocks": [
         {
@@ -73839,6 +74321,11 @@
         "line_wrap_hyphens_retained": 6,
         "script_runs_positioned": 43
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 4,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 13,
       "review_notes": [
         {
           "kind": "reviewed_pseudocode_transcription",
@@ -74167,6 +74654,8 @@
         "script_runs_positioned": 7,
         "line_wrap_hyphens_retained": 1
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-playbook-iseud2011.json.gz",
       "source_tags_sha256": "59d3ad844b76292d1c0588112b8889bba1341a924373b5c81c1498bffbda98b5"
@@ -74707,6 +75196,8 @@
         "paragraph_fragments_joined": 3,
         "reviewed_wrap_repairs": 5
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-visions-for-euclase-workshoponcomputationalcreativitychi2009.json.gz",
       "source_tags_sha256": "ea2efd73c2d8fa34873e80f367c2e096df7c513142cb2d65c3e1ae9362dd9c7a"
@@ -75223,6 +75714,8 @@
         "reviewed_wrap_repairs": 8,
         "line_wrap_hyphens_retained": 10
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/oney-zoomboard-chi2013.json.gz",
       "source_tags_sha256": "7d422a11e433cbdd265584a5047745b038272696ad66c9c0b3294f1cdb3580ac"
@@ -75233,7 +75726,7 @@
       "publication_id": "how_to_support_designers_in_getting_hold_of_the_immaterial_material_of_software_2010",
       "pdf_sha256": "eb98a219f13704f07488fcfc65192d2a9756db46133f80f2607bf15986c234a9",
       "markdown": "publications/ozenc-how-support-designers-chi2010.md",
-      "markdown_sha256": "d798503c77df845d68131e1a44df400e26127fbbd113ca81a86c7f3f86a20075",
+      "markdown_sha256": "5ef937eed63b83d712733c8e62e286163f071235866a7a1b77716115be571137",
       "pages": 10,
       "blocks": [
         {
@@ -76356,11 +76849,16 @@
       "normalization": {
         "frontmatter_notices_grouped": 2,
         "paragraph_fragments_joined": 7,
-        "line_wrap_hyphens_removed": 419,
+        "line_wrap_hyphens_removed": 420,
         "line_wrap_hyphens_retained": 7,
         "reviewed_wrap_repairs": 3,
         "script_runs_positioned": 8
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 3,
+        "reference_fragments_joined": 2
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/ozenc-how-support-designers-chi2010.json.gz",
       "source_tags_sha256": "3d27d363b665f5a93d7d9f7262b25368ed87ec3a6f10ad0ff98b463aee799f76"
@@ -76371,7 +76869,7 @@
       "publication_id": "accessibility_of_ui_frameworks_and_libraries_for_programmers_with_visual_impairments_2022",
       "pdf_sha256": "b741a025116ccdf25d639eb23e3f56538fc0f3608d43e030013cc2b262416e9f",
       "markdown": "publications/pandey-accessibility-ui-frameworks-vlhcc2022.md",
-      "markdown_sha256": "49da154a91f7c5c8cb8d23abbb71670220ab45bcfc375b05aea67e34af5b12e4",
+      "markdown_sha256": "cadfca424d076521bf884788be31a82a61553c528431902815cb1e253898c34c",
       "pages": 10,
       "blocks": [
         {
@@ -77453,6 +77951,10 @@
         "paragraph_fragments_joined": 1,
         "line_wrap_hyphens_retained": 20
       },
+      "cleanup": {
+        "references_separated": 1
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/pandey-accessibility-ui-frameworks-vlhcc2022.json.gz",
       "source_tags_sha256": "6920eaef77b0a45f2223e8ff2397717ebeaa366cfdecc672770574154b8ec059"
@@ -77463,7 +77965,7 @@
       "publication_id": "explore_create_annotate_designing_digital_drawing_tools_with_visually_impaired_people_2020",
       "pdf_sha256": "b18316dcd1297682e5fc7820b3ff900a17449848ae9662bc89853b10aa67cad2",
       "markdown": "publications/pandey-explore-create-annotate-chi2020.md",
-      "markdown_sha256": "2cf02640277da4526127481a94ae4a1e32c6180334c69d1bbbc0011a596af491",
+      "markdown_sha256": "48aced6b13b62d500089b4b6b757c63628f529d790074f245b3700cf7a4512a1",
       "pages": 12,
       "blocks": [
         {
@@ -79157,11 +79659,16 @@
       "code_layout": [],
       "normalization": {
         "frontmatter_notices_grouped": 1,
-        "line_wrap_hyphens_removed": 166,
+        "line_wrap_hyphens_removed": 170,
         "line_wrap_hyphens_retained": 15,
         "script_runs_positioned": 14,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "reference_fragments_joined": 8,
+        "sentence_links_narrowed": 44
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/pandey-explore-create-annotate-chi2020.json.gz",
       "source_tags_sha256": "6be6a583b8ce1127f3298627b689f05767ae2c5b0832c558fea4e39468bedeb3"
@@ -79712,6 +80219,8 @@
         "line_wrap_hyphens_removed": 66,
         "line_wrap_hyphens_retained": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/pandey-exploring-tracking-needs-pervasivehealth2019.json.gz",
       "source_tags_sha256": "18ded06e2fd100c479930da3258e71995f37d1c33de5f6dee61ecd133bd17d81"
@@ -79722,7 +80231,7 @@
       "publication_id": "towards_inclusive_source_code_readability_based_on_the_preferences_of_programmers_with_visual_impairments_2024",
       "pdf_sha256": "28fa051edc3f27f558ecde7fda2766cd4787abeabaf36421b556fd5540e4c1a8",
       "markdown": "publications/pandey-inclusive-source-code-chi2024.md",
-      "markdown_sha256": "bec831d1e840b17ba10da9d27092bf83e540f2edaba9573e1809cf64c9c52f6f",
+      "markdown_sha256": "537fe11c27da18b0e84366df0a90898d8d56f90321ec8c63f90287cd62a694c5",
       "pages": 17,
       "blocks": [
         {
@@ -83009,6 +83518,10 @@
         "script_runs_positioned": 3,
         "reviewed_research_questions_separated": 1
       },
+      "cleanup": {
+        "references_separated": 3
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/pandey-inclusive-source-code-chi2024.json.gz",
       "source_tags_sha256": "24d18e279ad3899d2bb1180aaf9732aa2530401e4cea36a524f953bcaffd1251"
@@ -83619,6 +84132,8 @@
         "frontmatter_notices_grouped": 1,
         "script_runs_positioned": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/pandey-ui-development-experiences-edi2024.json.gz",
       "source_tags_sha256": "8f763b760b3abaf067b55aa2af025c00ba456b2285cd2a9aa4d029de0cf3079e"
@@ -83629,7 +84144,7 @@
       "publication_id": "understanding_accessibility_and_collaboration_in_programming_for_people_with_visual_impairments_2021",
       "pdf_sha256": "7765e40de31c1cb9ece60bd768413ed08cd73dc3a7e5a342effa738a73907bb8",
       "markdown": "publications/pandey-understanding-accessibility-collaboration-cscw2021.md",
-      "markdown_sha256": "15e6ed8dac841a3590a655b24d750c008e7b03e1ac1f9005cdc19a6e8cbcad43",
+      "markdown_sha256": "1d10cfaea3dbdc1d3efb311de29000ef1fff235235c336e5009dc24c20ddf595",
       "pages": 30,
       "blocks": [
         {
@@ -85817,6 +86332,11 @@
         "line_wrap_hyphens_retained": 10,
         "script_runs_positioned": 38
       },
+      "cleanup": {
+        "reference_fragments_joined": 4,
+        "sentence_links_narrowed": 118
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/pandey-understanding-accessibility-collaboration-cscw2021.json.gz",
       "source_tags_sha256": "4cbfe6ff6ae5d27a0f96d340f45861daf12de3feed95bfe379ad5ccdbdea8708"
@@ -85827,7 +86347,7 @@
       "publication_id": "inferring_method_specifications_from_natural_language_api_descriptions_2012",
       "pdf_sha256": "84df8e846d00d424509370c166ada7244ee7c6eb63516a0b8c08226ef69e725b",
       "markdown": "publications/pandita-inferring-method-specifications-icse2012.md",
-      "markdown_sha256": "3a264297f015bc5b42e6f85280ab7729bb7a19ad8d6e91d754cb16edbbafc422",
+      "markdown_sha256": "f8b13b7283d068e9ff8c20ceaa26446880302560cd753bb0c3156c0295681385",
       "pages": 11,
       "blocks": [
         {
@@ -87053,12 +87573,12 @@
           "node": "364:0",
           "page": 5,
           "bbox": [
-            72.50199890136719,
-            250.69200134277344,
-            298.50201416015625,
-            375.8919982910156
+            78.0,
+            263.5,
+            278.0,
+            361.0
           ],
-          "sha256": "9c9b91922409a6afd30e846c20407aa5d3195fc42248787e33c1e02a1d1326e0",
+          "sha256": "1103b8b5f33b968aec734232fe30a9fd0ba54861fdba73dc113b25057e46083f",
           "kind": "figure",
           "alt": "Figure 3: an AND tree combines four requirements for a property name. The name must be a valid identifier; the identifier must be no longer than 32 characters, start with a lowercase letter a through z, and consist only of lowercase letters, digits zero through nine, or an underscore. The final character-category condition uses an OR node."
         },
@@ -87067,12 +87587,12 @@
           "node": "375:0",
           "page": 6,
           "bbox": [
-            82.5,
-            69.99800109863281,
-            308.5,
-            195.197998046875
+            88.0,
+            75.0,
+            266.0,
+            180.0
           ],
-          "sha256": "ba24b290b3c525cb06eea8bc4067caaab12730d90c0e975531a37ba583d8c492",
+          "sha256": "46e5c585a025a808d9bdda5c66168c45e488252e57e35719cb56fc51255308c3",
           "kind": "figure",
           "alt": "Figure 5. Compacted constraint tree for the property name. An AND root joins three requirements: Name is not greater than 32 characters; Name begins with a letter a–z; and Name consists of an OR choice of letters a–z, numbers 0–9, and underscore. The first branch shows negation above greater."
         },
@@ -87179,6 +87699,8 @@
         "paragraph_fragments_joined": 2,
         "script_runs_positioned": 31
       },
+      "cleanup": {},
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/pandita-inferring-method-specifications-icse2012.json.gz",
       "source_tags_sha256": "da0810b548fd482606e1cfd8fa25cb2d97746ea0f4044dd4d9f6227ecb387b9d"
@@ -87189,7 +87711,7 @@
       "publication_id": "codemend_assisting_interactive_programming_with_bimodal_embedding_2016",
       "pdf_sha256": "4da3a24e49e258cf6278993eaafb8e6d5d825e06627a38dfecd2d0e9e95d5184",
       "markdown": "publications/rong-codemend-uist2016.md",
-      "markdown_sha256": "131d2275e1f9c357ca56cefd517729b98e1eaea2dfa2f3c6ef08ea3fe6231ab0",
+      "markdown_sha256": "4d6c11cf627b9b6912c4389f9da1045db42bea1634c433ec0c963b0988eedde1",
       "pages": 12,
       "blocks": [
         {
@@ -88666,6 +89188,10 @@
         "reviewed_wrap_repairs": 6,
         "script_runs_positioned": 29
       },
+      "cleanup": {
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 2,
       "review_notes": [],
       "source_tags": "source-tags/rong-codemend-uist2016.json.gz",
       "source_tags_sha256": "ad7686a4cee3d3e5f50d731dc2c5f83f1ebe8d84296fbfbb8cf45aca7ffce3d7"
@@ -88676,7 +89202,7 @@
       "publication_id": "attention_patterns_for_code_animations_using_eye_trackers_to_evaluate_dynamic_code_presentation_techniques_2018",
       "pdf_sha256": "a1989ff5f5f2eaa13bbf5c75a8c93a9467a815727bf570d756a85bd78d7a5ae7",
       "markdown": "publications/spinelli-attention-patterns-for-code-animations-px182018.md",
-      "markdown_sha256": "c67cc6424c7c84d296a352ea2f9353b9bf3b60125fc380a5f912dcd56b6b4f49",
+      "markdown_sha256": "043792795d022b41d7d5baad002ea79eec09dc80315ac72fb7177ca3c7c75647",
       "pages": 6,
       "blocks": [
         {
@@ -89478,6 +90004,10 @@
         "paragraph_fragments_joined": 2,
         "script_runs_positioned": 1
       },
+      "cleanup": {
+        "references_separated": 2
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/spinelli-attention-patterns-for-code-animations-px182018.json.gz",
       "source_tags_sha256": "6be65435aa75ba204850543c811e47829618c5fcd6abc25cc445b4bce6a74f6c"
@@ -89488,7 +90018,7 @@
       "publication_id": "callisto_capturing_the_why_by_connecting_conversations_with_computational_narratives_2020",
       "pdf_sha256": "d45d8f39953a038dceb2395a2d9b61263fbb1df531d88f05df80cef886064c79",
       "markdown": "publications/wang-callisto-chi2020.md",
-      "markdown_sha256": "c2053ad9a0782df67fe47dcdd73e022b02c32349611a6ebd044cbc821d1b506f",
+      "markdown_sha256": "ed8506373a8f3f86fb40ae5e4f373b26bc18313de9c7052146651c76a7768e5e",
       "pages": 13,
       "blocks": [
         {
@@ -91506,12 +92036,17 @@
       "code_layout": [],
       "normalization": {
         "frontmatter_notices_grouped": 1,
-        "line_wrap_hyphens_removed": 218,
+        "line_wrap_hyphens_removed": 221,
         "paragraph_fragments_joined": 13,
-        "line_wrap_hyphens_retained": 11,
+        "line_wrap_hyphens_retained": 12,
         "reviewed_wrap_repairs": 5,
         "script_runs_positioned": 13
       },
+      "cleanup": {
+        "reference_fragments_joined": 15,
+        "sentence_links_narrowed": 36
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-callisto-chi2020.json.gz",
       "source_tags_sha256": "c59b00a8f1cf63bf21e31e7756ec7c9d1002efcccaa921fbd856f8373cd20530"
@@ -91522,7 +92057,7 @@
       "publication_id": "colaroid_a_literate_programming_approach_for_authoring_explorable_multi_stage_tutorials_2023",
       "pdf_sha256": "c9b8c52104df34856548c4d661c5236631a03ccac303b1536f3bd6652fc4cd9b",
       "markdown": "publications/wang-colaroid-chi2023.md",
-      "markdown_sha256": "3cb5b02213b8ab27785b2b75430a9da14512bcb711fcf68c027c0f850e174d56",
+      "markdown_sha256": "185584ebccb6fbe0c808b2ab0c60634f569909b27aae814f7d1b0752afe0b8ba",
       "pages": 22,
       "blocks": [
         {
@@ -94022,6 +94557,11 @@
         "reviewed_wrap_repairs": 3,
         "script_runs_positioned": 7
       },
+      "cleanup": {
+        "references_separated": 40,
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 1,
       "review_notes": [],
       "source_tags": "source-tags/wang-colaroid-chi2023.json.gz",
       "source_tags_sha256": "5702392fe410d2c6d5481cb9f8a9e46a08e6f6a11abf8390b130ee01ffaa952e"
@@ -94032,7 +94572,7 @@
       "publication_id": "don_t_step_on_my_toes_resolving_editing_conflicts_in_real_time_collaboration_in_computational_notebooks_2024",
       "pdf_sha256": "eea22c064db1848288bb5e67aa8a3024ea916eafde4927aa22dccda42c4aaaea",
       "markdown": "publications/wang-dont-step-on-my-toes-ideworkshop2024.md",
-      "markdown_sha256": "caa8433416b196ed29e3c9603b15e8e5d7c359b1a8329bbf25fbcaed260c2978",
+      "markdown_sha256": "618f4a2c85254c606ef14b208f7664ad3a2f782500a1010d3bd5a4907ffead04",
       "pages": 6,
       "blocks": [
         {
@@ -94742,6 +95282,10 @@
         "script_runs_positioned": 2,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "references_separated": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-dont-step-on-my-toes-ideworkshop2024.json.gz",
       "source_tags_sha256": "7b1fca6378eb4abb5c38891d29ae5842254884814a734ed42f494c0d7175e420"
@@ -94752,7 +95296,7 @@
       "publication_id": "how_data_scientists_use_computational_notebooks_for_real_time_collaboration_2019",
       "pdf_sha256": "52d09ce89c98ca28f776ed58d7fec7cbc89fd23da48915bb73b03ca0074598f4",
       "markdown": "publications/wang-how-data-scientists-cscw2019.md",
-      "markdown_sha256": "45bfa96705ddff84dc54f73ac5aacb278969914325b476a87c632cda7072ad91",
+      "markdown_sha256": "c9b8a9253ff8fc81f1f31ed399d27e844cd9fe874ac325444b54ae0612bce8a0",
       "pages": 30,
       "blocks": [
         {
@@ -96834,6 +97378,11 @@
         "paragraph_fragments_joined": 5,
         "script_runs_positioned": 40
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "references_separated": 3
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-how-data-scientists-cscw2019.json.gz",
       "source_tags_sha256": "875d27f4b2c92a68ed44d2e018c26185eb0c19da6c02b8e0bb38a1ed4a6c2a85"
@@ -96844,7 +97393,7 @@
       "publication_id": "puzzleme_leveraging_peer_assessment_for_in_class_programming_exercises_2021",
       "pdf_sha256": "3809eb0010b1aa38b50e60c2afeff6d9fafb261c07f712b6742d94401d0b737b",
       "markdown": "publications/wang-puzzleme-cscw2021.md",
-      "markdown_sha256": "2fe6af7b740d653ef900c9dee152f64f347b9d520a672cb34fbd1e4e629b164c",
+      "markdown_sha256": "027ba0c327d350ac5e64144e8482ac52ff629ddc5b57d9acc7a0d27473e0f8db",
       "pages": 24,
       "blocks": [
         {
@@ -98499,6 +99048,11 @@
         "line_wrap_hyphens_retained": 6,
         "script_runs_positioned": 9
       },
+      "cleanup": {
+        "references_separated": 16,
+        "reference_fragments_joined": 2
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-puzzleme-cscw2021.json.gz",
       "source_tags_sha256": "e67ebbc77bd042ec6708afcc0a96221d955d8894d767c3f093f5a66620509158"
@@ -98742,6 +99296,8 @@
         "paragraph_fragments_joined": 1,
         "script_runs_positioned": 6
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-redesigning-notebooks-data-husdat2019.json.gz",
       "source_tags_sha256": "4bf30ac1833e64473e09d6e90774ba5a905d2452787d8252a3a84af64c17492e"
@@ -98752,7 +99308,7 @@
       "publication_id": "what_makes_a_well_documented_notebook_a_case_study_of_data_scientists_documentation_practices_in_kaggle_2021",
       "pdf_sha256": "ea606635142e427d0663e8b6f9bc1067ae8c79e56d27d914a967ba35fca2a1cc",
       "markdown": "publications/wang-what-makes-well-documented-chiea2021.md",
-      "markdown_sha256": "7c91f9889a1e0cc75950caeed02ab8485eba582d999ed46a0b4b1dbe7c6bc593",
+      "markdown_sha256": "e16b9bdceecae8ebc193578e42c9c7ab9dc1d58f8972ea993298a52285a75d87",
       "pages": 7,
       "blocks": [
         {
@@ -99758,6 +100314,10 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 2
       },
+      "cleanup": {
+        "sentence_links_narrowed": 6
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/wang-what-makes-well-documented-chiea2021.json.gz",
       "source_tags_sha256": "b4a62d6b20d2d5edf26572697815b343a65ed3de4504d8214a4c3356202061ea"
@@ -100505,6 +101065,8 @@
         "line_wrap_hyphens_removed": 67,
         "line_wrap_hyphens_retained": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/xu-how-pairing-code-chilbw2023.json.gz",
       "source_tags_sha256": "f23f5b1f9d99aadcc41fac95a1d7eadffec533d6b03e355cd6ef00805599a844"
@@ -100515,7 +101077,7 @@
       "publication_id": "spark_real_time_monitoring_of_multi_faceted_programming_exercises_2025",
       "pdf_sha256": "b7f7c8a46994e06bc030ef392040aff70bab0d686d5635ff7819e43fdfac55d5",
       "markdown": "publications/yang-spark-vlhcc2025.md",
-      "markdown_sha256": "3e13e4c3859b2d0ba57cbd4bf398255acdd86df6c64d50da850fe242170a65d4",
+      "markdown_sha256": "3031117b6c7f2adac9397011576f7192a61ba2bedb31a4fa8a3781d606d8bd78",
       "pages": 12,
       "blocks": [
         {
@@ -101781,6 +102343,10 @@
         "line_wrap_hyphens_retained": 22,
         "script_runs_positioned": 3
       },
+      "cleanup": {
+        "references_separated": 5
+      },
+      "reviewed_edits": 7,
       "review_notes": [],
       "source_tags": "source-tags/yang-spark-vlhcc2025.json.gz",
       "source_tags_sha256": "20028035ef44a93d197e4ad9c90385226ff5f3a79e4591f3fd98bc5699e02517"
@@ -101791,7 +102357,7 @@
       "publication_id": "vizcode_a_practical_real_time_tool_for_in_class_computer_programming_tutoring_2024",
       "pdf_sha256": "f4d043eb0719f578b2d343ee7f75e18cb299193e576ed472678a836faecdb291",
       "markdown": "publications/yang-vizcode-lsdemos2024.md",
-      "markdown_sha256": "6b41ae108fda4fc476aee56eb6d6dd5b59c36bb88f6152fe447e18e6c709dd3e",
+      "markdown_sha256": "251f8edbe63adca8967af4dbb7921b845898d9e4fc3931ea4bc97abbfc478983",
       "pages": 3,
       "blocks": [
         {
@@ -102235,6 +102801,10 @@
         "line_wrap_hyphens_retained": 2,
         "script_runs_positioned": 2
       },
+      "cleanup": {
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/yang-vizcode-lsdemos2024.json.gz",
       "source_tags_sha256": "0ef46a97099260d9140f33154dca91b6bbb76ed2ceef1b2204a91957715060d3"
@@ -102245,7 +102815,7 @@
       "publication_id": "cflow_supporting_semantic_flow_analysis_of_students_code_in_programming_problems_at_scale_2024",
       "pdf_sha256": "ceb91610961aa1cfb075cf582f3fc2cffb50cf475c2eca198f9b87bb19f8b05a",
       "markdown": "publications/zhang-cflow-ls2024.md",
-      "markdown_sha256": "b5845ce9a7b4093263664f6b3e68ee816f37fb65c479f8497cda7447d031f4b1",
+      "markdown_sha256": "4b7733db3d7b61fd48669863151cde9bec6fbbd449efcd0426ecf8e708b12754",
       "pages": 12,
       "blocks": [
         {
@@ -103596,6 +104166,11 @@
         "reviewed_wrap_repairs": 4,
         "script_runs_positioned": 3
       },
+      "cleanup": {
+        "page_break_paragraphs_joined": 1,
+        "references_separated": 49
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-cflow-ls2024.json.gz",
       "source_tags_sha256": "4290b02b5eb36c748fdd6be1601c91665edf33ad311604910a9dffb74f886515"
@@ -103606,7 +104181,7 @@
       "publication_id": "codestream_augmenting_timelines_with_code_annotation_for_navigating_large_coding_histories_2026",
       "pdf_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
       "markdown": "publications/zhang-codestream-chi2026.md",
-      "markdown_sha256": "3ca1b61a75102ad97cc0ee3abf5a937297897266e52194243071e5ef662cd052",
+      "markdown_sha256": "821c79586b0696ecf960f72f4c71ed67e6992028cb94da9a791b916c623a0f5a",
       "pages": 16,
       "blocks": [
         {
@@ -103615,7 +104190,7 @@
           "pages": [
             1
           ],
-          "characters": 165
+          "characters": 225
         },
         {
           "node": "810:0",
@@ -105089,12 +105664,12 @@
           "node": "2127:0",
           "page": 7,
           "bbox": [
-            62.451473236083984,
-            85.30221557617188,
-            609.8699951171875,
-            541.1737060546875
+            62.400001525878906,
+            85.30000305175781,
+            609.9000244140625,
+            526.0
           ],
-          "sha256": "74e1a6283a3b79b17d55104ec0607448b497397ee4136b1803d4da5bc08017e3",
+          "sha256": "6ac8adf44733af231eb984dae43b64e5d5f15c8c304494885e5bec5999b063b0",
           "kind": "figure",
           "alt": "Figure 5: Details of CodeStream’s user interface that address vertical clutter. (a) Code annotations embedded directly into the timeline. (b) Context summary view that abstracts dense code regions into labeled structures (e.g., functions, statements). (c) Hover interaction showing original code lines from summary labels. (d) Level-of-detail rendering, where zooming reveals progressively more detailed edits."
         },
@@ -105131,12 +105706,12 @@
           "node": "2224:0",
           "page": 10,
           "bbox": [
-            102.23800659179688,
-            81.685546875,
-            512.3667602539062,
-            352.3446960449219
+            102.19999694824219,
+            81.69999694824219,
+            512.4000244140625,
+            344.0
           ],
-          "sha256": "d73313ac6440be233e28b62ffc37d8ebe33c58a90d4f38491f34d0c2f3910caa",
+          "sha256": "620ebb7a9a2d20646bec05566a2553bad1ca62257b83203dfbcde88a33132cf2",
           "kind": "figure",
           "alt": "Figure 8. Four outlined groups in a timeline cluster edits by both time distance horizontally and code-line distance vertically. Group 1 contains a long descending run of edits; groups 2–4 contain shorter nearby clusters. The lower panel aligns code annotations horizontally within a group, preserving indentation and helping reveal the code's structure and scope."
         },
@@ -105329,12 +105904,17 @@
       ],
       "code_layout": [],
       "normalization": {
-        "line_wrap_hyphens_removed": 114,
+        "line_wrap_hyphens_removed": 115,
         "line_wrap_hyphens_retained": 30,
         "paragraph_fragments_joined": 5,
         "reviewed_wrap_repairs": 1,
         "script_runs_positioned": 20
       },
+      "cleanup": {
+        "references_separated": 1,
+        "reference_fragments_joined": 3
+      },
+      "reviewed_edits": 5,
       "review_notes": [],
       "source_tags": "source-tags/zhang-codestream-chi2026.json.gz",
       "source_tags_sha256": "4408d12b8cabee915895f9c96cb7e20beed5cee4f67788431b0d87635ddfe1fc"
@@ -105345,7 +105925,7 @@
       "publication_id": "convomap_interactive_visualizations_for_exploring_complex_conversations_in_multi_agent_systems_2025",
       "pdf_sha256": "1c9651307834c5ab0cd26351f0f70f1f4fb313d4deca2408c6b7e8f0c123ba48",
       "markdown": "publications/zhang-convomap-vlhcc2025.md",
-      "markdown_sha256": "0e39ae542b5dd178f54d62606498778fb5bacf85e939850d0a86e31b5ec48cac",
+      "markdown_sha256": "e0b014fc90dc5de2f4c66c7e984e77bf329ef1755071785a6c19991a8a14c2f3",
       "pages": 12,
       "blocks": [
         {
@@ -106539,6 +107119,10 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 45
       },
+      "cleanup": {
+        "references_separated": 1
+      },
+      "reviewed_edits": 6,
       "review_notes": [],
       "source_tags": "source-tags/zhang-convomap-vlhcc2025.json.gz",
       "source_tags_sha256": "2b44a75c01bfe874a094018aae6d2dc5ed6e11808c6f4a1d314675364e285beb"
@@ -106841,6 +107425,8 @@
         "line_wrap_hyphens_retained": 2,
         "script_runs_positioned": 1
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-demonstration-of-cflow-lsdemos2024.json.gz",
       "source_tags_sha256": "eadc308e799327bb40f82a3959f18bf9eb0140e15dfd61fd75c7dc8d6ea3181d"
@@ -106851,7 +107437,7 @@
       "publication_id": "editrail_understanding_ai_usage_by_visualizing_student_ai_interaction_in_code_2026",
       "pdf_sha256": "702709ec397f3899fecac393fa6c4a43f0ebd40a8fed997e19879853a8ce2e5e",
       "markdown": "publications/zhang-editrail-uist2026.md",
-      "markdown_sha256": "93c909c8bb75be3dcca407ee6c96072798346662a0ba4eb34405d4b57bc7386f",
+      "markdown_sha256": "0eca165f39c52d8f52c8d43c40558b306da5560f24f8e97342343f1654289459",
       "pages": 19,
       "blocks": [
         {
@@ -106860,7 +107446,7 @@
           "pages": [
             1
           ],
-          "characters": 151
+          "characters": 211
         },
         {
           "node": "309:0",
@@ -108670,6 +109256,10 @@
         "reviewed_wrap_repairs": 1,
         "script_runs_positioned": 13
       },
+      "cleanup": {
+        "references_separated": 5
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-editrail-uist2026.json.gz",
       "source_tags_sha256": "2dc3692c5fd9bffe2cacfa790d59f9003c78dc6e49c00862920c25552f3c6dda"
@@ -110033,6 +110623,8 @@
         "reviewed_wrap_repairs": 2,
         "script_runs_positioned": 8
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-flowmatic-uist2020.json.gz",
       "source_tags_sha256": "aa2bb12087508ecf11d04417aa57b3eae0851a34928923de386f627ded9b0ff6"
@@ -110043,7 +110635,7 @@
       "publication_id": "multi_click_cross_tab_web_automation_via_action_generalization_2025",
       "pdf_sha256": "ab78321bd90658f95c7ab42e3cc38f69a10156eb41b699d656b2cbe18dd13ee6",
       "markdown": "publications/zhang-multi-click-uist2025.md",
-      "markdown_sha256": "a839f5f8005a906978e6304cc95beda402f6cf11d5c9745fba537a6805956268",
+      "markdown_sha256": "35d371f948cf8527eae66554bd57acc13680f482657f4f04ab2d5e81939d4443",
       "pages": 10,
       "blocks": [
         {
@@ -111846,6 +112438,11 @@
         "line_wrap_hyphens_retained": 12,
         "script_runs_positioned": 6
       },
+      "cleanup": {
+        "reference_fragments_joined": 1,
+        "sentence_links_narrowed": 46
+      },
+      "reviewed_edits": 3,
       "review_notes": [],
       "source_tags": "source-tags/zhang-multi-click-uist2025.json.gz",
       "source_tags_sha256": "5058827a86f0af9d5f47602e7f3d7ee18619ab6799d1d9f612d718f2592485f6"
@@ -113075,6 +113672,8 @@
         "line_wrap_hyphens_retained": 11,
         "script_runs_positioned": 19
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-runex-vlhcc2023.json.gz",
       "source_tags_sha256": "00812b59c833c1e507c8de02128e9cbd3f9d577436b0b5d852ae0fa947bde8a1"
@@ -113706,6 +114305,8 @@
         "line_wrap_hyphens_retained": 5,
         "script_runs_positioned": 2
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-studying-benefits-challenges-vlhcc2019.json.gz",
       "source_tags_sha256": "c5cd19572bec23bd286f86f978c91a7507f840ab3c97fd125b283b26b969150c"
@@ -113716,7 +114317,7 @@
       "publication_id": "understanding_challenges_and_needs_of_using_ai_in_web_automation_systems_2025",
       "pdf_sha256": "ed50f04e067a48be53903e9bf6376cd09d331344bc03d4ed0add2536d9ccfbfd",
       "markdown": "publications/zhang-understanding-challenges-needs-chi2025compui.md",
-      "markdown_sha256": "de3e5740f7c305d4b369bef4532804e733bf76431c97266b25bc242bb6042246",
+      "markdown_sha256": "fd55294bcf5c4b03c2a2ffcf630ca13d1cdc4eacc9768df1621843622874560e",
       "pages": 10,
       "blocks": [
         {
@@ -114791,6 +115392,10 @@
         "script_runs_positioned": 1,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "references_separated": 7
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-understanding-challenges-needs-chi2025compui.json.gz",
       "source_tags_sha256": "7d6c691b8645b6a7b49f7804b6711209d88fd73f679982974139a48f5cf83164"
@@ -114801,7 +115406,7 @@
       "publication_id": "understanding_and_guiding_student_ai_interaction_in_future_programming_education_2025",
       "pdf_sha256": "2b5954538ebf495d1cc1302a23302f13333046adc46d28e43074e5b6288b6965",
       "markdown": "publications/zhang-understanding-guiding-student-ai-chi2025aeai.md",
-      "markdown_sha256": "59c1690300df528ccc68678864ab7b5294a27c903491e5976d09bc5aa7774725",
+      "markdown_sha256": "ece22e1ef6282b0ad49b35ab822c6594f51ed41ce990c340da85c1e4feb6bb82",
       "pages": 4,
       "blocks": [
         {
@@ -115272,12 +115877,12 @@
           "node": "523:0",
           "page": 3,
           "bbox": [
-            51.79800033569336,
-            81.68460083007812,
-            459.33172607421875,
-            249.68600463867188
+            51.79999923706055,
+            81.69999694824219,
+            425.0,
+            249.6999969482422
           ],
-          "sha256": "b71c02d8667e162ae7a18dcb222f7286b1c9da0639eb36c489d7d2cc4970001e",
+          "sha256": "2bc174e9fc72185552ce1396fedfc718978db9f4eacaaaa21e2b00883403bb59",
           "kind": "figure",
           "alt": "Figure 1. Proposed instructor dashboard. The class overview has an AI-use frequency bar chart; topic badges for debugging, conceptual explanation, and syntax help; and red alerts for potential plagiarism, suspicious patterns, and under-utilization. The individual-student view groups students into clusters and shows a timeline of AI queries above plus and minus symbols for code edits. A syntax-help query and a potential-plagiarism alert are attached to one student’s timeline."
         }
@@ -115292,6 +115897,10 @@
         "reviewed_wrap_repairs": 2,
         "line_wrap_hyphens_retained": 1
       },
+      "cleanup": {
+        "references_separated": 2
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-understanding-guiding-student-ai-chi2025aeai.json.gz",
       "source_tags_sha256": "677a6163ab89300bf36b74b2625b2d6f1869bc8398db3ac4f825b2e073d29e62"
@@ -117179,6 +117788,8 @@
         "paragraph_fragments_joined": 12,
         "script_runs_positioned": 7
       },
+      "cleanup": {},
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-vizprog-chi2023.json.gz",
       "source_tags_sha256": "2ab7808646331a7c5c6c9ca9bdf9347cb0e41ba15760de298066a46af503b79a"
@@ -117189,7 +117800,7 @@
       "publication_id": "vrcopilot_authoring_3d_layouts_with_generative_models_in_vr_2024",
       "pdf_sha256": "1dae0fb483e47a7a2d1a4e9d291b3dd1e361d5cb6e7f857908a3f4ccdb51422b",
       "markdown": "publications/zhang-vrcopilot-uist2024.md",
-      "markdown_sha256": "877ed78441381e5d712524cad7f36bf9b37ee344645a33aa981ca5a819527bc0",
+      "markdown_sha256": "b0685835d0185fcf1637b731ed78f6ddb9f306991945327eb245a070daf0cd7a",
       "pages": 13,
       "blocks": [
         {
@@ -118752,6 +119363,10 @@
         "line_wrap_hyphens_retained": 12,
         "script_runs_positioned": 5
       },
+      "cleanup": {
+        "reference_fragments_joined": 2
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-vrcopilot-uist2024.json.gz",
       "source_tags_sha256": "23a3471398be37adf105f319575dd3428722796e1e613e8915ac882204c8cc73"
@@ -118762,7 +119377,7 @@
       "publication_id": "vrgit_a_version_control_system_for_collaborative_content_creation_in_virtual_reality_2023",
       "pdf_sha256": "5ee9d61558b07eeead186f3a0612823aaa3ceecbcc6cba22524aeb227c6833d9",
       "markdown": "publications/zhang-vrgit-chi2023.md",
-      "markdown_sha256": "012465d4e2fc8ad16982f3b399ce834632e0ac17e492155f37802a63abe0e160",
+      "markdown_sha256": "beab6ab95c86279f9c136b97205eb17b35c2e2565d1c05fad31e89f6badfa1e6",
       "pages": 14,
       "blocks": [
         {
@@ -120851,6 +121466,10 @@
         "line_wrap_hyphens_retained": 18,
         "script_runs_positioned": 7
       },
+      "cleanup": {
+        "sentence_links_narrowed": 85
+      },
+      "reviewed_edits": 0,
       "review_notes": [],
       "source_tags": "source-tags/zhang-vrgit-chi2023.json.gz",
       "source_tags_sha256": "008c1d6d25d95068ab68d8a475be77374d9b4e01d6d73a7c66824e80ca13ec30"
@@ -120861,7 +121480,7 @@
       "publication_id": "simulating_human_cursor_trajectories_for_path_sensitive_gui_evaluation_2026",
       "pdf_sha256": "99e52d8a11ca858f98ec00f3eee19340ccf632463579eaa456f95bc3ee685b8b",
       "markdown": "publications/zhou-simulating-human-cursor-chiposters2026.md",
-      "markdown_sha256": "3d61b28da6fc46b2d971e0afb787cd6ebe45e0b8355151a903e1b3446c2d440e",
+      "markdown_sha256": "96e50fc7f7ee1fafebbd10a68a1781d1a20c1708c5bd7548fcd61bfb1ffa57eb",
       "pages": 5,
       "blocks": [
         {
@@ -121478,6 +122097,10 @@
         "line_wrap_hyphens_retained": 1,
         "reviewed_wrap_repairs": 1
       },
+      "cleanup": {
+        "reference_fragments_joined": 1
+      },
+      "reviewed_edits": 1,
       "review_notes": [],
       "source_tags": "source-tags/zhou-simulating-human-cursor-chiposters2026.json.gz",
       "source_tags_sha256": "468bf8e60f1090e6f0f188c2272413f45e06592b93be980e99ff75b88506241d"

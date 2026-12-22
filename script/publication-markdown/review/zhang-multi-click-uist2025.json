@@ -4,7 +4,7 @@
   "publication_id": "multi_click_cross_tab_web_automation_via_action_generalization_2025",
   "pdf_sha256": "ab78321bd90658f95c7ab42e3cc38f69a10156eb41b699d656b2cbe18dd13ee6",
   "markdown": "publications/zhang-multi-click-uist2025.md",
-  "markdown_sha256": "a839f5f8005a906978e6304cc95beda402f6cf11d5c9745fba537a6805956268",
+  "markdown_sha256": "35d371f948cf8527eae66554bd57acc13680f482657f4f04ab2d5e81939d4443",
   "pages": 10,
   "blocks": [
     {
@@ -1807,6 +1807,11 @@
     "line_wrap_hyphens_retained": 12,
     "script_runs_positioned": 6
   },
+  "cleanup": {
+    "reference_fragments_joined": 1,
+    "sentence_links_narrowed": 46
+  },
+  "reviewed_edits": 3,
   "review_notes": [],
   "source_tags": "source-tags/zhang-multi-click-uist2025.json.gz",
   "source_tags_sha256": "5058827a86f0af9d5f47602e7f3d7ee18619ab6799d1d9f612d718f2592485f6"

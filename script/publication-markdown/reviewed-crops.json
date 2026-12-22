@@ -148,5 +148,262 @@
     "review": "Visually checked against the complete page and enlarged trial crop. Retains the complete diagram, internal labels and panel labels while excluding adjacent prose and separately tagged captions; PDF geometry and appearance unchanged.",
     "revalidation": "Reading-order repair leaves this figure content and page geometry unchanged; complete-page pixel comparison verifies preserved appearance.",
     "formal_pdfua_revalidation": "Source node content remains exact after nonvisual artifact/list/metadata repairs; complete page appearance comparison recorded separately."
+  },
+  {
+    "pdf": "oney-interstate-uist2014.pdf",
+    "source_sha256": "87a2858b850eb9be342920a1ab4a68ade782d40427925139b45a759c0f4f875b",
+    "node": "326:0",
+    "page": 5,
+    "bbox": [
+      364,
+      60,
+      520,
+      199
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "oney-edbooks-preprint2024.pdf",
+    "source_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
+    "node": "922:0",
+    "page": 9,
+    "bbox": [
+      285.6399841308594,
+      561.2889404296875,
+      503.6622314453125,
+      681.3295288085938
+    ],
+    "remove_text": [
+      [
+        415,
+        662,
+        502,
+        664
+      ]
+    ],
+    "review": "Checked against the complete page. Unrelated page text printed over the figure is removed from the image only."
+  },
+  {
+    "pdf": "oney-edbooks-preprint2024.pdf",
+    "source_sha256": "ef7ebd06e277dbe908d82b4823aec305b5e102d0e83b0933e47013599bb60ae6",
+    "node": "1297:0",
+    "page": 14,
+    "bbox": [
+      398.5,
+      111.7,
+      541.5,
+      246
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "pandita-inferring-method-specifications-icse2012.pdf",
+    "source_sha256": "84df8e846d00d424509370c166ada7244ee7c6eb63516a0b8c08226ef69e725b",
+    "node": "364:0",
+    "page": 5,
+    "bbox": [
+      78,
+      263.5,
+      278,
+      361
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "pandita-inferring-method-specifications-icse2012.pdf",
+    "source_sha256": "84df8e846d00d424509370c166ada7244ee7c6eb63516a0b8c08226ef69e725b",
+    "node": "375:0",
+    "page": 6,
+    "bbox": [
+      88,
+      75,
+      266,
+      180
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "zhang-understanding-guiding-student-ai-chi2025aeai.pdf",
+    "source_sha256": "2b5954538ebf495d1cc1302a23302f13333046adc46d28e43074e5b6288b6965",
+    "node": "523:0",
+    "page": 3,
+    "bbox": [
+      51.8,
+      81.7,
+      425,
+      249.7
+    ],
+    "remove_text": [
+      [
+        317,
+        89.5,
+        567,
+        91.5
+      ],
+      [
+        317,
+        100.5,
+        567,
+        102.5
+      ],
+      [
+        317,
+        111.5,
+        567,
+        113.5
+      ],
+      [
+        317,
+        122.5,
+        567,
+        124.5
+      ],
+      [
+        317,
+        133.5,
+        567,
+        135.5
+      ],
+      [
+        317,
+        144.5,
+        567,
+        146.5
+      ],
+      [
+        317,
+        155.5,
+        567,
+        157.5
+      ],
+      [
+        317,
+        166.5,
+        567,
+        168.5
+      ],
+      [
+        317,
+        177.5,
+        567,
+        179.5
+      ],
+      [
+        317,
+        188.5,
+        567,
+        190.5
+      ],
+      [
+        317,
+        199.5,
+        567,
+        201.5
+      ],
+      [
+        317,
+        210.5,
+        567,
+        212.5
+      ],
+      [
+        317,
+        221.5,
+        567,
+        223.5
+      ],
+      [
+        317,
+        232.5,
+        567,
+        234.5
+      ],
+      [
+        317,
+        243.5,
+        567,
+        245.5
+      ]
+    ],
+    "review": "Checked against the complete page. Unrelated page text printed over the figure is removed from the image only."
+  },
+  {
+    "pdf": "oney-creating-guided-code-cscw2018.pdf",
+    "source_sha256": "ac954034a689a340c977339940c6f224ca123870e1e28f5473f917fd55b4be67",
+    "node": "378:0",
+    "page": 3,
+    "bbox": [
+      30.7,
+      82.7,
+      429,
+      266
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "oney-firecrystal-vlhcc2009.pdf",
+    "source_sha256": "3f6392e9c1099660d5a1e4a6075b7d27edec64c873cdab98104ecc610f731d3e",
+    "node": "49:0",
+    "page": 2,
+    "bbox": [
+      68,
+      70,
+      540.2,
+      358.5
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "node": "2127:0",
+    "page": 7,
+    "bbox": [
+      62.4,
+      85.3,
+      609.9,
+      526
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "zhang-codestream-chi2026.pdf",
+    "source_sha256": "44201fdb78730ad66b923c324ee5f66cb0f96e16fd6d3f41553002ead8fb5afa",
+    "node": "2224:0",
+    "page": 10,
+    "bbox": [
+      102.2,
+      81.7,
+      512.4,
+      344
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "oney-constraintjs-uist2012.pdf",
+    "source_sha256": "dd37ec57b8ed50e6bfcaaa96059f3b1319756e207955a7f75bf60d963f6bc9aa",
+    "node": "171:0",
+    "page": 1,
+    "bbox": [
+      52.8,
+      165.7,
+      294,
+      328
+    ],
+    "review": "Checked against the complete page. Leaves out page text that the tagged figure box also covered."
+  },
+  {
+    "pdf": "myers-making-end-user-eud2017.pdf",
+    "source_sha256": "fc80abfcdd911af9796324657c281f215b9c8e0cb0c2aec6b94b346ada0cf4fa",
+    "node": "557:0",
+    "page": 10,
+    "bbox": [
+      51.63200378417969,
+      85.3070068359375,
+      256.21099853515625,
+      569.3829956054688
+    ],
+    "rotate": 90,
+    "review": "Checked against the complete page. The figure is printed sideways and is turned upright."
   }
 ]

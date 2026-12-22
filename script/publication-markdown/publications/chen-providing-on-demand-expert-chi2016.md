@@ -578,7 +578,7 @@ We would like to thank all of our study participants and our reviewers for their
 
 - 18. Anja Guzzi, Alberto Bacchelli, Yann Riche, and Arie van Deursen. 2015. Supporting Developers’ Coordination in the IDE. In Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work &amp; Social Computing. ACM, 518–532.
 
-- 19. Bjorn¨ Hartmann, Daniel MacDougall, Joel Brandt, and Scott R Klemmer. 2010. What would other programmers do: suggesting solutions to error messages. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. ACM, 1019–1028.
+- 19. Björn Hartmann, Daniel MacDougall, Joel Brandt, and Scott R Klemmer. 2010. What would other programmers do: suggesting solutions to error messages. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. ACM, 1019–1028.
 
 - 20. James D Herbsleb, Helen Klein, Gary M Olson, Hans Brunner, Judith S Olson, and Joe Harding. 1995. Object-oriented analysis and design in software project teams. Human–Computer Interaction 10, 2-3 (1995), 249–292.
 
@@ -592,11 +592,9 @@ We would like to thank all of our study participants and our reviewers for their
 
 - 25. Pluralsight Inc. 2013. hack.hands(). (2013). [https://hackhands.com/](<https://hackhands.com/>) Accessed: September, 2015.
 
-- 26. Andrew J Ko, Robert DeLine, and Gina Venolia. 2007. Information needs in collocated software development
-
 <a id="page-12"></a>
 
-teams. In Proceedings of the 29th international conference on Software Engineering. IEEE Computer Society, 344–353.
+- 26. Andrew J Ko, Robert DeLine, and Gina Venolia. 2007. Information needs in collocated software development teams. In Proceedings of the 29th international conference on Software Engineering. IEEE Computer Society, 344–353.
 
 - 27. Andrew J Ko, Brad Myers, Htet Htet Aung, and others. 2004. Six learning barriers in end-user programming systems. In Visual Languages and Human Centric Computing, 2004 IEEE Symposium on. IEEE, 199–206.
 
@@ -608,7 +606,7 @@ teams. In Proceedings of the 29th international conference on Software Engineeri
 
 - 31. Walter S Lasecki, Rachel Wesley, Jeffrey Nichols, Anand Kulkarni, James F Allen, and Jeffrey P Bigham. 2013. Chorus: a crowd-powered conversational assistant. In Proceedings of the 26th annual ACM symposium on User interface software and technology. ACM, 151–162.
 
-- 32. Thomas D LaToza, W Ben Towne, Christian M Adriano, ´and Andre van der Hoek. 2014. Microtask programming: Building software with a crowd. In Proceedings of the 27th annual ACM symposium on User interface software and technology. ACM, 43–54.
+- 32. Thomas D LaToza, W Ben Towne, Christian M Adriano, and André van der Hoek. 2014. Microtask programming: Building software with a crowd. In Proceedings of the 27th annual ACM symposium on User interface software and technology. ACM, 43–54.
 
 - 33. Greg Little and Yu an Sun. 2011. Human OCR: Insights from a complex human computation process. In Workshop on Crowdsourcing and Human Computation, Services, Studies and Platforms, ACM CHI.
 
@@ -616,7 +614,7 @@ teams. In Proceedings of the 29th international conference on Software Engineeri
 
 - 35. Rajan M Lukose, Eytan Adar, Joshua R Tyler, and Caesar Sengupta. 2003. Shock: communicating with computational messages and automatic private profiles. In Proceedings of the 12th international conference on World Wide Web. ACM, 291–300.
 
-- 36. Lena Mamykina, Bella Manoim, Manas Mittal, George ¨Hripcsak, and Bjorn Hartmann. 2011. Design lessons from the fastest q&amp;a site in the west. In Proceedings of the SIGCHI conference on Human factors in computing systems. ACM, 2857–2866.
+- 36. Lena Mamykina, Bella Manoim, Manas Mittal, George Hripcsak, and Björn Hartmann. 2011. Design lessons from the fastest q&amp;a site in the west. In Proceedings of the SIGCHI conference on Human factors in computing systems. ACM, 2857–2866.
 
 - 37. David W McDonald and Mark S Ackerman. 2000. Expertise recommender: a flexible recommendation system and architecture. In Proceedings of the 2000 ACM conference on Computer supported cooperative work. ACM, 231–240.
 
@@ -630,7 +628,7 @@ teams. In Proceedings of the 29th international conference on Software Engineeri
 
 - 42. Maria Soledad Pera and Yiu-Kai Ng. 2011. A community question-answering refinement system. In Proceedings of the 22nd ACM conference on Hypertext and hypermedia. ACM, 251–260.
 
-- 43. Daniela Retelny, Sebastien´ Robaszkiewicz, Alexandra To, Walter S Lasecki, Jay Patel, Negar Rahmati, Tulsee Doshi, Melissa Valentine, and Michael S Bernstein. 2014. Expert crowdsourcing with flash teams. In Proceedings of the 27th annual ACM symposium on User interface software and technology. ACM, 75–85.
+- 43. Daniela Retelny, Sébastien Robaszkiewicz, Alexandra To, Walter S Lasecki, Jay Patel, Negar Rahmati, Tulsee Doshi, Melissa Valentine, and Michael S Bernstein. 2014. Expert crowdsourcing with flash teams. In Proceedings of the 27th annual ACM symposium on User interface software and technology. ACM, 75–85.
 
 - 44. Fatemeh Riahi, Zainab Zolaktaf, Mahdi Shafiei, and Evangelos Milios. 2012. Finding expert users in community question answering. In Proceedings of the 21st international conference companion on World Wide Web. ACM, 791–798.
 
@@ -646,6 +644,6 @@ teams. In Proceedings of the 29th international conference on Software Engineeri
 
 <a id="page-13"></a>
 
-- 50. Igor Steinmacher, Marco Aurelio´ Graciotto Silva, and ´Marco Aurelio Gerosa. 2014. Barriers faced by newcomers to open source projects: a systematic review. In Open Source Software: Mobile Open Source Technologies. Springer, 153–163.
+- 50. Igor Steinmacher, Marco Aurélio Graciotto Silva, and Marco Aurélio Gerosa. 2014. Barriers faced by newcomers to open source projects: a systematic review. In Open Source Software: Mobile Open Source Technologies. Springer, 153–163.
 
 - 51. Laurie Williams and Robert Kessler. 2002. Pair programming illuminated. Addison-Wesley Longman Publishing Co., Inc.

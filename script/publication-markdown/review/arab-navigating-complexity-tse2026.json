@@ -4,7 +4,7 @@
   "publication_id": "navigating_complexity_how_context_shapes_debugging_strategy_choices_among_expert_developers_2026",
   "pdf_sha256": "b619fd8e204e7e6ee2f4ac6721190759314f06bb72ff18970af6274c91b6656d",
   "markdown": "publications/arab-navigating-complexity-tse2026.md",
-  "markdown_sha256": "93bb0d764082b878a0a8b734afe157ab340d53e55a135531aded6a43bcde78e3",
+  "markdown_sha256": "fe745620036673d71d42bbd994fdff9d83a045a973f7b38d9183ace9a96cdc83",
   "pages": 18,
   "blocks": [
     {
@@ -2186,6 +2186,8 @@
     "line_wrap_hyphens_retained": 97,
     "script_runs_positioned": 1
   },
+  "cleanup": {},
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/arab-navigating-complexity-tse2026.json.gz",
   "source_tags_sha256": "bac77ed58f8f01734b0fe159e256270151730096d26d7241e4f32f262838e87e"

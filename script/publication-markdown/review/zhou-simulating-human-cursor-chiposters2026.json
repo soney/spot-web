@@ -4,7 +4,7 @@
   "publication_id": "simulating_human_cursor_trajectories_for_path_sensitive_gui_evaluation_2026",
   "pdf_sha256": "99e52d8a11ca858f98ec00f3eee19340ccf632463579eaa456f95bc3ee685b8b",
   "markdown": "publications/zhou-simulating-human-cursor-chiposters2026.md",
-  "markdown_sha256": "3d61b28da6fc46b2d971e0afb787cd6ebe45e0b8355151a903e1b3446c2d440e",
+  "markdown_sha256": "96e50fc7f7ee1fafebbd10a68a1781d1a20c1708c5bd7548fcd61bfb1ffa57eb",
   "pages": 5,
   "blocks": [
     {
@@ -621,6 +621,10 @@
     "line_wrap_hyphens_retained": 1,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 1,
   "review_notes": [],
   "source_tags": "source-tags/zhou-simulating-human-cursor-chiposters2026.json.gz",
   "source_tags_sha256": "468bf8e60f1090e6f0f188c2272413f45e06592b93be980e99ff75b88506241d"

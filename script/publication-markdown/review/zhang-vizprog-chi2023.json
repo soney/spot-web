@@ -1881,6 +1881,8 @@
     "paragraph_fragments_joined": 12,
     "script_runs_positioned": 7
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-vizprog-chi2023.json.gz",
   "source_tags_sha256": "2ab7808646331a7c5c6c9ca9bdf9347cb0e41ba15760de298066a46af503b79a"

@@ -237,6 +237,8 @@
     "paragraph_fragments_joined": 1,
     "script_runs_positioned": 6
   },
+  "cleanup": {},
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/wang-redesigning-notebooks-data-husdat2019.json.gz",
   "source_tags_sha256": "4bf30ac1833e64473e09d6e90774ba5a905d2452787d8252a3a84af64c17492e"

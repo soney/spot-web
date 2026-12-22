@@ -4,7 +4,7 @@
   "publication_id": "understanding_challenges_and_needs_of_using_ai_in_web_automation_systems_2025",
   "pdf_sha256": "ed50f04e067a48be53903e9bf6376cd09d331344bc03d4ed0add2536d9ccfbfd",
   "markdown": "publications/zhang-understanding-challenges-needs-chi2025compui.md",
-  "markdown_sha256": "de3e5740f7c305d4b369bef4532804e733bf76431c97266b25bc242bb6042246",
+  "markdown_sha256": "fd55294bcf5c4b03c2a2ffcf630ca13d1cdc4eacc9768df1621843622874560e",
   "pages": 10,
   "blocks": [
     {
@@ -1079,6 +1079,10 @@
     "script_runs_positioned": 1,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "references_separated": 7
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/zhang-understanding-challenges-needs-chi2025compui.json.gz",
   "source_tags_sha256": "7d6c691b8645b6a7b49f7804b6711209d88fd73f679982974139a48f5cf83164"

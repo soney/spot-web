@@ -4,7 +4,7 @@
   "publication_id": "cocapture_effectively_communicating_ui_behaviors_on_existing_websites_by_demonstrating_and_remixing_2021",
   "pdf_sha256": "abde555d89b5cf15cd1176db009a0e4fd0ada080fa347d4de776948ff258a451",
   "markdown": "publications/chen-cocapture-chi2021.md",
-  "markdown_sha256": "73c87770531fe3fa70962c76e15cd8ccc1d3ee00cfb1273b528437b38056c668",
+  "markdown_sha256": "68963ce398ce16ba97ea68c1603c57b0260780e3c65dc60ed4e99ebd6d3a893c",
   "pages": 14,
   "blocks": [
     {
@@ -1508,6 +1508,10 @@
     "script_runs_positioned": 30,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "references_separated": 6
+  },
+  "reviewed_edits": 8,
   "review_notes": [],
   "source_tags": "source-tags/chen-cocapture-chi2021.json.gz",
   "source_tags_sha256": "3fbad3900029f1d7b505ec33bf46544a4453f160b040696204bbf76d25aab38f"

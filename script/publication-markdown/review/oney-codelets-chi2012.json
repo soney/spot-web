@@ -4,7 +4,7 @@
   "publication_id": "codelets_linking_interactive_documentation_and_example_code_in_the_editor_2012",
   "pdf_sha256": "d5e42aca50103365ff5742f7bff7609cc53cc78f098b9e32acb89d0281c2ae21",
   "markdown": "publications/oney-codelets-chi2012.md",
-  "markdown_sha256": "c3306321c24ae604361fd910c11a26e02a989d62033bd1376a0eae7ac39b77ae",
+  "markdown_sha256": "174f19b005a92d8427bbd64d524e379faf3d010464ddce2f910fd901c4a78fd6",
   "pages": 10,
   "blocks": [
     {
@@ -1277,12 +1277,16 @@
   ],
   "normalization": {
     "frontmatter_notices_grouped": 2,
-    "line_wrap_hyphens_removed": 318,
+    "line_wrap_hyphens_removed": 319,
     "paragraph_fragments_joined": 6,
     "reviewed_wrap_repairs": 9,
     "line_wrap_hyphens_retained": 29,
     "script_runs_positioned": 6
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1
+  },
+  "reviewed_edits": 0,
   "review_notes": [],
   "source_tags": "source-tags/oney-codelets-chi2012.json.gz",
   "source_tags_sha256": "8fbdaa450ee3041c4fe9e5d57c3c542d6918d4180fad7134b67668c55e18803a"

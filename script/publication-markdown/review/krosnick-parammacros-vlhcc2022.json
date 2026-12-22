@@ -4,7 +4,7 @@
   "publication_id": "parammacros_creating_ui_automation_leveraging_end_user_natural_language_parameterization_2022",
   "pdf_sha256": "174a228266d558762de8e0b21cc3a00d4cb1c9bcede88fab6bcad3c1f8b52e68",
   "markdown": "publications/krosnick-parammacros-vlhcc2022.md",
-  "markdown_sha256": "269d4edaa1e91d5ece1db3abe0c466e0f662128ab4e79c9b05eacbf15e6221d6",
+  "markdown_sha256": "6ffd8622c1ccb4932628c901e55b021513d62b916ba20314d0187b251378644e",
   "pages": 10,
   "blocks": [
     {
@@ -929,6 +929,11 @@
     "script_runs_positioned": 26,
     "reviewed_wrap_repairs": 1
   },
+  "cleanup": {
+    "empty_list_items_removed": 16,
+    "references_separated": 45
+  },
+  "reviewed_edits": 5,
   "review_notes": [],
   "source_tags": "source-tags/krosnick-parammacros-vlhcc2022.json.gz",
   "source_tags_sha256": "70826c0ac0168bb6a238e54f1122eb6d82bc978ce1ef0f017eab893d30bc8c92"

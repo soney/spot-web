@@ -4,7 +4,7 @@
   "publication_id": "codemend_assisting_interactive_programming_with_bimodal_embedding_2016",
   "pdf_sha256": "4da3a24e49e258cf6278993eaafb8e6d5d825e06627a38dfecd2d0e9e95d5184",
   "markdown": "publications/rong-codemend-uist2016.md",
-  "markdown_sha256": "131d2275e1f9c357ca56cefd517729b98e1eaea2dfa2f3c6ef08ea3fe6231ab0",
+  "markdown_sha256": "4d6c11cf627b9b6912c4389f9da1045db42bea1634c433ec0c963b0988eedde1",
   "pages": 12,
   "blocks": [
     {
@@ -1481,6 +1481,10 @@
     "reviewed_wrap_repairs": 6,
     "script_runs_positioned": 29
   },
+  "cleanup": {
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/rong-codemend-uist2016.json.gz",
   "source_tags_sha256": "ad7686a4cee3d3e5f50d731dc2c5f83f1ebe8d84296fbfbb8cf45aca7ffce3d7"

@@ -197,8 +197,6 @@ var z = cjs({ condition: x.gt(0)  // if x > 0
 
 Developers can also create constrainable variables tied to user widgets. For example, suppose a developer wants to create a constrainable variable whose value is always the value of the jQuery UI slider widget shown in Figure 2, called jq\_ui. The constrainable variable s will have a getter function that returns the slider’s value using the jQuery UI syntax:
 
-
-
 ![Figure 2: An illustration of a jQuery UI slider widget. Constraint variables can be attached to track the value of this widget.](https://from.so/assets/markdown/figures/oney-constraintjs-uist2012/figure-002-p005.png)
 
 Figure 2: An illustration of a jQuery UI slider widget. Constraint variables can be attached to track the value of this widget.
@@ -211,7 +209,9 @@ var s = cjs(function() {
 
 The variable s now knows how to compute its value but it does not know when to compute its value. One possible answer is to get its value whenever it is requested. However, for many constrainable variables, recomputing the value is expensive and it is best to avoid recomputing values more than necessary. For this reason, when a constrainable variable’s value is requested, its value is cached and not recomputed until the cached value has been invalidated using the .invalidate() function. Invalidation and evaluation are covered further in the “implementation” section, but the takeaway is that ConstraintJS must be told when the slider should invalidate its cached value, again using the jQuery UI syntax:
 
-jq\_ui.on("slide change", s.invalidate);
+```
+jq_ui.on("slide change", s.invalidate);
+```
 
 Thus, it only takes four lines to create a variable whose value always represents the slider’s value. This can now be treated just like any other constrainable variable and have any number of other variables, including DOM elements (as shown below) depend on it.
 
@@ -241,7 +241,14 @@ Suppose a developer wants to create the color selection interface shown in Figur
 
 Figure 3: A color selector that uses constraint variables to automatically update the preview color and hex value text. A constraint variable tracks the values for each of the red, green, and blue sliders (r, g, and b respectively.) A fourth constraint variable (hex) computes a hex color value. Finally, constraints update the background color and text of the color selector to reflect the slider values.
 
-// decimalToHex converts an integer to hex var hex = cjs(function() { return "#" + decimalToHex(r.get()) + decimalToHex(g.get()) + decimalToHex(b.get()); });
+```
+// decimalToHex converts an integer to hex
+var hex = cjs(function() {
+           return "#" + decimalToHex(r.get())
+                      + decimalToHex(g.get())
+                      + decimalToHex(b.get());
+          });
+```
 
 Now, a constraint is created from hex to .container (background color) and .hexval (text). The code must first search for the appropriate DOM objects, using cjs.$. This function takes in a query string as a parameter and outputs a constrainable variable with an array of DOM elements that match that query<sup>4</sup>. As the DOM changes, the value of the array changes automatically<sup>5</sup>. Any of several built-in functions will modify these DOM objects:
 
@@ -259,7 +266,11 @@ Now, a constraint is created from hex to .container (background color) and .hexv
 
 In this example,.css() sets the background color of .container and the .text() value of .hexval:
 
-cjs.$(".container") .css("background-color", hex); cjs.$(".hexval").text(hex);
+```
+cjs.$(".container")
+   .css("background-color", hex);
+cjs.$(".hexval").text(hex);
+```
 
 > <sup>4</sup> In JavaScript, “$” is a legal variable name. The JavaScript library jQuery (jquery.com) popularized the convention of having a function named “$” to search for DOM objects with a query string.
 
@@ -269,7 +280,9 @@ cjs.$(".container") .css("background-color", hex); cjs.$(".hexval").text(hex);
 
 Then, as the user moves the slider, the background color and text of the surrounding box also change. Now suppose that if the variable changes values too quickly, the developer does not actually want to update our DOM element every time the constraint changes, but limit it to a certain number of changes per second. All of the six methods mentioned take an optional argument specifying the maximum update interval:
 
+```
 cjs.$(".hexval").text(hex, 500);
+```
 
 This will ensure that there is at least a 500 millisecond delay between consecutive updates to .hexval but that .hexval always has the latest constraint value.
 
@@ -358,9 +371,16 @@ Asynchronous constraints are created with the cjs.async() method, which automati
 
 ConstraintJS also allows HTML templates to be declared in the syntax similar to Handlebars.JS \[23\] or Ember \[20\] with values that update with the constraint variables. We extend the syntax of Handlebars by allowing states to be included in the template declaration. These templates accept snippets of HTML code with constraints that automatically update the values of parameters. Templates are created with the cjs.template function and variables are specified using double curly braces ({{x}}). For instance, this template creates a &lt;div&gt; element whose text is constrained to the variables firstname and lastname:
 
-&lt;script id="greeting" type="cjs/template"&gt; &lt;div&gt;Hello {{firstname}} {{lastname}}&lt;/div&gt; &lt;/script&gt; //...
-
-var fn = cjs("Mary") , ln = cjs("Parker"); cjs.template("#greeting" , {firstname: fn, lastname: ln});
+```
+<script id="greeting" type="cjs/template">
+    <div>Hello {{firstname}} {{lastname}}</div>
+</script>
+//...
+var fn = cjs("Mary")
+    , ln = cjs("Parker");
+cjs.template("#greeting"
+             , {firstname: fn, lastname: ln});
+```
 
 These templates may also include conditionals (omitting the &lt;script/&gt; tag in subsequent examples):
 
@@ -376,12 +396,13 @@ These templates may also include conditionals (omitting the &lt;script/&gt; tag 
 and iterations through collections:
 
 ```
-         {{#each people person}}
-            <div>Hello {{person.firstname}}
-                       {{person.lastname }}</div>
-         {{/each}}
-and state diagrams:
+{{#each people person}}
+   <div>Hello {{person.firstname}}
+              {{person.lastname }}</div>
+{{/each}}
 ```
+
+and state diagrams:
 
 ```
 {{#diagram selected_lang}}
@@ -412,9 +433,17 @@ When the source array (x) changes, .map() computes the difference from the previ
 
 ConstraintJS also includes support for JavaScript animations. Animations are “attached” to any variable using .anim(). The resulting variable has the same value as the original variable, but changes are now animated. Animations are currently supported for colors and numbers (which includes objects’ positions). For instance, this snippet creates a variable that animates from red to blue over one second:
 
-var mycolor = cjs("#FF0000"); var animated\_color = mycolor.anim({ duration: 1000 }); var third\_color = cjs(animated\_color) ; mycolor.set("#0000FF");
-
-// mycolor is immediately set to blue // animated\_color and third\_color // animate from red to blue over one second
+```
+var mycolor = cjs("#FF0000");
+var animated_color = mycolor.anim({
+                          duration: 1000
+                     });
+var third_color = cjs(animated_color) ;
+mycolor.set("#0000FF");
+// mycolor is immediately set to blue
+// animated_color and third_color
+//    animate from red to blue over one second
+```
 
 ### Convenience Methods
 
@@ -422,9 +451,22 @@ We previously showed that CJS provides a convenience method for add, as in: x = 
 
 <a id="page-8"></a>
 
-var x = cjs(2); // x &lt;- 2 var y = x.pow(3); // y &lt;- x^3 y.get(); // = 8 x.set(3); // x &lt;- 3 y.get(); // = 27
+```
+var x = cjs(2);   // x <- 2
+var y = x.pow(3); // y <- x^3
+y.get();          // = 8
+x.set(3);         // x <- 3
+y.get();          // = 27
+```
 
-The developer can define this method as follows: cjs.constraint.mixin("pow", function(value, to\_the) { return Math.pow(value, to\_the); });
+The developer can define this method as follows:
+
+```
+cjs.constraint.mixin("pow",
+    function(value, to_the) {
+             return Math.pow(value, to_the);
+    });
+```
 
 Here, the first parameter to cjs.constraint.mixin is the name of the method for all constrainable variables and the second is a function whose first argument is the incoming value from the referenced variable (x in the snippet above), and the other arguments are whatever are passed into the method.
 
@@ -432,19 +474,34 @@ Here, the first parameter to cjs.constraint.mixin is the name of the method for 
 
 So far, we have described how to attach constraints to regular DOM objects but JavaScript has a number of libraries that do not use standard DOM objects. We have already extended ConstraintJS to work with the jQuery UI library, as explained above, but we could never provide support for every possible future library ourselves. Therefore, we provide an extension mechanism so that developers can easily get ConstraintJS’s constraints, FSMs and other features to work with new libraries. For instance, suppose a developer wants to attach constraints to elements in the RaphaelJS drawing library (found at raphaeljs.com), which uses its own graphics primitives. RaphaelJS objects use the .attr(prop, val) method to change display properties, as in:
 
+```
 circle.attr("fill", "red");
+```
 
 A natural way of expressing a constraint on a RaphaelJS graphics primitive might be:
 
-cjs(circle).raphael\_attr("fill", constraint\_var);
+```
+cjs(circle).raphael_attr("fill", constraint_var);
+```
 
 ConstraintJS supports this through the function:
 
-cjs.binding.bind(context, attr\_val, setter, max\_updates) which accepts an object (context), a value or constrainable value to set that object to (attr\_val), a function to call to set the object value (setter), and an optional maximum update interval (max\_updates). This provides an easy way to augment the types of constraints that can be made with the cjs.binding.mixin function, where the first parameter is the name of the property we are creating and the second is a function that creates a constraint:
+```
+cjs.binding.bind(context, attr_val, setter, max_updates)
+```
 
-cjs.binding.mixin("raphael\_attr", function(obj, attr\_name, val, max\_updates) { var setter = function(obj, val) { obj.attr(attr\_name, val.get()); };
+which accepts an object (context), a value or constrainable value to set that object to (attr\_val), a function to call to set the object value (setter), and an optional maximum update interval (max\_updates). This provides an easy way to augment the types of constraints that can be made with the cjs.binding.mixin function, where the first parameter is the name of the property we are creating and the second is a function that creates a constraint:
 
-return cjs.binding.bind(context, val , setter, max\_updates); });
+```
+cjs.binding.mixin("raphael_attr",
+ function(obj, attr_name, val, max_updates) {
+     var setter = function(obj, val) {
+             obj.attr(attr_name, val.get());
+    };
+     return cjs.binding.bind(context, val
+                     , setter, max_updates);
+});
+```
 
 These ten lines of code are all that is necessary to extend ConstraintJS to work with RaphaelJS graphics primitives. ConstraintJS can be extended to work with any number of third party libraries in a similar fashion.
 
@@ -460,7 +517,26 @@ Figure 6: An illustration of Bubble Cursors \[6\]. Clickable “targets” are l
 
 Although the most of examples explained in the API section have been standard interaction techniques, constraints and FSMs can also be used to more easily define novel interactions. In this example, we implement a bubble cursor \[6\] – a cursor that searches for the nearest target (represented as grey-filled circles) to the mouse within a maximum radius (the dotted grey circle outline in Figure 6-A). The targets are animated to move continuously, and when there is a single target sufficiently near to the mouse, the dotted outline around the mouse is red and the selected target is a darker grey (shown in Figure 6-B). All of the interaction, including the display colors, position, and movement of the targets and cursor, are defined using constraints. Additionally, this example uses the extensions for the RaphaelJS drawing library, explained in the previous section. In contrast with the equivalent imperative version, the constraint version of the code for the bubble cursor is shorter and uses less interdependent components. For instance, the code to set the radius and color of the cursor is relatively self-contained:
 
-// max\_bubble\_select\_distance is a constraint in case // we want it to vary based on mouse speed // select\_cursor\_radius is a constraint that // depends on closest\_target cjs(cursor\_halo) .raphael\_attr("stroke", cjs({ // stroke color condition: closest\_target.isNull() , value: "grey" }, { condition: "else" , value: "red" })) .raphael\_attr("r", cjs({ // radius condition: closest\_target.isNull() , value: max\_bubble\_select\_distance }, { condition: "else" , value: select\_cursor\_radius
+```
+// max_bubble_select_distance is a constraint in case
+//      we want it to vary based on mouse speed
+// select_cursor_radius is a constraint that
+//      depends on closest_target
+cjs(cursor_halo)
+     .raphael_attr("stroke", cjs({ // stroke color
+           condition: closest_target.isNull()
+         , value: "grey"
+         }, {
+           condition: "else"
+         , value: "red"
+         }))
+     .raphael_attr("r", cjs({      // radius
+           condition: closest_target.isNull()
+         , value: max_bubble_select_distance
+         }, {
+           condition: "else"
+         , value: select_cursor_radius
+```
 
 }));
 

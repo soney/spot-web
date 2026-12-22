@@ -13,11 +13,14 @@ import html
 import json
 from pathlib import Path
 import re
+import textwrap
 import unicodedata
 from urllib.parse import quote
 
 import pymupdf
+import yaml
 
+from cleanup import apply_edits, clean
 from table_renderer import render_table
 from code_layout import recover_code
 
@@ -26,6 +29,9 @@ REPO = HERE.parent.parent
 CONTAINERS = {'Document', 'Part', 'Art', 'Sect', 'Div', 'NonStruct', 'Private', 'LBody'}
 BLOCKS = {'P', 'Table', 'L', 'LI', 'Code', 'Formula', 'Figure', 'Caption',
           'BlockQuote', 'Note', 'TOC', 'TOCI', 'H', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6'}
+# A DOI is often assigned after a PDF's tags were archived, so read the record.
+DOIS = {Path(p['pdf']).name: p.get('doi') for p in
+        yaml.safe_load((REPO / '_data/publications.yaml').read_text()) if p.get('pdf')}
 LIGATURES = str.maketrans({'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl', 'ﬅ': 'st', 'ﬆ': 'st'})
 
 
@@ -99,8 +105,13 @@ class Converter:
         self.code_reviews = [r for r in json.loads(code_reviews_path.read_text())
                              if r['pdf'] == data['file']] if code_reviews_path.exists() else []
         assert all(r['source_sha256'] == data['pdf_sha256'] for r in self.code_reviews)
+        self.edits = [r for r in json.loads((HERE / 'reviewed-edits.json').read_text()) if r['pdf'] == data['file']]
+        assert all(r['source_sha256'] == data['pdf_sha256'] for r in self.edits)
+        self.code_nodes = {r['node']: r for r in self.edits if r['kind'] == 'code_node'}
 
     def role(self, node):
+        if node.get('id') in self.code_nodes:
+            return 'Code'
         role = node.get('role', '')
         seen = set()
         while role in self.rolemap and role not in seen:
@@ -467,7 +478,20 @@ class Converter:
             self.used_image_names.add(name)
             path = self.output / 'figures' / self.stem / name
             path.parent.mkdir(parents=True, exist_ok=True)
-            pix = page.get_pixmap(matrix=pymupdf.Matrix(2, 2), clip=rect, alpha=False)
+            page_area = page.rect.get_area()
+            scratch = None
+            if repair and repair.get('remove_text'):
+                # The PDF prints unrelated text over this figure. Drop only that
+                # text, in a scratch copy; images and drawings stay untouched.
+                scratch = pymupdf.open(self.pdf_path)
+                page = scratch[int(page_key) - 1]
+                for line in repair['remove_text']:
+                    page.add_redact_annot(pymupdf.Rect(line), fill=False)
+                page.apply_redactions(images=0, graphics=0, text=0)
+            matrix = pymupdf.Matrix(2, 2).prerotate(repair.get('rotate', 0) if repair else 0)
+            pix = page.get_pixmap(matrix=matrix, clip=rect, alpha=False)
+            if scratch:
+                scratch.close()
             pix.save(path)
             url = f'../figures/{self.stem}/{name}'
             result.append(f'<img src="{url}" alt="{html.escape(alt, quote=True)}">' if format == 'html'
@@ -475,7 +499,7 @@ class Converter:
             self.assets.append({'path': str(path.relative_to(self.output)), 'node': node['id'],
                                 'page': int(page_key), 'bbox': list(rect), 'sha256': sha(path),
                                 'kind': category, 'alt': alt})
-            if rect.get_area() > page.rect.get_area() * 0.75:
+            if rect.get_area() > page_area * 0.75:
                 self.warnings.append({'kind': 'large_crop', 'node': node['id'], 'page': int(page_key)})
         return '\n\n'.join(result)
 
@@ -639,7 +663,8 @@ class Converter:
             else:
                 text, layout = recover_code(node)
             self.code_layout.append({'node': node['id'], 'pages': node.get('pages', []), **layout})
-            result = fence(text)
+            reviewed_lines = self.code_nodes.get(node['id'], {}).get('prose_lines', [])
+            result = self.fence_around_prose(text, reviewed_lines) if reviewed_lines else fence(text)
             if override:
                 result += '\n\n' + md_escape(override.get('caption', ''))
                 self.warnings.append({'kind': 'reviewed_pseudocode_transcription', 'node': node['id'], 'note': override['review']})
@@ -682,11 +707,29 @@ class Converter:
             self.blocks.append({'node': node.get('id'), 'role': role, 'pages': node.get('pages', []), 'characters': len(result)})
         return (anchors + '\n\n' if anchors and result else '') + result
 
+    @staticmethod
+    def fence_around_prose(text, prose):
+        """Fence code, leaving reviewed prose lines in it as paragraphs."""
+        lines = text.split('\n')
+        assert all(sum(line.strip() == value for line in lines) == 1 for value in prose), prose
+        parts, code = [], []
+        for line in lines + [None]:
+            if line is None or line.strip() in prose:
+                if any(v.strip() for v in code):
+                    parts.append(fence(textwrap.dedent('\n'.join(code)).strip('\n')))
+                code = []
+                if line is not None:
+                    parts.append(md_escape(line.strip()))
+            else:
+                code.append(line)
+        return '\n\n'.join(parts)
+
     def source_line(self):
         url = 'https://from.so/assets/pdfs/' + quote(self.data['file'])
         text = f'[Source PDF]({url})'
-        if self.data.get('doi'):
-            text += ' · [Publisher page](https://doi.org/' + quote(self.data['doi'], safe='/') + ')'
+        doi = DOIS.get(self.data['file']) or self.data.get('doi')
+        if doi:
+            text += ' · [Publisher page](https://doi.org/' + quote(doi, safe='/') + ')'
         return text
 
     def convert(self):
@@ -700,6 +743,8 @@ class Converter:
         for page in range(1, len(self.pdf) + 1):
             if page not in self.pages_marked:
                 rendered += f'\n\n<a id="page-{page}"></a>'
+        rendered, cleanup = clean(rendered.strip(), self.normalize)
+        rendered = apply_edits(rendered, [r for r in self.edits if r['kind'] != 'code_node'])
         content = '<!-- Source PDF SHA-256: ' + self.data['pdf_sha256'] + ' -->\n\n' + rendered.strip() + '\n'
         path = self.output / 'publications' / (self.stem + '.md')
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -714,6 +759,7 @@ class Converter:
                 'markdown_sha256': sha(path), 'pages': self.data['pages'], 'blocks': self.blocks,
                 'tagged_content_items': len(expected), 'all_tagged_content_accounted_for_once': True,
                 'assets': self.assets, 'tables': self.tables, 'code_layout': self.code_layout, 'normalization': dict(self.normalization),
+                'cleanup': cleanup, 'reviewed_edits': len(self.edits),
                 'review_notes': self.warnings}
 
 

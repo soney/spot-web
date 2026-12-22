@@ -4,7 +4,7 @@
   "publication_id": "creating_guided_code_explanations_with_chat_codes_2018",
   "pdf_sha256": "ac954034a689a340c977339940c6f224ca123870e1e28f5473f917fd55b4be67",
   "markdown": "publications/oney-creating-guided-code-cscw2018.md",
-  "markdown_sha256": "4e200e0c816b7cc43431d9c3da4332cf54ed05932b4caff0cbee5c63f846e2bc",
+  "markdown_sha256": "e9b84f0ccc2579ba217f4c04baee52e4517231d1ef606c62913a96dbe68f8a6c",
   "pages": 20,
   "blocks": [
     {
@@ -1424,12 +1424,12 @@
       "node": "378:0",
       "page": 3,
       "bbox": [
-        30.677000045776367,
-        82.67912292480469,
-        429.028564453125,
-        281.84698486328125
+        30.700000762939453,
+        82.69999694824219,
+        429.0,
+        266.0
       ],
-      "sha256": "0f62562042a10a973ecee8c1abce8636f8cdce87d3860bf947c4163aeec5676f",
+      "sha256": "e2aa6981dad6744415de885354186e1a424a4196830fc89108b57a24ed521ebd",
       "kind": "figure",
       "alt": "Fig. 1. chat.codes is a communication tool for programmers that combines a shared editor (left) with synchronous text chat (right). Users can click on any given message to see the state of the code when that message was sent (A). chat.codes also allows programmers to see when code was edited by displaying edit messages in-line with chat messages (B). These messages can be expanded to reveal a full diff (Figure 5 shows what clicking the ‘(more)’ button displays). Users can also easily “point” to regions of code through a simple highlighting interaction (as Figure 3 illustrates)."
     },
@@ -1532,6 +1532,8 @@
     "script_runs_positioned": 28,
     "line_wrap_hyphens_retained": 3
   },
+  "cleanup": {},
+  "reviewed_edits": 1,
   "review_notes": [],
   "source_tags": "source-tags/oney-creating-guided-code-cscw2018.json.gz",
   "source_tags_sha256": "0bdef3a7215822d9b8ab5b4959617522bab1e8d1b5fc845f59b69201ad3069ed"

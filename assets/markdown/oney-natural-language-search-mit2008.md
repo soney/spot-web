@@ -20,7 +20,7 @@ MASSACHUSETTS INSTITUTE OF TECHNOLOGY
 
 August 2008
 
-2008 Massachusetts Institute of Technology All rights reserved
+© 2008 Massachusetts Institute of Technology All rights reserved
 
 The author hereby grants to M.I.T. permission to reproduce and to distribute publicly paper and electronic copies of this thesis document in whole and in part in any medium now known or hereafter created.
 
@@ -39,6 +39,8 @@ Accepted by . . . . . . . . . . . . . . . . . . . .
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Arthur C. Smith Professor of Electrical Engineering Chairman, Department Committee on Graduate Theses
+
+<a id="page-2"></a>
 
 <a id="page-3"></a>
 
@@ -63,6 +65,8 @@ The choice of these training data makes the task much more complex in two ways. 
 The end result is the creation of a system capable of building classifiers for natural language search of these XML documents. This system is able to overcome the two aforementioned problems, as well as several more subtle challenges. In addition, several limitations of alternative, strictly feature-based, classifiers are also illustrated, and applications of this research to related problems (outside of baseball and sports) are discussed.
 
 Thesis Supervisor: Deb K. Roy Title: Professor, MIT Media Laboratory
+
+<a id="page-4"></a>
 
 <a id="page-5"></a>
 
@@ -252,23 +256,19 @@ MLB games in particular are an ideal data source. First, the games are well docu
 
 The following formalization of the task will introduce notation used throughout this thesis:
 
-Each summary, <sub>,</sub> is a sequence of sentences: S
+Each summary, S, is a sequence of sentences:
 
 ![S equals the ordered sequence s sub 1, s sub 2, through s sub n. The summary S contains n sentences.](https://from.so/assets/markdown/figures/oney-natural-language-search-mit2008/formula-001-p012.png)
 
 **Formula:** S equals the ordered sequence s sub 1, s sub 2, through s sub n. The summary S contains n sentences.
 
-Where the number of sentences, n, is S . In addition, define each set of game events, E :
+Where the number of sentences, n, is \|S\|. In addition, define each set of game events, E:
 
 ![E equals the collection e sub 1, e sub 2, through e sub m. E contains m game events.](https://from.so/assets/markdown/figures/oney-natural-language-search-mit2008/formula-002-p012.png)
 
 **Formula:** E equals the collection e sub 1, e sub 2, through e sub m. E contains m game events.
 
-Where E = m . Every event, e, stores the pitcher, batter, a log of each pitch thrown during that at-bat, and a short textual description of that event, as can be seen in
-
-Appendix A. Our goal is to, for each sentence s<sub>i</sub>(i = 1,2,..., S ) , figure out which subset of
-
-E is discussed. For this purpose, define a function that properly maps a sentence, <sub>,</sub>s ∈ S to the set of events , F ⊂ E, which is discussed in that sentence. This function will be called DISCUSSED.
+Where \|E\| = m. Every event, e, stores the pitcher, batter, a log of each pitch thrown during that at-bat, and a short textual description of that event, as can be seen in Appendix A. Our goal is to, for each sentence s<sub>i</sub>(i = 1,2,...,\|S\|), figure out which subset of E is discussed. For this purpose, define a function that properly maps a sentence, s ∈ S, to the set of events , F ⊂ E, which is discussed in that sentence. This function will be called DISCUSSED.
 
 To illustrate, take the following imaginary baseball game:
 
@@ -492,9 +492,7 @@ I implemented two versions of the feature-based system (both of which are entire
 
 ### 3.1 One-Stage System
 
-Recall from Chapter 1 that there are two data for each game – the sentences (
-
-S = (s ,s ,...,s )<sub>1</sub> <sub>2</sub> <sub>n</sub> ) and the events ( E <sub>1</sub> <sub>2</sub> <sub>m</sub> ) and that our goal is to determine = (e ,e ,...,e ) which sentence discusses which event. The first step is to make a feature vector for every possible pairing between sentences and events (including the null event, ∅ ). Each of these feature vectors will be referred to as Φ<sub>s,e</sub>. This can be put in mathematical terms - ∃φ ∀s ∈ S, e ∈ (E + ∅)<sub>s</sub><sub>,</sub><sub>e</sub> . There are S ( E 1) features vectors for each game<sup>3</sup> (S, E\| \| \* \| \| + pair). Features are split into two types – the “simple” features, and the “generated” features. Simple features are features that are explicitly defined, whereas generated features are generated from a template. Table 4 and Table 5 below show the simple features and generated feature templates respectively.
+Recall from Chapter 1 that there are two data for each game – the sentences (S = (s<sub>1</sub>,s<sub>2</sub>,...,s<sub>n</sub>)) and the events (E = (e<sub>1</sub>,e<sub>2</sub>,...,e<sub>m</sub>)) and that our goal is to determine which sentence discusses which event. The first step is to make a feature vector for every possible pairing between sentences and events (including the null event, ∅ ). Each of these feature vectors will be referred to as Φ<sub>s,e</sub>. This can be put in mathematical terms - ∃φ<sub>s,e</sub> ∀s ∈ S, e ∈ (E + ∅). There are \|S\| \* (\|E\| + 1) features vectors for each game<sup>3</sup> (S, E pair). Features are split into two types – the “simple” features, and the “generated” features. Simple features are features that are explicitly defined, whereas generated features are generated from a template. Table 4 and Table 5 below show the simple features and generated feature templates respectively.
 
 <a id="page-21"></a>
 
@@ -626,13 +624,9 @@ The generated feature templates shown in table 5 come in two varieties each – 
   </tbody>
 </table>
 
-Table 6 - Features Generated by the Words Before and After Name Feature Template with the
+Table 6 - Features Generated by the Words Before and After Name Feature Template with the sentence "Billy hit the ball"
 
-sentence "Billy hit the ball"
-
-The generated features, when combined with a plethora of training data, allow us to generate a very descriptive feature vector for every sentence-event pair. The next step is to train the system to learn how strongly each feature tends to correlate with e ∈
-
-DISCUSSED(s).
+The generated features, when combined with a plethora of training data, allow us to generate a very descriptive feature vector for every sentence-event pair. The next step is to train the system to learn how strongly each feature tends to correlate with e ∈ DISCUSSED(s).
 
 For training, I use the Weka Data Mining Software \[7\] from the University of Waikato. In particular, I used the C4.5 algorithm \[8\] (named J48 in Weka) to build a decision tree. The system is then trained with examples of (s, e) pairs, by specifying whether or not e ∈ DISCUSSED(s) with a 1 if it is, and 0 otherwise. The tree is generated by taking a subset of the trained pairs and repeatedly training on this subset, while testing on the rest of the trained examples. The result is a tree-based classifier capable of taking a feature vector, Φ<sub>s,e</sub>, and intelligently guessing if e ∈ DISCUSSED(s). One sample tree is shown in Figure 7 below.
 
@@ -678,7 +672,7 @@ English. The goal of this project can be thought of as translating from a natura
 
 <a id="page-26"></a>
 
-When looking at the problem from this perspective, other similarities to MT appeared. Take the following MT problem: you are translating a French sentence to English, and are trying to find the probability that French word w<sub>f</sub> translates to English word w<sub>e</sub>, which is written as <sub>e</sub> . If you already have a model of translation the P(w \| w f ) opposite way (from English to French) and a decent model of English word usage frequencies, which is sometimes the case, it would be helpful to use Bayes’ Rule and model the probability as:
+When looking at the problem from this perspective, other similarities to MT appeared. Take the following MT problem: you are translating a French sentence to English, and are trying to find the probability that French word w<sub>f</sub> translates to English word w<sub>e</sub>, which is written as P(w<sub>e</sub> \| w<sub>f</sub>). If you already have a model of translation the opposite way (from English to French) and a decent model of English word usage frequencies, which is sometimes the case, it would be helpful to use Bayes’ Rule and model the probability as:
 
 ![P of w-e given w-f equals P of w-e times P of w-f given w-e divided by P of w-f. The printed expression then equates this to P of w-e times P of w-f given w-e; with w-f fixed, that final relationship is proportionality because the denominator is constant.](https://from.so/assets/markdown/figures/oney-natural-language-search-mit2008/formula-003-p026.png)
 
@@ -686,7 +680,7 @@ When looking at the problem from this perspective, other similarities to MT appe
 
 Equation 1 – MT Word Probabilities
 
-Similarly, when looking at the problem of finding the events that correlate with a particular sentence, we can relate the problem in terms of MT. The summary, S, is analogous to the French sentence we are trying to translate. Each sentence, s, is analogous to a particular French word, w<sub>f</sub>. Each event, e, is analogous to an English word, w<sub>e</sub>. It follows that if we want to find the probability P(e ∈ DISCUSSED s ), which can ( ) be written as P(e \| s), we could instead find:
+Similarly, when looking at the problem of finding the events that correlate with a particular sentence, we can relate the problem in terms of MT. The summary, S, is analogous to the French sentence we are trying to translate. Each sentence, s, is analogous to a particular French word, w<sub>f</sub>. Each event, e, is analogous to an English word, w<sub>e</sub>. It follows that if we want to find the probability P(e ∈ DISCUSSED(s)), which can be written as P(e \| s), we could instead find:
 
 ![Sentence–event score is proportional to P of e times P of s given e.](https://from.so/assets/markdown/figures/oney-natural-language-search-mit2008/formula-004-p026.png)
 
@@ -730,9 +724,7 @@ That is, the total amount of events which are in DISCUSSED for any sentence over
 
 In order to be able to split events into types, we must first find features of events which distinguish it from other events. However, we don’t want too many event types – as the number of types of events increases, we approach a system which would predict that P(e) = 0 for nearly any e it hasn’t yet encountered, or which has not been discussed yet. We also don’t want too few types of events, or it will reduce the effectiveness of this method. For instance, if we placed each event into a single type, we would end up with P(e) = (count(e where ∃s s.t. e ∈ DISUSSED(s))) / (count(e)) for every e, giving a uniform distribution of probabilities. This is not what we want – a home run, for instance, is much more likely to be discussed than a regular hit.
 
-Thus, part of the challenge of devising good features by which to split events is finding the right number of features to distinguish events. In my system, having limited my feature-types to binary features, if \|f\| is the number of features, the number of event
-
-types is 2^(\|f\|). 6 I chose to have five features to describe each event. They are described in
+Thus, part of the challenge of devising good features by which to split events is finding the right number of features to distinguish events. In my system, having limited my feature-types to binary features, if \|f\| is the number of features, the number of event types is 2^(\|f\|). 6 I chose to have five features to describe each event. They are described in
 
 Table 7 below.
 
@@ -821,15 +813,11 @@ This is often the case in matching summaries and events. Thus, we need a general
 
 With the Porter stemmer, we can find the stem of every word in the sentences and event descriptions. We can see from Table 8 that some common stems seem to be significant, like “doubl” or “right” (as in “right field”). However, other shared stems are insignificant. For example, “a” and “to” are also shared stems, but don’t contribute much. How can we automatically measure the significance of stems that are shared by event descriptions and sentences?
 
-First, we have to look at the common words in the set of training examples. For
-
-each common stem, c\_s, we assign a “co-occurrence probability” of
-
-(count(c\_s in e and c\_s in s and e ∈ DISCUSSED(s))) / (count(c\_s in e where ∃s s.t. e ∈ DISCUSSED(s))). Now, given any potential (s, e) pair, the sum of
+First, we have to look at the common words in the set of training examples. For each common stem, c\_s, we assign a “co-occurrence probability” of
 
 <a id="page-33"></a>
 
-the co-occurrence probability of every stem is added for every common stem.<sup>8</sup> In addition, for every stem in e, but not in s, the co-occurrence is subtracted from the score. Because we are searching for P(s\|e), the co-occurrence score is found for every potential s. This means that the lowest score is usually negative. If we call l the lowest score, then (l+1) is added to each score to ensure that all resulting scores are positive.
+(count(c\_s in e and c\_s in s and e ∈ DISCUSSED(s))) / (count(c\_s in e where ∃s s.t. e ∈ DISCUSSED(s))). Now, given any potential (s, e) pair, the sum of the co-occurrence probability of every stem is added for every common stem.<sup>8</sup> In addition, for every stem in e, but not in s, the co-occurrence is subtracted from the score. Because we are searching for P(s\|e), the co-occurrence score is found for every potential s. This means that the lowest score is usually negative. If we call l the lowest score, then (l+1) is added to each score to ensure that all resulting scores are positive.
 
 > <sup>8</sup> The probabilities are added, to form a score, rather than multiplied for various reasons. First of all, there is almost guaranteed to be a 0 co-occurrence probability for every potential pair, which would always render the result as zero. Secondly, this component is meant to output a score, rather than a real probability, at first. The scores will later be mapped into probabilities.
 
@@ -863,7 +851,7 @@ Figure 12 - Inning Inference
 
 <a id="page-35"></a>
 
-Thus, in order to deduce which inning a particular sentence is discussing, it is not enough to simply search for phrases like “the first”, etc. It is also necessary to look back at previous sentences. Put another way, in addition to searching for these phrases in sentence s<sub>i</sub> S, we also have to search through s<sub>i−1</sub>, s<sub>i−2</sub>, etc. until we find a clue as to ∈ which inning is being discussed (if any).
+Thus, in order to deduce which inning a particular sentence is discussing, it is not enough to simply search for phrases like “the first”, etc. It is also necessary to look back at previous sentences. Put another way, in addition to searching for these phrases in sentence s<sub>i</sub> ∈ S, we also have to search through s<sub>i−1</sub>, s<sub>i−2</sub>, etc. until we find a clue as to which inning is being discussed (if any).
 
 #### 4.2.5 Final Scoring
 
@@ -1289,13 +1277,13 @@ XML documents and into other kinds of structured documents and elements, similar
 
 <a id="page-47"></a>
 
-\[12\] C. Fellbaum et. al. WordNet: An Electronic Lexical Database. MIT Press,
-
-Cambridge MA. 1998
+- \[12\] C. Fellbaum et. al. WordNet: An Electronic Lexical Database. MIT Press, Cambridge MA. 1998
 
 ## Appendix A – Sample Training Data
 
 Below is a sample training game, with most elements cut out to save space.
+
+<a id="page-48"></a>
 
 ```
 <test_data>
@@ -1370,11 +1358,6 @@ outs="3" pitcher="116615" strikes="3">
                                                       <pitch des="Ball"/>
                                                       <pitch des="Called Strike"/>
                                                       <pitch des="Called Strike"/>
-```
-
-<a id="page-48"></a>
-
-```
                                                </pitches>
                                        </at_bat>
                                </top>
@@ -1429,33 +1412,12 @@ strikes="1">
                                                </pitches>
                                                <hit des="Ground Out" type="O"/>
                                        </at_bat>
-```
-
-```
 </bottom>
-```
-
-```
 </inning>
-```
-
-```
 <inning num="9" /> <!-- (CUT) -->
-```
-
-```
 </innings>
-```
-
-```
 </game>
-```
-
-```
 <sentences summary_name="MLB_BOS"><!—Most Sentences cut to save space-->
-```
-
-```
                 <sentence contents="For weeks, perhaps months, Red Sox manager Terry Francona had been telling anyone
 who would listen that the historic magic of last year won't win a single game for the 2005 Red Sox." state="complete"/>
                 <sentence contents="He now has a perfect case in point, as the defending World Series champions opened
@@ -1465,46 +1427,18 @@ state="complete"/>
 Red Sox became the first team in baseball history to overcome a 3-0 deficit in a postseason series." state="complete"/>
                 <sentence contents="Both of the rivals have added new faces that will give this year an identity of its
 own." state="complete"/>
-```
-
-```
 <sentence contents="By no means are we deflated." state="complete"/>
-```
-
-```
                 <sentence contents="&quot; The Sox temporarily derailed the momentum of Johnson's Big Apple unveiling by
 rallying for a run in the second." state="complete">
-```
-
-```
 <match xpath="/test_data/game/innings/inning[@num='2']/top/*[4]"/>
-```
-
-```
 </sentence>
-```
-
-```
                 <sentence contents="It was no surprise that it was David Ortiz -- the certified Yankee destroyer -- who
 got things rolling with a leadoff double to right." state="complete">
                        <match xpath="/test_data/game/innings/inning[@num='2']/top/*[1]"/>
                 </sentence>
                 <sentence contents="It looked as if the Sox were about to take a 2-0 lead when the next batter, Kevin
 Millar, ripped a deep drive to left." state="complete">
-```
-
-```
 <match xpath="/test_data/game/innings/inning[@num='2']/top/*[2]"/>
-```
-
-```
 </sentence>
-```
-
-```
 </test_data>
 ```
-
-<a id="page-2"></a>
-
-<a id="page-4"></a>

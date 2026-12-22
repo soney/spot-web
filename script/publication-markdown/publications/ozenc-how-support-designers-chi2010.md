@@ -188,11 +188,9 @@ The materials included:
 
 - 4. Moodboard: A moodboard, which provides communication and inspiration for design projects by using sensorial and visual materials \[20\], was provided to capture the desired brand experience for client/service provider.
 
-- 5. Gesture Example: A video of hand gestures that describe the motion desired on the static wireframe. This comes from the observation that in the first workshop, designers
-
 <a id="page-6"></a>
 
-conceived and communicated how things should move by moving their hands.
+- 5. Gesture Example: A video of hand gestures that describe the motion desired on the static wireframe. This comes from the observation that in the first workshop, designers conceived and communicated how things should move by moving their hands.
 
 - 6. Material Example: A photo of a material connected to the wireframe. This example was motivated by the observation from the first workshop that materials could motivate design concepts.
 
@@ -234,11 +232,9 @@ For the communication, we identified three main insights:
 
 - 1. Participants found static, annotated screens to be inadequate in support of communication and transfer of the design concept.
 
-- 2. Designers and developers had quite differing views of what context means. Designers focused on the user’s
-
 <a id="page-7"></a>
 
-context of use while developers seemed more interested in the context of the screen and the relationship between the different interactive elements.
+- 2. Designers and developers had quite differing views of what context means. Designers focused on the user’s context of use while developers seemed more interested in the context of the screen and the relationship between the different interactive elements.
 
 - 3. Movies that capture the underlying user scenarios and that also document the dynamic changes in the interface were seen as the most effective technique for communicating a refined design.
 
@@ -324,13 +320,9 @@ We thank the designers and developers who participated in the workshops. This re
 
 - 4. Bødker, S., and Iversen, O. Staging a professional participatory design practice. In Proc. of NordiCHI, ACM Press (2002), 11-18.
 
-- 5. Bonnardel, N. Towards Understanding and Supporting Creativity in Design: Analogies in Constrained Cogni-
-
 <a id="page-10"></a>
 
-tive Environment. Knowledge-Based Systems, 13, 7-8
-
-(2000), 505-513.
+- 5. Bonnardel, N. Towards Understanding and Supporting Creativity in Design: Analogies in Constrained Cognitive Environment. Knowledge-Based Systems, 13, 7-8 (2000), 505-513.
 
 - 6. Buchenau, M. and Suri, J. Experience prototyping. In Proc. DIS, ACM Press (2000), 424-433.
 
@@ -340,21 +332,19 @@ tive Environment. Knowledge-Based Systems, 13, 7-8
 
 - 9. Djajadiningrat, T. et al. But How, Donald, Tell Us How?: On the Creation of Meaning in Interaction Design through Feedforward and Inherent Feedback. In Proc. DIS, ACM Press (2000), 285-291.
 
-- 10.Enactive Network.
+- 10. Enactive Network. http://www.enactivenetwork.org/index.php?8/objectives
 
-http://www.enactivenetwork.org/index.php?8/objectives
+- 11. Floyd, C. et al. Out of Scandinavia: Alternative Approaches to Software Design and System Development. Human Computer Interaction. 4, 4 (1989), 253-349.
 
-- 11.Floyd, C. et al. Out of Scandinavia: Alternative Approaches to Software Design and System Development. Human Computer Interaction. 4, 4 (1989), 253-349.
+- 12. Frens, J. W., et al. Form, Interaction and Function, An Exploratorium for Interactive Products. In Proc. of Asian Design Conference (2003)..
 
-- 12.Frens, J. W., et al. Form, Interaction and Function, An Exploratorium for Interactive Products. In Proc. of Asian Design Conference (2003)..
+- 13. Herring, S. et al. Getting Inspired!: Understanding How and Why Examples are Used in Creative Design Practice. In Proc. of CHI. ACM Press (2009), 87-96.
 
-- 13.Herring, S. et al. Getting Inspired!: Understanding How and Why Examples are Used in Creative Design Practice. In Proc. of CHI. ACM Press (2009), 87-96.
+- 14. Hummels C. Gestural Design Tools: Prototypes, Experiments and Scenarios. PhD dissertation, Delft University of Technology, Delft, The Netherlands, 2000.
 
-- 14.Hummels C. Gestural Design Tools: Prototypes, Experiments and Scenarios. PhD dissertation, Delft University of Technology, Delft, The Netherlands, 2000.
+- 15. Hummels, C. et al. Move to Get Moved: a Search for Methods, Tools and Knowledge to Design for Expressive and Rich Movement-based Interaction. Personal Ubiquitous Computing, 11, 8 (2007), 677-690.
 
-- 15.Hummels, C. et al. Move to Get Moved: a Search for Methods, Tools and Knowledge to Design for Expressive and Rich Movement-based Interaction. Personal Ubiquitous Computing, 11, 8 (2007), 677-690.
-
-- 16.Klemmer, S. et al. Where Do Web Sites Come from? Capturing and Interacting with Design History. In Proc. of CHI, ACM Press (2002), 1-8.
+- 16. Klemmer, S. et al. Where Do Web Sites Come from? Capturing and Interacting with Design History. In Proc. of CHI, ACM Press (2002), 1-8.
 
 - 17. Landay, J. and Myers, B. Sketching Interfaces: Toward More Human Interface Design, IEEE Computer. 34, 3 (2001), 56-64.
 
@@ -364,7 +354,7 @@ http://www.enactivenetwork.org/index.php?8/objectives
 
 - 20. McDonagh, D. and Denton, H. Exploring the Degree to Which Individual Students Share a Common Perception of Specific Mood Boards: Observations Relating to Teaching, Learning and Team-based Design. Design Studies, 26, 1 (2005), 35-53.
 
-- 21.Myers, B. et al. How Designers Design and Program Interactive Behaviors. In Symposium on VLHCC, IEEE Press (2008), 177-184.
+- 21. Myers, B. et al. How Designers Design and Program Interactive Behaviors. In Symposium on VLHCC, IEEE Press (2008), 177-184.
 
 - 22. Newman, M. and Landay, J. Sitemaps, Storyboards, and Specifications: A Sketch of Web Site Design Practice. In Proc. of DIS, ACM Press (2000), 263-274.
 
@@ -374,7 +364,7 @@ http://www.enactivenetwork.org/index.php?8/objectives
 
 - 25. Norman D. Affordance, Conventions, and Design. Interactions, 6, 3 (1999), 38-43.
 
-- 26.Oulasvirta, A., et al. Understanding Contexts by Being There: Case Studies in Bodystorming. Personal Ubiquitous Computing. 7, 2 (2003), 125-134.
+- 26. Oulasvirta, A., et al. Understanding Contexts by Being There: Case Studies in Bodystorming. Personal Ubiquitous Computing. 7, 2 (2003), 125-134.
 
 - 27. Richard C. et al. K-Sketch: A “Kinetic” Sketch Pad for Novice Animators. In Proc. of CHI, ACM Press (2008), 413-422.
 
@@ -384,18 +374,18 @@ http://www.enactivenetwork.org/index.php?8/objectives
 
 - 30. Schön, D. and Bennett, J. Reflective Conversation with Materials. In Bringing Design to Software. ACM Press. New York, NY, USA. 1996. 171-189.
 
-- 31.Shedroff, N. Information Interaction Design: A Unified Field Theory of Design, Information Design, Ed. Jacob-son, R. MIT Press, MA, USA. 1999. 267-293.
+- 31. Shedroff, N. Information Interaction Design: A Unified Field Theory of Design, Information Design, Ed. Jacob-son, R. MIT Press, MA, USA. 1999. 267-293.
 
-- 32.Sketchflow, Microsoft Expression Blend. Available at http://www.microsoft.com/expression/products/Sketchfl ow\_Overview.aspx
+- 32. Sketchflow, Microsoft Expression Blend. Available at http://www.microsoft.com/expression/products/Sketchfl ow\_Overview.aspx
 
-- 33.Star, S. Categories and Cognition: Material and Conceptual Aspects of Large Scale Category Systems, Interdisciplinary Collaboration: An Emerging Cognitive Science. Ed. Derry, S. et al. Lawrence Erlbaum Associates, Mahwah, NJ, USA. 2005. 167-186.
+- 33. Star, S. Categories and Cognition: Material and Conceptual Aspects of Large Scale Category Systems, Interdisciplinary Collaboration: An Emerging Cognitive Science. Ed. Derry, S. et al. Lawrence Erlbaum Associates, Mahwah, NJ, USA. 2005. 167-186.
 
-- 34.Stolterman, S. The Nature of Design Practice and Implications for Interaction Design Research. International Journal of Design, 2, 1 (2008), 55-65
+- 34. Stolterman, S. The Nature of Design Practice and Implications for Interaction Design Research. International Journal of Design, 2, 1 (2008), 55-65
 
-- 35.Terry, M. and Mynatt, E. Recognizing Creative Needs in User Interface Design. In Proc. of C&amp;C, ACM Press (2002), 38-44.
+- 35. Terry, M. and Mynatt, E. Recognizing Creative Needs in User Interface Design. In Proc. of C&amp;C, ACM Press (2002), 38-44.
 
 - 36. Terry, M. et al. Variation in Element and Action: Supporting Simultaneous Development of Alternative Solutions. In Proc. of CHI,. ACM Press (2004), 711-718.
 
-- 37.Tholander, J. et all. Where All the Interaction Is: Sketching in Interaction Design as an Embodied Practice. In Proc. of DIS, ACM Press (2008), 445-454.
+- 37. Tholander, J. et all. Where All the Interaction Is: Sketching in Interaction Design as an Embodied Practice. In Proc. of DIS, ACM Press (2008), 445-454.
 
-- 38.Wensveen, S. et al. Interaction Frogger: A Design Framework to Couple Action and Function through Feedback and Feedforward. In Proc. of DIS, ACM Press (2004), 177-184
+- 38. Wensveen, S. et al. Interaction Frogger: A Design Framework to Couple Action and Function through Feedback and Feedforward. In Proc. of DIS, ACM Press (2004), 177-184

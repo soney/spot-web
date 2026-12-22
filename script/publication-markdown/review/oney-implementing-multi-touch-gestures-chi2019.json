@@ -4,7 +4,7 @@
   "publication_id": "implementing_multi_touch_gestures_with_touch_groups_and_cross_events_2019",
   "pdf_sha256": "6b9444548830a34e98df1b764480f1ecf01dd4e0f166bbb49d3645ead6e185a4",
   "markdown": "publications/oney-implementing-multi-touch-gestures-chi2019.md",
-  "markdown_sha256": "0ef555dedb53511cf8ad05444397af878d5bbd7471862b9656fb0c9639aa6678",
+  "markdown_sha256": "34a885557505ec4d2d4426c83368944b682a90c9ee72455604654ea76ea80fd3",
   "pages": 12,
   "blocks": [
     {
@@ -428,11 +428,11 @@
     },
     {
       "node": "375:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         4
       ],
-      "characters": 31
+      "characters": 39
     },
     {
       "node": "376:0",
@@ -452,11 +452,11 @@
     },
     {
       "node": "378:0",
-      "role": "P",
+      "role": "Code",
       "pages": [
         4
       ],
-      "characters": 163
+      "characters": 170
     },
     {
       "node": "379:0",
@@ -1530,15 +1530,55 @@
       "node": "604:0"
     }
   ],
-  "code_layout": [],
+  "code_layout": [
+    {
+      "node": "375:0",
+      "pages": [
+        4
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 1,
+      "character_pitch": 4.8018,
+      "relative_median_deviation": 0.0001,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    },
+    {
+      "node": "378:0",
+      "pages": [
+        4
+      ],
+      "method": "printed_geometry_whitespace",
+      "changed": false,
+      "source_line_count": 4,
+      "character_pitch": 4.8009,
+      "relative_median_deviation": 0.0001,
+      "pitch_consistency": 1.0,
+      "inserted_gap_spaces": 0,
+      "inserted_leading_spaces": 0,
+      "large_gap_columns": [],
+      "glyph_sequence_preserved": true,
+      "scope": "Whitespace only; printed line numbers retained; no syntax rewriting."
+    }
+  ],
   "normalization": {
     "frontmatter_notices_grouped": 2,
-    "line_wrap_hyphens_removed": 316,
-    "line_wrap_hyphens_retained": 44,
+    "line_wrap_hyphens_removed": 313,
+    "line_wrap_hyphens_retained": 43,
     "paragraph_fragments_joined": 6,
-    "reviewed_wrap_repairs": 5,
+    "reviewed_wrap_repairs": 4,
     "script_runs_positioned": 1
   },
+  "cleanup": {
+    "page_break_paragraphs_joined": 1,
+    "reference_fragments_joined": 1
+  },
+  "reviewed_edits": 2,
   "review_notes": [],
   "source_tags": "source-tags/oney-implementing-multi-touch-gestures-chi2019.json.gz",
   "source_tags_sha256": "ba81afcb37b16404a25b0ebd60e4879b131f9eb80b6357da8809bc8b7a9f5dc4"

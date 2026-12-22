@@ -24,8 +24,6 @@ Figure 1: Multi-Click is a technique for simultaneously performing the same acti
 
 Repetitive actions are a common and frustrating part of using the web. Prior work has proposed automating repetitive actions with natural language descriptions, demonstrations, and pseudocode. However, these approaches introduce abstractions that can be difficult to write, evaluate, and fit within web workflows. We describe a new approach, Multi-Click, for simultaneously performing the same action (e.g., clicking or typing) across multiple pages while maintaining the immediacy and understandability of direct manipulation. Users can intuitively select groups of analogous elements within or across windows/tabs (e.g., equivalent elements in different instantiations of a template) and interact with these elements as if each simultaneously had keyboard or cursor focus (e.g., one click propagates to multiple targets). Multi-Click introduces algorithms for identifying analogous elements from structural and visual attributes; techniques for intuitively selecting and visualizing targets; and uses interactive data grids to manage variation in text entry and retrieval tasks.
 
-
-
 ## ACM Reference Format:
 
 Jiacheng Zhang, Jiawen Li, Maryam Arab, and Steve Oney. 2025. Multi- Click: Cross-Tab Web Automation via Action Generalization. In The 38th Annual ACM Symposium on User Interface Software and Technology (UIST ’25), September 28–October 01, 2025, Busan, Republic of Korea. ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/3746059.3747780
@@ -42,15 +40,15 @@ UIST ’25, Busan, Republic of Korea
 
 ## 1 Introduction
 
-Web users often need to perform repetitive actions—tasks that are very similar and must be executed multiple times to achieve a [larger goal \[38\]. For example, tasks such as extracting data across](<#page-9>) multiple product pages, entering similar information into numerous inputs, or updating the same setting across multiple records in administrative interfaces all might require performing the same series of clicks and key presses repeatedly, with minimal variation.
+Web users often need to perform repetitive actions—tasks that are very similar and must be executed multiple times to achieve a larger goal \[[38](<#page-9>)\]. For example, tasks such as extracting data across multiple product pages, entering similar information into numerous inputs, or updating the same setting across multiple records in administrative interfaces all might require performing the same series of clicks and key presses repeatedly, with minimal variation.
 
 <a id="page-2"></a>
 
-Prior work has proposed using web automation—software that performs actions on behalf of users—to automate repetitive tasks. [Academic \[13,](<#page-9>) [15,](<#page-9>) [19,](<#page-9>) [32,](<#page-9>) [39,](<#page-9>) [66\] and commercial systems \[](<#page-10>)[5](<#page-9>), [9,](<#page-9>) [46,](<#page-9>) [51,](<#page-10>) [52,](<#page-10>) [58\] have](<#page-10>) explored various strategies to improve web automation capabilities. However, interacting with these tools often presents its own challenges. Writing automation scripts manu[ally can be difficult \[31\] and scripts specified by demonstration or](<#page-9>) [natural language can be difficult to predict and control \[36\]. Web](<#page-9>) automation tools also often suffer from high error rates and may not integrate smoothly into standard web user workflows, making mixed-initiative control difficult.
+Prior work has proposed using web automation—software that performs actions on behalf of users—to automate repetitive tasks. Academic \[[13](<#page-9>), [15](<#page-9>), [19](<#page-9>), [32](<#page-9>), [39](<#page-9>), [66](<#page-10>)\] and commercial systems \[[5](<#page-9>), [9](<#page-9>), [46](<#page-9>), [51](<#page-10>), [52](<#page-10>), [58](<#page-10>)\] have explored various strategies to improve web automation capabilities. However, interacting with these tools often presents its own challenges. Writing automation scripts manually can be difficult \[[31](<#page-9>)\] and scripts specified by demonstration or natural language can be difficult to predict and control \[[36](<#page-9>)\]. Web automation tools also often suffer from high error rates and may not integrate smoothly into standard web user workflows, making mixed-initiative control difficult.
 
 Recognizing these limitations, we propose action generalization as an alternative approach to automation, enabling users to apply a single operation simultaneously to multiple elements in batch. We present Multi-Click, an instantiation of action generalization that lets users select multiple targets for input events (e.g., mouse clicks or keyboard input) within or across web browser tabs and windows. Multi-target operations are typically implemented at the application level; for example, many list interfaces feature “select all” and “delete selected” widgets. However, these application-level implementations are limited to actions that are explicitly provided by the application developers. In contrast, action generalization is an input-level technique that can be applied to any application.
 
-The technique of selecting multiple elements and simultaneously applying input actions has been previously explored in data visu[alization \[27\], text editing \[](<#page-9>)[48](<#page-9>), [50\], and code editing \[](<#page-9>)[1](<#page-9>)\]. However, Multi-Click is the first system to extend this concept to general web browsing. It enables users to intuitively select multiple analogous elements within or across browser tabs and interact with them simultaneously through direct manipulation. Multi-Click also lets users manage variations in data entry and extraction tasks with interactive data tables. Users can write spreadsheet formulae whose outputs are fed to &lt;input/&gt; elements in batches. Conversely, they can import web content from multiple elements into a single table. [Figure 1 illustrates three user interactions with Multi-Click.](<#page-1>)
+The technique of selecting multiple elements and simultaneously applying input actions has been previously explored in data visualization \[[27](<#page-9>)\], text editing \[[48](<#page-9>), [50](<#page-10>)\], and code editing \[[1](<#page-9>)\]. However, Multi-Click is the first system to extend this concept to general web browsing. It enables users to intuitively select multiple analogous elements within or across browser tabs and interact with them simultaneously through direct manipulation. Multi-Click also lets users manage variations in data entry and extraction tasks with interactive data tables. Users can write spreadsheet formulae whose outputs are fed to &lt;input/&gt; elements in batches. Conversely, they can import web content from multiple elements into a single table. [Figure 1 illustrates three user interactions with Multi-Click.](<#page-1>)
 
 Multi-Click targets scenarios involving multiple instantiations of the same template within or across browser tabs. For instance, a web forum might contain a list of posts, each featuring a clickable title, a gray publication date, and the author’s name beneath—each adapted from a single ‘post’ template. This approach is less general than traditional web automation tools that handle complex and heterogeneous workflows. However, because targets and actions are clearly represented, users can easily predict the effects of their actions and visually verify the results immediately. As we found in user evaluations, action generalization can be a quicker and more intuitive direct interaction model for many realistic tasks.
 
@@ -60,17 +58,17 @@ Our work on Multi-Click builds on prior work in web automation, multi-selection 
 
 ### 2.1 Web Automation
 
-Many web automation tools have been developed to perform ac[tions on behalf of users \[5,](<#page-9>) [9,](<#page-9>) [10,](<#page-9>) [12–](<#page-9>)[15](<#page-9>), [32,](<#page-9>) [39,](<#page-9>) [39,](<#page-9>) [46,](<#page-9>) [51,](<#page-10>) [52,](<#page-10>) [58,](<#page-10>) [66\].](<#page-10>) Similar systems have been created for automating mobile applica[tions \[40,](<#page-9>) [59\]. Some automation tools give users the ability to write](<#page-10>) [scripts that specify which actions to take \[2,](<#page-9>) [3,](<#page-9>) [6,](<#page-9>) [7\] but prior work](<#page-9>) has found that even experienced developers have trouble accurately [writing automation scripts \[31\].](<#page-9>)
+Many web automation tools have been developed to perform actions on behalf of users \[[5](<#page-9>), [9](<#page-9>), [10](<#page-9>), [12](<#page-9>)–[15](<#page-9>), [32](<#page-9>), [39](<#page-9>), [39](<#page-9>), [46](<#page-9>), [51](<#page-10>), [52](<#page-10>), [58](<#page-10>), [66](<#page-10>)\]. Similar systems have been created for automating mobile applications \[[40](<#page-9>), [59](<#page-10>)\]. Some automation tools give users the ability to write scripts that specify which actions to take \[[2](<#page-9>), [3](<#page-9>), [6](<#page-9>), [7](<#page-9>)\] but prior work has found that even experienced developers have trouble accurately writing automation scripts \[[31](<#page-9>)\].
 
 #### 2.1.1 Programming by Demonstration (PbD).
 
-To make it easier for end users to write automation code, several systems have proposed Programming by Demonstration (PbD), where users specify their intent by performing actions directly on the page, and the system infers a generalized script from these demonstrations \[23, 54\]. Systems such as CoScripter \[39\], Vegemite \[42\], Rousillon \[13\], and MIWA \[14\] exemplify efforts to allow end users to benefit from automation without programming knowledge.
+To make it easier for end users to write automation code, several systems have proposed Programming by Demonstration (PbD), where users specify their intent by performing actions directly on the page, and the system infers a generalized script from these demonstrations \[[23](<#page-9>), [54](<#page-10>)\]. Systems such as CoScripter \[[39](<#page-9>)\], Vegemite \[[42](<#page-9>)\], Rousillon \[[13](<#page-9>)\], and MIWA \[[14](<#page-9>)\] exemplify efforts to allow end users to benefit from automation without programming knowledge.
 
 Like PbD, action generalization (used by Multi-Click) tries to reduce repetitive actions by inferring generalizations based on users’ input. However, there are several key differences—action generalization works before any demonstration has occurred, whereas PbD requires at least one demonstrations before generalization. Moving the generalization step to be before the action takes place is key to giving users more control and immediacy. This, in turn, means that users do not need to understand or trust potentially opaque inferred scripts.
 
 #### 2.1.2 Automation from Natural Language.
 
-Several systems have proposed using scripting constructs that are similar to natural language \[39\], such as “click the ‘submit’ button.” More recently, Large Language Models (LLMs) have made it possible to automate tasks from natural language descriptions \[5, 15, 51, 52, 58, 66\]. OpenAI’s Operator \[5\] (which we use in our evaluation), for example, lets users chat with an AI agent who can perform tasks on their behalf. Users can ‘interrupt’ the agent and perform tasks manually, in a browser embedded on the Operator UI.
+Several systems have proposed using scripting constructs that are similar to natural language \[[39](<#page-9>)\], such as “click the ‘submit’ button.” More recently, Large Language Models (LLMs) have made it possible to automate tasks from natural language descriptions \[[5](<#page-9>), [15](<#page-9>), [51](<#page-10>), [52](<#page-10>), [58](<#page-10>), [66](<#page-10>)\]. OpenAI’s Operator \[[5](<#page-9>)\] (which we use in our evaluation), for example, lets users chat with an AI agent who can perform tasks on their behalf. Users can ‘interrupt’ the agent and perform tasks manually, in a browser embedded on the Operator UI.
 
 Most of these modern agents are capable of performing a wider range of tasks than Multi-Click but this increased generality also comes with costs. Specifically, they often suffer from limited predictability, low transparency, delayed feedback, and high error rates. Users may struggle to anticipate what the agent will do, understand why it made a particular decision, or correct errors efficiently. Additionally, because LLM agents typically operate in a sequential, turn-based interaction model, they can be slower to use for straightforward, repetitive tasks where direct manipulation would suffice. In contrast, action generalization (and Multi-Click) offer a more immediate, controllable, and predictable interaction model where users can directly select and act on multiple elements with high confidence.
 
@@ -80,19 +78,19 @@ An important unanswered question in web automation (including PbD and NL systems
 
 ### 2.2 Multiple Selection and Simultaneous Editing
 
-Multiple selection refers to the ability to select multiple overlapping or distinct objects and simultaneously apply identical operations or [property changes to all selected items \[50\]. This technique has been](<#page-9>) widely adopted in file management systems, graphical interfaces, [and text editors \[11,](<#page-9>) [24,](<#page-9>) [25,](<#page-9>) [65\], allowing users to efficiently group](<#page-10>) records or objects for unified manipulation. However, these features are typically implemented at the application level, which limits their generality. Action generalization (and Multi-Click) is an input-level technique that can be applied to any application.
+Multiple selection refers to the ability to select multiple overlapping or distinct objects and simultaneously apply identical operations or property changes to all selected items \[[50](<#page-10>)\]. This technique has been widely adopted in file management systems, graphical interfaces, and text editors \[[11](<#page-9>), [24](<#page-9>), [25](<#page-9>), [65](<#page-10>)\], allowing users to efficiently group records or objects for unified manipulation. However, these features are typically implemented at the application level, which limits their generality. Action generalization (and Multi-Click) is an input-level technique that can be applied to any application.
 
 <a id="page-3"></a>
 
-Input-level generalization has been explored via simultaneous editing, which enables users to apply identical modifications simul[taneously in selected text regions \[47,](<#page-9>) [48\]. These regions can be se](<#page-9>) lected manually, by example-based inference, by pattern matching, [or through structure recognition via domain-specific parsers \[49\].](<#page-9>) Any edit made in one region is automatically replicated in all other selected regions. The ideas from early work on simultaneous text [editing \[35,](<#page-9>) [48,](<#page-9>) [49\] have](<#page-9>) been incorporated into the most popu[lar modern code editors (e.g., Multi-cursor editing in VSCode \[1\]](<#page-9>) and multiline [editing in Sublime \[4\]). These systems give](<#page-9>) users immediate visual feedback and direct editing, like Multi-Click.
+Input-level generalization has been explored via simultaneous editing, which enables users to apply identical modifications simultaneously in selected text regions \[[47](<#page-9>), [48](<#page-9>)\]. These regions can be se lected manually, by example-based inference, by pattern matching, or through structure recognition via domain-specific parsers \[[49](<#page-9>)\]. Any edit made in one region is automatically replicated in all other selected regions. The ideas from early work on simultaneous text editing \[[35](<#page-9>), [48](<#page-9>), [49](<#page-9>)\] have been incorporated into the most popular modern code editors (e.g., Multi-cursor editing in VSCode \[[1](<#page-9>)\] and multiline editing in Sublime \[[4](<#page-9>)\]). These systems give users immediate visual feedback and direct editing, like Multi-Click.
 
-This idea has also been extended beyond text editing to code [refactoring \[60\], graphical editing \[](<#page-10>)[57](<#page-10>)[\], slide presentations \[20\], and](<#page-9>) [list selection \[53\].](<#page-10>)
+This idea has also been extended beyond text editing to code refactoring \[[60](<#page-10>)\], graphical editing \[[57](<#page-10>)\], slide presentations \[[20](<#page-9>)\], and list selection \[[53](<#page-10>)\].
 
 Though they work at input-level, these implementations are still domain-specific, targeting one UI or application. Multi-Click is the first to extend this idea to general web applications.
 
 ### 2.3 Mashups and Web Augmentation
 
-Prior work has also proposed ways to let users augment and customize their web browsers without writing extensive scripts or mod[ifying pages’ source code \[16,](<#page-9>) [17,](<#page-9>) [21,](<#page-9>) [22,](<#page-9>) [41,](<#page-9>) [44,](<#page-9>) [45,](<#page-9>) [56\]. Mashups,](<#page-10>) for example, can unify diverse web content into a single unified [interface \[16,](<#page-9>) [22,](<#page-9>) [28,](<#page-9>) [29,](<#page-9>) [45,](<#page-9>) [62\]. Beyond mashups,](<#page-10>) several other tools can extract and combine information from many websites [into structured overviews \[30,](<#page-9>) [43\] or combine information from](<#page-9>) [multiple pages in other ways \[8,](<#page-9>) [28,](<#page-9>) [33\]. Like these projects, Multi-](<#page-9>) Click can combine information from multiple sources into a unified user interface. However, Multi-Click also allows users to perform actions and interactions, in addition to extracting and combining data.
+Prior work has also proposed ways to let users augment and customize their web browsers without writing extensive scripts or modifying pages’ source code \[[16](<#page-9>), [17](<#page-9>), [21](<#page-9>), [22](<#page-9>), [41](<#page-9>), [44](<#page-9>), [45](<#page-9>), [56](<#page-10>)\]. Mashups, for example, can unify diverse web content into a single unified interface \[[16](<#page-9>), [22](<#page-9>), [28](<#page-9>), [29](<#page-9>), [45](<#page-9>), [62](<#page-10>)\]. Beyond mashups, several other tools can extract and combine information from many websites into structured overviews \[[30](<#page-9>), [43](<#page-9>)\] or combine information from multiple pages in other ways \[[8](<#page-9>), [28](<#page-9>), [33](<#page-9>)\]. Like these projects, Multi- Click can combine information from multiple sources into a unified user interface. However, Multi-Click also allows users to perform actions and interactions, in addition to extracting and combining data.
 
 ## 3 Multi-Click
 
@@ -162,7 +160,7 @@ We designed these interactions to feel intuitive by aligning them with familiar 
 
 <a id="page-5"></a>
 
-We experimented with several generalization strategies that infer related elements based on the structure of the page, including some [proposed in prior work \[31\]. However, a key insight of our design of](<#page-9>) Multi-Click is that simpler generalization strategies that reference the appearance of elements seem to be more effective at finding analogous elements than complex strategies that reference the page structure alone. This is because developers tend to maintain visual consistency across elements with similar roles. While visual appearance can be suggestive, Multi-Click generalizes primarily based on DOM structure and shared CSS specifications (e.g., tag, font, max-width, etc.), a concept we call intra-page consistency. Intra-page consistency is crucial for page usability (consistency and predictability make UIs easier to use) and can simplify implementation (it is easier to design and maintain pages that repeat components).
+We experimented with several generalization strategies that infer related elements based on the structure of the page, including some proposed in prior work \[[31](<#page-9>)\]. However, a key insight of our design of Multi-Click is that simpler generalization strategies that reference the appearance of elements seem to be more effective at finding analogous elements than complex strategies that reference the page structure alone. This is because developers tend to maintain visual consistency across elements with similar roles. While visual appearance can be suggestive, Multi-Click generalizes primarily based on DOM structure and shared CSS specifications (e.g., tag, font, max-width, etc.), a concept we call intra-page consistency. Intra-page consistency is crucial for page usability (consistency and predictability make UIs easier to use) and can simplify implementation (it is easier to design and maintain pages that repeat components).
 
 Multi-Click uses the following algorithms to provide the suggestions within the current window based on the root element.
 
@@ -190,13 +188,13 @@ We conducted a lab study to evaluate the usability and efficiency of Multi-Click
 
 ### 4.1 Study Design
 
-After completing a pre-study survey, each participant read a tutorial on the interface and features of Multi-Click (approximately 10 minutes). Participants then performed three different web tasks using either no automation tools (manual), OpenAI’s Operator [\[5\]](<#page-9>) (a state-of-the-art web automation tool), or the Multi-Click browser extension. We chose Operator as a baseline because (1) it has the highest reported accuracy of tools currently publicly available and
+After completing a pre-study survey, each participant read a tutorial on the interface and features of Multi-Click (approximately 10 minutes). Participants then performed three different web tasks using either no automation tools (manual), OpenAI’s Operator \[[5](<#page-9>)\] (a state-of-the-art web automation tool), or the Multi-Click browser extension. We chose Operator as a baseline because (1) it has the highest reported accuracy of tools currently publicly available and
 
-(2) it was one of very few automation tools that we tested that could [perform every study task<sup>2</sup>.](<#page-5>) We prioritized evaluating Multi-Click with larger numbers of participants and thus had uneven numbers of task completions; as [Table 2 shows, 30 tasks](<#page-6>) were done with Multi-Click, 15 manually, and 15 with Operator[3](<#page-5>). We used an unbalanced trial count to prioritize depth of evaluation for Multi-Click (30 [total tasks) over symmetric baselines, following precedents \[34,](<#page-9>) [61\].](<#page-10>) Operator tasks were also conducted separately due to limited access to the system.
+(2) it was one of very few automation tools that we tested that could [perform every study task<sup>2</sup>.](<#page-5>) We prioritized evaluating Multi-Click with larger numbers of participants and thus had uneven numbers of task completions; as [Table 2 shows, 30 tasks](<#page-6>) were done with Multi-Click, 15 manually, and 15 with Operator[3](<#page-5>). We used an unbalanced trial count to prioritize depth of evaluation for Multi-Click (30 total tasks) over symmetric baselines, following precedents \[[34](<#page-9>), [61](<#page-10>)\]. Operator tasks were also conducted separately due to limited access to the system.
 
 Upon completing these tasks, participants were asked to complete an exit survey and participate in a brief interview to share their experiences.
 
-> <sup>2</sup>Several automa[tion tools, including Rousillon \[13\] and ScrapeViz \[](<#page-9>)[33](<#page-9>)\] can extract data but not input data so could only perform one task out of three (Task #3–Walmart). [We also tested MIWA \[14\], which can perform input events but in our testing, was not](<#page-9>) able to synthesize scripts with only input actions (and thus could also only complete Task #3–Walmart). <sup>3</sup>All 20 participants did three tasks. 15 participants did two tasks with Multi-Click and one task manually (task and condition orders were randomized) and five (separate) participants performed all three tasks with Operator (task order was randomized).
+> <sup>2</sup>Several automation tools, including Rousillon \[[13](<#page-9>)\] and ScrapeViz \[[33](<#page-9>)\] can extract data but not input data so could only perform one task out of three (Task #3–Walmart). We also tested MIWA \[[14](<#page-9>)\], which can perform input events but in our testing, was not able to synthesize scripts with only input actions (and thus could also only complete Task #3–Walmart). <sup>3</sup>All 20 participants did three tasks. 15 participants did two tasks with Multi-Click and one task manually (task and condition orders were randomized) and five (separate) participants performed all three tasks with Operator (task order was randomized).
 
 ### 4.2 Tasks
 
@@ -312,7 +310,7 @@ Figure 5: User ratings of NASA-TLX survey for Multi-Click and Operator. 1 means 
 
 #### 4.3.6 Subjective User Feedback.
 
-In the exit survey, Multi-Click (𝑀 = 6.1, 𝑆𝐷 = 0.78) and Operator (𝑀 = 5.6, 𝑆𝐷 = 1.0) receive similar overall ratings. The results of the NASA-TLX survey \[26\] for both systems are shown in Figure 5. Participants feel more hurried when using Operator (𝑀 = 2.8, 𝑆𝐷 = 2.2) compared to Multi-Click (𝑀 = 5.8, 𝑆𝐷 = 1.4), primarily due to the fact that Operator can operate on one page at a time (𝑈 = 63.00,𝑧 = 2.18, 𝑝 = 0.024,𝑟 = 0.49). Although participants reported feeling less physical demand when using Multi-Click compared to Operator (Medians: 5.00 vs. 4.00), this difference approached but did not reach statistical significance (𝑈 = 57.00,𝑧 = 1.66, 𝑝 = 0.084,𝑟 = 0.37). Other NASA-TLX metrics including mental demand (𝑝 = 0.188), success (𝑝 = 0.419), effort (𝑝 = 0.671), and discouragement (𝑝 = 0.152) did not show significant differences between the two systems.
+In the exit survey, Multi-Click (𝑀 = 6.1, 𝑆𝐷 = 0.78) and Operator (𝑀 = 5.6, 𝑆𝐷 = 1.0) receive similar overall ratings. The results of the NASA-TLX survey \[[26](<#page-9>)\] for both systems are shown in Figure 5. Participants feel more hurried when using Operator (𝑀 = 2.8, 𝑆𝐷 = 2.2) compared to Multi-Click (𝑀 = 5.8, 𝑆𝐷 = 1.4), primarily due to the fact that Operator can operate on one page at a time (𝑈 = 63.00,𝑧 = 2.18, 𝑝 = 0.024,𝑟 = 0.49). Although participants reported feeling less physical demand when using Multi-Click compared to Operator (Medians: 5.00 vs. 4.00), this difference approached but did not reach statistical significance (𝑈 = 57.00,𝑧 = 1.66, 𝑝 = 0.084,𝑟 = 0.37). Other NASA-TLX metrics including mental demand (𝑝 = 0.188), success (𝑝 = 0.419), effort (𝑝 = 0.671), and discouragement (𝑝 = 0.152) did not show significant differences between the two systems.
 
 ## 5 Scope and Example Usage Scenarios
 
@@ -330,11 +328,17 @@ Still, these criteria align with a broad class of practical tasks. Below, we des
 
 ![Four ACM paper tabs supply abstracts to a spreadsheet. The abstract element is selected in the first tab and generalized across the other tabs; the resulting grid has one column per paper and its abstract in the corresponding cell.](../figures/zhang-multi-click-uist2025/figure-008-p007.png)
 
+Figure 6: Retrieve abstracts from ACM papers
+
 ![A spreadsheet supplies different values to job application forms in three tabs: J&amp;J, Slack and NVIDIA. The grid pairs job titles Data Scientist, Manager and Engineer with prior companies Meta, Amazon and Google. Generalized Job Title and Company fields on each form receive values from the matching spreadsheet column.](../figures/zhang-multi-click-uist2025/figure-009-p007.png)
+
+Figure 7: Apply for different jobs
 
 <a id="page-8"></a>
 
 ![Stock quote elements from separate tabs are collected into a spreadsheet with columns for NYSE Composite, NYSE US 100, Dow Jones Industrial Average and S&amp;P 500. Each column holds the quoted index value and its daily numeric and percentage change; the displayed changes are all negative. Purple highlights identify the corresponding quote elements selected across tabs.](../figures/zhang-multi-click-uist2025/figure-010-p008.png)
+
+Figure 8: Collect stock data
 
 ![Three Reddit post tabs contain highlighted comments. Multi-Click collects corresponding comments into a grid with one column per post and successive comments in rows, demonstrating extraction of multiple items from each tab.](../figures/zhang-multi-click-uist2025/figure-011-p008.png)
 
@@ -346,15 +350,15 @@ Our implementation of action generalization via Multi-Click has several limitati
 
 ### 6.1 Heterogeneous Targets and Interactions
 
-Multi-Click requires that the targets be analogous in structure and appearance. Future work could explore ways to perform analogous actions across heterogeneous pages that use different layouts or structures to represent the same information or inputs. For example, a user might want to enter the same ‘destination’ field across multiple travel websites with different layouts. In these situations, identifying analogous targets requires a semantic understanding of elements’ meanings. To do this automatically, future tools could [leverage developer-specified semantics \[55\]](<#page-10>) or use AI to derive [semantics (e.g., \[63\]).](<#page-10>)
+Multi-Click requires that the targets be analogous in structure and appearance. Future work could explore ways to perform analogous actions across heterogeneous pages that use different layouts or structures to represent the same information or inputs. For example, a user might want to enter the same ‘destination’ field across multiple travel websites with different layouts. In these situations, identifying analogous targets requires a semantic understanding of elements’ meanings. To do this automatically, future tools could leverage developer-specified semantics \[[55](<#page-10>)\] or use AI to derive semantics (e.g., \[[63](<#page-10>)\]).
 
-Beyond having different structures, performing analogous high-level actions across pages might require different low-level input sequences. For example, many travel websites use custom date input widgets. Accomplishing the same high-level intent (selecting a departure date) might require different low-level inputs (clicking on different parts of the date selection widgets). Future work could [leverage web automation tools (including Operator \[5\]) in more](<#page-9>) targeted ways to determine the low-level actions to perform.
+Beyond having different structures, performing analogous high-level actions across pages might require different low-level input sequences. For example, many travel websites use custom date input widgets. Accomplishing the same high-level intent (selecting a departure date) might require different low-level inputs (clicking on different parts of the date selection widgets). Future work could leverage web automation tools (including Operator \[[5](<#page-9>)\]) in more targeted ways to determine the low-level actions to perform.
 
 ### 6.2 Beyond the Web to Any UI
 
 The design of Multi-Click could be integrated at the Operating System (OS) level to apply to any user interface. However, the current implementation of Multi-Click relies on several features that are unique to the Web. Specifically, it leverages (i) access to the Document Object Model (DOM—the underlying structure of the webpage) to identify potentially analogous targets; (ii) access to the CSS Object Model (CSSOM—how the browser represents object style specifications) to identify which potential targets are most likely analogous by their appearance; (iii) JavaScript APIs for simulating user events; (iv) browser APIs for displaying target previews and interactive data tables; and (v) browser APIs for referencing web content that is open, even if it is not visible on screen.
 
-Simulating events (iii) and target previews (iv) are relatively straightforward to implement at an OS-level. However, identifying potential targets (i) requires screen parsing—identifying UI struc[tures from visual information \[64\]. Although this is an active area](<#page-10>) of research, current algorithms are too computationally intensive to be appropriate for the kind of near-immediate feedback neces[sary for direct-manipulation interaction \[37,](<#page-9>) [64\]. Algorithms that](<#page-10>) [are faster and more specialized (e.g., \[18\]) could improve computa](<#page-9>) tional flexibility but could limit the types of UI elements that could be targeted. Further, algorithms would need to be developed to identify when elements are ‘similar’ (ii—for example, use the same font size, color, or more) without relying on style specifications. Finally, many OS-level access points do not provide a way to access elements or content that is not immediately visible (v). For example, if a user wanted to edit the same element across multiple slides in a presentation application, the system would need to proactively load or navigate to off-screen content and perform matching analyses or perform actions.
+Simulating events (iii) and target previews (iv) are relatively straightforward to implement at an OS-level. However, identifying potential targets (i) requires screen parsing—identifying UI structures from visual information \[[64](<#page-10>)\]. Although this is an active area of research, current algorithms are too computationally intensive to be appropriate for the kind of near-immediate feedback necessary for direct-manipulation interaction \[[37](<#page-9>), [64](<#page-10>)\]. Algorithms that are faster and more specialized (e.g., \[[18](<#page-9>)\]) could improve computa tional flexibility but could limit the types of UI elements that could be targeted. Further, algorithms would need to be developed to identify when elements are ‘similar’ (ii—for example, use the same font size, color, or more) without relying on style specifications. Finally, many OS-level access points do not provide a way to access elements or content that is not immediately visible (v). For example, if a user wanted to edit the same element across multiple slides in a presentation application, the system would need to proactively load or navigate to off-screen content and perform matching analyses or perform actions.
 
 ### 6.3 Parameterizable Generalization Strategies
 
@@ -368,138 +372,136 @@ Multi-Click is a novel approach for generalizing user actions to multiple target
 
 ## References
 
-\[1\] \[n. d.\]. Basic editing — [code.visualstudio.com](<https://code.visualstudio.com>)[. https://code.visualstudio.com/docs/](<https://code.visualstudio.com/docs/editing/codebasics##_multiple-selections-multicursor>) [editing/codebasics#\_multiple-selections-multicursor.](<https://code.visualstudio.com/docs/editing/codebasics##_multiple-selections-multicursor>) \[Accessed 25-03-2025\].
+- \[1\] \[n. d.\]. Basic editing — [code.visualstudio.com](<https://code.visualstudio.com>)[. https://code.visualstudio.com/docs/](<https://code.visualstudio.com/docs/editing/codebasics##_multiple-selections-multicursor>) [editing/codebasics#\_multiple-selections-multicursor.](<https://code.visualstudio.com/docs/editing/codebasics##_multiple-selections-multicursor>) \[Accessed 25-03-2025\].
 
-\[2\] \[n. d.\]. Beautiful soup. [https://www.crummy.com/software/BeautifulSoup/. \[Ac](<https://www.crummy.com/software/BeautifulSoup/>) cessed 29-03-2025\].
+- \[2\] \[n. d.\]. Beautiful soup. [https://www.crummy.com/software/BeautifulSoup/. \[Ac](<https://www.crummy.com/software/BeautifulSoup/>) cessed 29-03-2025\].
 
-\[3\] \[n. d.\]. Cypress. [https://www.cypress.io/,.](<https://www.cypress.io/,>) \[Accessed 30-03-2025\].
+- \[3\] \[n. d.\]. Cypress. [https://www.cypress.io/,.](<https://www.cypress.io/,>) \[Accessed 30-03-2025\].
 
-\[4\] \[n. d.\]. Multiple selection with the keyboard — www.sublimetext.com. [https:](<https://www.sublimetext.com/docs/multiple_selection_with_the_keyboard.html>) [//www.sublimetext.com/docs/multiple\_selection\_with\_the\_keyboard.html.](<https://www.sublimetext.com/docs/multiple_selection_with_the_keyboard.html>) \[Accessed 01-04-2025\].
+- \[4\] \[n. d.\]. Multiple selection with the keyboard — www.sublimetext.com. [https:](<https://www.sublimetext.com/docs/multiple_selection_with_the_keyboard.html>) [//www.sublimetext.com/docs/multiple\_selection\_with\_the\_keyboard.html.](<https://www.sublimetext.com/docs/multiple_selection_with_the_keyboard.html>) \[Accessed 01-04-2025\].
 
-\[5\] \[n. d.\]. Operator — [operator.chatgpt.com](<https://operator.chatgpt.com>)[. https://operator.chatgpt.com/.](<https://operator.chatgpt.com/>) \[Accessed 05-04-2025\].
+- \[5\] \[n. d.\]. Operator — [operator.chatgpt.com](<https://operator.chatgpt.com>)[. https://operator.chatgpt.com/.](<https://operator.chatgpt.com/>) \[Accessed 05-04-2025\].
 
-\[6\] \[n. d.\]. Puppeteer. [https://pptr.dev.](<https://pptr.dev>) \[Accessed 29-03-2025\].
+- \[6\] \[n. d.\]. Puppeteer. [https://pptr.dev.](<https://pptr.dev>) \[Accessed 29-03-2025\].
 
-\[7\] [\[n. d.\]. Selenium. https://www.selenium.dev.](<https://www.selenium.dev>) \[Accessed 01-03-2025\].
+- \[7\] [\[n. d.\]. Selenium. https://www.selenium.dev.](<https://www.selenium.dev>) \[Accessed 01-03-2025\].
 
-\[8\] Iñigo Aldalur, Alain Perez, and Felix Larrinaga. 2021. Web augmentation as a technique to diminish user interactions in repetitive tasks. IEEE Access 9 (2021), 112686–112704.
+- \[8\] Iñigo Aldalur, Alain Perez, and Felix Larrinaga. 2021. Web augmentation as a technique to diminish user interactions in repetitive tasks. IEEE Access 9 (2021), 112686–112704.
 
-\[9\] [Axiom.ai](<https://Axiom.ai>). 2024. No-Code Browser Automation. [https://axiom.ai/.](<https://axiom.ai/>) Accessed: September 2024.
+- \[9\] [Axiom.ai](<https://Axiom.ai>). 2024. No-Code Browser Automation. [https://axiom.ai/.](<https://axiom.ai/>) Accessed: September 2024.
 
-\[10\] Shaon Barman, Sarah E. Chasins, Rastislav Bodík, and Sumit Gulwani. 2016. Ringer: web automation by demonstration. Proceedings of the 2016 ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications [(2016). doi:10.1145/2983990.2984020](<https://doi.org/10.1145/2983990.2984020>)
+- \[10\] Shaon Barman, Sarah E. Chasins, Rastislav Bodík, and Sumit Gulwani. 2016. Ringer: web automation by demonstration. Proceedings of the 2016 ACM SIGPLAN International Conference on Object-Oriented Programming, Systems, Languages, and Applications [(2016). doi:10.1145/2983990.2984020](<https://doi.org/10.1145/2983990.2984020>)
 
-\[11\] Eric A. Bier, Edward W. Ishak, and Ed Chi. 2006. Entity quick click: rapid text copying based on automatic entity extraction. In CHI ’06 Extended Abstracts on Human Factors in Computing Systems (Montréal, Québec, Canada) (CHI EA ’06). Association for Computing Machinery, New York, NY, USA, 562–567. [doi:10.](<https://doi.org/10.1145/1125451.1125570>) [1145/1125451.1125570](<https://doi.org/10.1145/1125451.1125570>)
+- \[11\] Eric A. Bier, Edward W. Ishak, and Ed Chi. 2006. Entity quick click: rapid text copying based on automatic entity extraction. In CHI ’06 Extended Abstracts on Human Factors in Computing Systems (Montréal, Québec, Canada) (CHI EA ’06). Association for Computing Machinery, New York, NY, USA, 562–567. [doi:10.](<https://doi.org/10.1145/1125451.1125570>) [1145/1125451.1125570](<https://doi.org/10.1145/1125451.1125570>)
 
-\[12\] Michael Bolin, Matthew Webber, Philip Rha, Tom Wilson, and Robert C Miller. 2005. Automation and customization of rendered web pages. In Proceedings of the 18th annual ACM symposium on User interface software and technology. 163–172.
+- \[12\] Michael Bolin, Matthew Webber, Philip Rha, Tom Wilson, and Robert C Miller. 2005. Automation and customization of rendered web pages. In Proceedings of the 18th annual ACM symposium on User interface software and technology. 163–172.
 
-\[13\] Sarah E Chasins, Maria Mueller, and Rastislav Bodik. 2018. Rousillon: Scraping distributed hierarchical web data. In Proceedings of the 31st Annual ACM Symposium on User Interface Software and Technology. 963–975.
+- \[13\] Sarah E Chasins, Maria Mueller, and Rastislav Bodik. 2018. Rousillon: Scraping distributed hierarchical web data. In Proceedings of the 31st Annual ACM Symposium on User Interface Software and Technology. 963–975.
 
-\[14\] Weihao Chen, Xiaoyu Liu, Jiacheng Zhang, Ian Iong Lam, Zhicheng Huang, Rui Dong, Xinyu Wang, and Tianyi Zhang. 2023. MIWA: Mixed-Initiative Web Automation for Better User Control and Confidence. In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 1–15.
+- \[14\] Weihao Chen, Xiaoyu Liu, Jiacheng Zhang, Ian Iong Lam, Zhicheng Huang, Rui Dong, Xinyu Wang, and Tianyi Zhang. 2023. MIWA: Mixed-Initiative Web Automation for Better User Control and Confidence. In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 1–15.
 
-\[15\] Xiang Deng, Yu Gu, Boyuan Zheng, Shijie Chen, Sam Stevens, Boshi Wang, Huan Sun, and Yu Su. 2024. Mind2web: Towards a generalist agent for the web. Advances in Neural Information Processing Systems 36 (2024).
+- \[15\] Xiang Deng, Yu Gu, Boyuan Zheng, Shijie Chen, Sam Stevens, Boshi Wang, Huan Sun, and Yu Su. 2024. Mind2web: Towards a generalist agent for the web. Advances in Neural Information Processing Systems 36 (2024).
 
-\[16\] Giuseppe Desolda, Carmelo Ardito, Maria Francesca Costabile, and Maristella Matera. 2017. End-user composition of interactive applications through actionable UI components. Journal of Visual Languages &amp; Computing 42 (2017), 46–59.
+- \[16\] Giuseppe Desolda, Carmelo Ardito, Maria Francesca Costabile, and Maristella Matera. 2017. End-user composition of interactive applications through actionable UI components. Journal of Visual Languages &amp; Computing 42 (2017), 46–59.
 
-\[17\] Oscar Díaz, Josune De Sosa, and Salvador Trujillo. 2013. Activity fragmentation in the web: empowering users to support their own webflows. In Proceedings of the 24th ACM Conference on Hypertext and Social Media. 69–78.
+- \[17\] Oscar Díaz, Josune De Sosa, and Salvador Trujillo. 2013. Activity fragmentation in the web: empowering users to support their own webflows. In Proceedings of the 24th ACM Conference on Hypertext and Social Media. 69–78.
 
-\[18\] Morgan Dixon and James Fogarty. 2010. Prefab: implementing advanced behaviors using pixel-based reverse engineering of interface structure. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 1525–1534.
+- \[18\] Morgan Dixon and James Fogarty. 2010. Prefab: implementing advanced behaviors using pixel-based reverse engineering of interface structure. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 1525–1534.
 
-\[19\] Rui Dong, Zhicheng Huang, Ian Iong Lam, Yan Chen, and Xinyu Wang. 2022. WebRobot: web robotic process automation using interactive programming-bydemonstration. In Proceedings of the 43rd ACM SIGPLAN International Conference on Programming Language Design and Implementation. 152–167.
+- \[19\] Rui Dong, Zhicheng Huang, Ian Iong Lam, Yan Chen, and Xinyu Wang. 2022. WebRobot: web robotic process automation using interactive programming-bydemonstration. In Proceedings of the 43rd ACM SIGPLAN International Conference on Programming Language Design and Implementation. 152–167.
 
-\[20\] Darren Edge, Sumit Gulwani, Natasa Milic-Frayling, Mohammad Raza, Reza Adhitya Saputra, Chao Wang, and Koji Yatani. 2015. Mixed-initiative approaches to global editing in slideware. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems. 3503–3512.
+- \[20\] Darren Edge, Sumit Gulwani, Natasa Milic-Frayling, Mohammad Raza, Reza Adhitya Saputra, Chao Wang, and Koji Yatani. 2015. Mixed-initiative approaches to global editing in slideware. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems. 3503–3512.
 
-\[21\] Diego Firmenich, Sergio Firmenich, José Matías Rivero, Leandro Antonelli, and Gustavo Rossi. 2018. CrowdMock: an approach for defining and evolving web augmentation requirements. Requirements Engineering 23 (2018), 33–61.
+- \[21\] Diego Firmenich, Sergio Firmenich, José Matías Rivero, Leandro Antonelli, and Gustavo Rossi. 2018. CrowdMock: an approach for defining and evolving web augmentation requirements. Requirements Engineering 23 (2018), 33–61.
 
-\[22\] Giuseppe Ghiani, Fabio Paternò, Lucio Davide Spano, and Giuliano Pintori. 2016. An environment for end-user development of web mashups. International Journal of Human-Computer Studies 87 (2016), 38–64.
+- \[22\] Giuseppe Ghiani, Fabio Paternò, Lucio Davide Spano, and Giuliano Pintori. 2016. An environment for end-user development of web mashups. International Journal of Human-Computer Studies 87 (2016), 38–64.
 
-\[23\] Yolanda Gil, Varun Ratnakar, and Christian Frtiz. 2011. Tellme: Learning procedures from tutorial instruction. In Proceedings of the 16th international conference on intelligent user interfaces. 227–236.
+- \[23\] Yolanda Gil, Varun Ratnakar, and Christian Frtiz. 2011. Tellme: Learning procedures from tutorial instruction. In Proceedings of the 16th international conference on intelligent user interfaces. 227–236.
 
-\[24\] Tovi Grossman and Ravin Balakrishnan. 2006. The design and evaluation of selection techniques for 3D volumetric displays. In Proceedings of the 19th Annual ACM Symposium on User Interface Software and Technology (Montreux, Switzerland) (UIST ’06). Association for Computing Machinery, New York, NY, USA, 3–12. [doi:10.1145/1166253.1166257](<https://doi.org/10.1145/1166253.1166257>)
+- \[24\] Tovi Grossman and Ravin Balakrishnan. 2006. The design and evaluation of selection techniques for 3D volumetric displays. In Proceedings of the 19th Annual ACM Symposium on User Interface Software and Technology (Montreux, Switzerland) (UIST ’06). Association for Computing Machinery, New York, NY, USA, 3–12. [doi:10.1145/1166253.1166257](<https://doi.org/10.1145/1166253.1166257>)
 
-\[25\] Han L. Han, Miguel A. Renom, Wendy E. Mackay, and Michel Beaudouin-Lafon. 2020. Textlets: Supporting Constraints and Consistency in Text Documents. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (Honolulu, HI, USA) (CHI ’20). Association for Computing Machinery, New York, NY, USA, 1–13. [doi:10.1145/3313831.3376804](<https://doi.org/10.1145/3313831.3376804>)
+- \[25\] Han L. Han, Miguel A. Renom, Wendy E. Mackay, and Michel Beaudouin-Lafon. 2020. Textlets: Supporting Constraints and Consistency in Text Documents. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (Honolulu, HI, USA) (CHI ’20). Association for Computing Machinery, New York, NY, USA, 1–13. [doi:10.1145/3313831.3376804](<https://doi.org/10.1145/3313831.3376804>)
 
-\[26\] Sandra G Hart and Lowell E Staveland. 1988. Development of NASA-TLX (Task Load Index): Results of empirical and theoretical research. In Advances in psychology. Vol. 52. Elsevier, 139–183.
+- \[26\] Sandra G Hart and Lowell E Staveland. 1988. Development of NASA-TLX (Task Load Index): Results of empirical and theoretical research. In Advances in psychology. Vol. 52. Elsevier, 139–183.
 
-\[27\] Jeffrey Heer, Maneesh Agrawala, and Wesley Willett. 2008. Generalized selection via interactive query relaxation. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 959–968.
+- \[27\] Jeffrey Heer, Maneesh Agrawala, and Wesley Willett. 2008. Generalized selection via interactive query relaxation. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 959–968.
 
-\[28\] David F Huynh, Robert C Miller, and David R Karger. 2006. Enabling web browsers to augment web sites’ filtering and sorting functionalities. In Proceedings of the 19th annual ACM symposium on User interface software and technology. 125–134.
+- \[28\] David F Huynh, Robert C Miller, and David R Karger. 2006. Enabling web browsers to augment web sites’ filtering and sorting functionalities. In Proceedings of the 19th annual ACM symposium on User interface software and technology. 125–134.
 
-\[29\] Bo Jiang, Pengxiang Liu, Ye Wang, and Yezhi Chen. 2020. HyOASAM: A hybrid open API selection approach for mashup development. Mathematical Problems in Engineering 2020, 1 (2020), 4984375.
+- \[29\] Bo Jiang, Pengxiang Liu, Ye Wang, and Yezhi Chen. 2020. HyOASAM: A hybrid open API selection approach for mashup development. Mathematical Problems in Engineering 2020, 1 (2020), 4984375.
 
-\[30\] Aniket Kittur, Andrew M Peters, Abdigani Diriye, Trupti Telang, and Michael R Bove. 2013. Costs and benefits of structured information foraging. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 2989–2998.
+- \[30\] Aniket Kittur, Andrew M Peters, Abdigani Diriye, Trupti Telang, and Michael R Bove. 2013. Costs and benefits of structured information foraging. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 2989–2998.
 
-\[31\] Rebecca Krosnick and Steve Oney. 2021. Understanding the challenges and needs of programmers writing web automation scripts. In 2021 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 1–9.
+- \[31\] Rebecca Krosnick and Steve Oney. 2021. Understanding the challenges and needs of programmers writing web automation scripts. In 2021 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 1–9.
 
-\[32\] Rebecca Krosnick and Steve Oney. 2022. ParamMacros: Creating UI Automation Leveraging End-User Natural Language Parameterization. In 2022 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 1–10.
+- \[32\] Rebecca Krosnick and Steve Oney. 2022. ParamMacros: Creating UI Automation Leveraging End-User Natural Language Parameterization. In 2022 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 1–10.
 
-\[33\] Rebecca Krosnick and Steve Oney. 2024. ScrapeViz: Hierarchical Representations for Web Scraping Macros. In 2024 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 300–305.
+- \[33\] Rebecca Krosnick and Steve Oney. 2024. ScrapeViz: Hierarchical Representations for Web Scraping Macros. In 2024 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). IEEE, 300–305.
 
-\[34\] Chinmay Kulkarni, Julia Cambre, Yasmine Kotturi, Michael S Bernstein, and Scott R Klemmer. 2015. Talkabout: Making distance matter with small groups in massive classes. In Proceedings of the 18th ACM conference on computer supported cooperative work &amp; social computing. 1116–1128.
+- \[34\] Chinmay Kulkarni, Julia Cambre, Yasmine Kotturi, Michael S Bernstein, and Scott R Klemmer. 2015. Talkabout: Making distance matter with small groups in massive classes. In Proceedings of the 18th ACM conference on computer supported cooperative work &amp; social computing. 1116–1128.
 
-\[35\] J. Landauer and M. Hirakawa. 1995. Visual AWK: a model for text processing by demonstration. In Proceedings of Symposium on Visual Languages. 267–274. [doi:10.1109/VL.1995.520818](<https://doi.org/10.1109/VL.1995.520818>)
+- \[35\] J. Landauer and M. Hirakawa. 1995. Visual AWK: a model for text processing by demonstration. In Proceedings of Symposium on Visual Languages. 267–274. [doi:10.1109/VL.1995.520818](<https://doi.org/10.1109/VL.1995.520818>)
 
-\[36\] Tessa Lau. 2009. Why Programming by Demonstration Systems Fail: Lessons Learned for Usable AI. AI Magazine 30, 4 (2009), 65–67.
+- \[36\] Tessa Lau. 2009. Why Programming by Demonstration Systems Fail: Lessons Learned for Usable AI. AI Magazine 30, 4 (2009), 65–67.
 
-\[37\] Kenton Lee, Mandar Joshi, Iulia Raluca Turc, Hexiang Hu, Fangyu Liu, Julian Martin Eisenschlos, Urvashi Khandelwal, Peter Shaw, Ming-Wei Chang, and Kristina Toutanova. 2023. Pix2struct: Screenshot parsing as pretraining for visual language understanding. In International Conference on Machine Learning. PMLR, 18893–18912.
+- \[37\] Kenton Lee, Mandar Joshi, Iulia Raluca Turc, Hexiang Hu, Fangyu Liu, Julian Martin Eisenschlos, Urvashi Khandelwal, Peter Shaw, Ming-Wei Chang, and Kristina Toutanova. 2023. Pix2struct: Screenshot parsing as pretraining for visual language understanding. In International Conference on Machine Learning. PMLR, 18893–18912.
 
-\[38\] Tak Yeon Lee and Benjamin B Bederson. 2016. Give the people what they want: studying end-user needs for enhancing the web. PeerJ Computer Science 2 (2016), e91.
+- \[38\] Tak Yeon Lee and Benjamin B Bederson. 2016. Give the people what they want: studying end-user needs for enhancing the web. PeerJ Computer Science 2 (2016), e91.
 
-\[39\] Gilly Leshed, Eben M Haber, Tara Matthews, and Tessa Lau. 2008. CoScripter: automating &amp; sharing how-to knowledge in the enterprise. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 1719–1728.
+- \[39\] Gilly Leshed, Eben M Haber, Tara Matthews, and Tessa Lau. 2008. CoScripter: automating &amp; sharing how-to knowledge in the enterprise. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 1719–1728.
 
-\[40\] Toby Jia-Jun Li, Amos Azaria, and Brad A Myers. 2017. SUGILITE: creating multimodal smartphone automation by demonstration. In Proceedings of the 2017 CHI conference on human factors in computing systems. 6038–6049.
+- \[40\] Toby Jia-Jun Li, Amos Azaria, and Brad A Myers. 2017. SUGILITE: creating multimodal smartphone automation by demonstration. In Proceedings of the 2017 CHI conference on human factors in computing systems. 6038–6049.
 
-\[41\] Henry Lieberman, Fabio Paternò, Markus Klann, and Volker Wulf. 2006. End-user development: An emerging paradigm. In End user development. Springer, 1–8.
+- \[41\] Henry Lieberman, Fabio Paternò, Markus Klann, and Volker Wulf. 2006. End-user development: An emerging paradigm. In End user development. Springer, 1–8.
 
-\[42\] James Lin, Jeffrey Wong, Jeffrey Nichols, Allen Cypher, and Tessa A Lau. 2009. End-user programming of mashups with vegemite. In Proceedings of the 14th international conference on Intelligent user interfaces. 97–106.
+- \[42\] James Lin, Jeffrey Wong, Jeffrey Nichols, Allen Cypher, and Tessa A Lau. 2009. End-user programming of mashups with vegemite. In Proceedings of the 14th international conference on Intelligent user interfaces. 97–106.
 
-\[43\] Michael Xieyang Liu, Tongshuang Wu, Tianying Chen, Franklin Mingzhe Li, Aniket Kittur, and Brad A Myers. 2024. Selenite: Scaffolding Online Sensemaking with Comprehensive Overviews Elicited from Large Language Models. In Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems. 1–26.
+- \[43\] Michael Xieyang Liu, Tongshuang Wu, Tianying Chen, Franklin Mingzhe Li, Aniket Kittur, and Brad A Myers. 2024. Selenite: Scaffolding Online Sensemaking with Comprehensive Overviews Elicited from Large Language Models. In Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems. 1–26.
 
-\[44\] José A Macías and Fabio Paternò. 2008. Customization of Web applications through an intelligent environment exploiting logical interface descriptions. Interacting with Computers 20, 1 (2008), 29–47.
+- \[44\] José A Macías and Fabio Paternò. 2008. Customization of Web applications through an intelligent environment exploiting logical interface descriptions. Interacting with Computers 20, 1 (2008), 29–47.
 
-\[45\] Daniele Massa and Lucio Davide Spano. 2016. Facemashup: An end-user development tool for social network data. Future Internet 8, 2 (2016), 10.
+- \[45\] Daniele Massa and Lucio Davide Spano. 2016. Facemashup: An end-user development tool for social network data. Future Internet 8, 2 (2016), 10.
 
-\[46\] Microsoft. 2023. Reinventing Search with a New AI-Powered Microsoft Bing and Edge, Your Copilot for the Web. [https://blogs.microsoft.com/blog/2023/02/07/](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) [reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) [copilot-for-the-web/.](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) Accessed: September 2024.
+- \[46\] Microsoft. 2023. Reinventing Search with a New AI-Powered Microsoft Bing and Edge, Your Copilot for the Web. [https://blogs.microsoft.com/blog/2023/02/07/](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) [reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) [copilot-for-the-web/.](<https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/>) Accessed: September 2024.
 
-\[47\] Robert C. Miller and Alisa M. Marshall. 2004. Cluster-based find and replace. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (Vienna, Austria) (CHI ’04). Association for Computing Machinery, New York, NY, USA, 57–64. [doi:10.1145/985692.985700](<https://doi.org/10.1145/985692.985700>)
+- \[47\] Robert C. Miller and Alisa M. Marshall. 2004. Cluster-based find and replace. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (Vienna, Austria) (CHI ’04). Association for Computing Machinery, New York, NY, USA, 57–64. [doi:10.1145/985692.985700](<https://doi.org/10.1145/985692.985700>)
 
-\[48\] Robert C. Miller and Brad A. Myers. 2001. Interactive Simultaneous Editing of Multiple Text Regions. In Proceedings of the General Track: 2001 USENIX Annual Technical Conference. USENIX Association, USA, 161–174.
+- \[48\] Robert C. Miller and Brad A. Myers. 2001. Interactive Simultaneous Editing of Multiple Text Regions. In Proceedings of the General Track: 2001 USENIX Annual Technical Conference. USENIX Association, USA, 161–174.
 
-\[49\] Robert C. Miller and Brad A. Myers. 2002. LAPIS: smart editing with text structure. In CHI ’02 Extended Abstracts on Human Factors in Computing Systems (Minneapolis, Minnesota, USA) (CHI EA ’02). Association for Computing Machinery, New York, NY, USA, 496–497. [doi:10.1145/506443.506447](<https://doi.org/10.1145/506443.506447>)
-
-\[50\] Robert C Miller and Brad A Myers. 2002. Multiple selections in smart text editing. In Proceedings of the 7th international conference on Intelligent user interfaces.
+- \[49\] Robert C. Miller and Brad A. Myers. 2002. LAPIS: smart editing with text structure. In CHI ’02 Extended Abstracts on Human Factors in Computing Systems (Minneapolis, Minnesota, USA) (CHI EA ’02). Association for Computing Machinery, New York, NY, USA, 496–497. [doi:10.1145/506443.506447](<https://doi.org/10.1145/506443.506447>)
 
 <a id="page-10"></a>
 
-103–110.
+- \[50\] Robert C Miller and Brad A Myers. 2002. Multiple selections in smart text editing. In Proceedings of the 7th international conference on Intelligent user interfaces. 103–110.
 
-\[51\] [Ottogrid.ai](<https://Ottogrid.ai>)[. 2024. AI-Powered Automation for Manual Research. https://ottogrid.](<https://ottogrid.ai/>) [ai/.](<https://ottogrid.ai/>) Accessed: September 2024.
+- \[51\] [Ottogrid.ai](<https://Ottogrid.ai>)[. 2024. AI-Powered Automation for Manual Research. https://ottogrid.](<https://ottogrid.ai/>) [ai/.](<https://ottogrid.ai/>) Accessed: September 2024.
 
-\[52\] Rabbit Research Team. 2023. Learning Human Actions on Computer Applications. [https://www.rabbit.tech/research.](<https://www.rabbit.tech/research>) Accessed: September 2024.
+- \[52\] Rabbit Research Team. 2023. Learning Human Actions on Computer Applications. [https://www.rabbit.tech/research.](<https://www.rabbit.tech/research>) Accessed: September 2024.
 
-\[53\] Alan Ritter and Sumit Basu. 2009. Learning to generalize for complex selection tasks. In Proceedings of the 14th International Conference on Intelligent User Interfaces (Sanibel Island, Florida, USA) (IUI ’09). Association for Computing Machinery, New York, NY, USA, 167–176. [doi:10.1145/1502650.1502676](<https://doi.org/10.1145/1502650.1502676>)
+- \[53\] Alan Ritter and Sumit Basu. 2009. Learning to generalize for complex selection tasks. In Proceedings of the 14th International Conference on Intelligent User Interfaces (Sanibel Island, Florida, USA) (IUI ’09). Association for Computing Machinery, New York, NY, USA, 167–176. [doi:10.1145/1502650.1502676](<https://doi.org/10.1145/1502650.1502676>)
 
-\[54\] Alborz Rezazadeh Sereshkeh, Gary Leung, Krish Perumal, Caleb Phillips, Min-fan Zhang, Afsaneh Fazly, and Iqbal Mohomed. 2020. VASTA: a vision and language-assisted smartphone task automation system. In Proceedings of the 25th international conference on intelligent user interfaces. 22–32.
+- \[54\] Alborz Rezazadeh Sereshkeh, Gary Leung, Krish Perumal, Caleb Phillips, Min-fan Zhang, Afsaneh Fazly, and Iqbal Mohomed. 2020. VASTA: a vision and language-assisted smartphone task automation system. In Proceedings of the 25th international conference on intelligent user interfaces. 22–32.
 
-\[55\] Nigel Shadbolt, Tim Berners-Lee, and Wendy Hall. 2006. The semantic web revisited. IEEE intelligent systems 21, 3 (2006), 96–101.
+- \[55\] Nigel Shadbolt, Tim Berners-Lee, and Wendy Hall. 2006. The semantic web revisited. IEEE intelligent systems 21, 3 (2006), 96–101.
 
-\[56\] Michael Spahn, Christian Dorner, and Volker Wulf. 2008. End user development: approaches towards a flexible software design. (2008).
+- \[56\] Michael Spahn, Christian Dorner, and Volker Wulf. 2008. End user development: approaches towards a flexible software design. (2008).
 
-\[57\] Sara L. Su, Sylvain Paris, and Frédo Durand. 2009. QuickSelect: history-based selection expansion. In Proceedings of Graphics Interface 2009 (Kelowna, British Columbia, Canada) (GI ’09). Canadian Information Processing Society, CAN, 215–221.
+- \[57\] Sara L. Su, Sylvain Paris, and Frédo Durand. 2009. QuickSelect: history-based selection expansion. In Proceedings of Graphics Interface 2009 (Kelowna, British Columbia, Canada) (GI ’09). Canadian Information Processing Society, CAN, 215–221.
 
-\[58\] [Taxy AI. 2024. Automate Your Browser with GPT-4. https://taxy.ai/.](<https://taxy.ai/>) Accessed: September 2024.
+- \[58\] [Taxy AI. 2024. Automate Your Browser with GPT-4. https://taxy.ai/.](<https://taxy.ai/>) Accessed: September 2024.
 
-\[59\] Tom Veuskens, Kris Luyten, and Raf Ramakers. 2020. Rataplan: Resilient automation of user interface actions with multi-modal proxies. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 4, 2 (2020), 1–23.
+- \[59\] Tom Veuskens, Kris Luyten, and Raf Ramakers. 2020. Rataplan: Resilient automation of user interface actions with multi-modal proxies. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 4, 2 (2020), 1–23.
 
-\[60\] Philippe Voinov, Manuel Rigger, and Zhendong Su. 2022. Forest: Structural Code Editing with Multiple Cursors. In Proceedings of the 2022 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Auckland, New Zealand) (Onward! 2022). Association for Computing Machinery, New York, NY, USA, 137–152. [doi:10.1145/3563835.3567663](<https://doi.org/10.1145/3563835.3567663>)
+- \[60\] Philippe Voinov, Manuel Rigger, and Zhendong Su. 2022. Forest: Structural Code Editing with Multiple Cursors. In Proceedings of the 2022 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Auckland, New Zealand) (Onward! 2022). Association for Computing Machinery, New York, NY, USA, 137–152. [doi:10.1145/3563835.3567663](<https://doi.org/10.1145/3563835.3567663>)
 
-\[61\] April Yi Wang, Andrew Head, Ashley Ge Zhang, Steve Oney, and Christopher Brooks. 2023. Colaroid: A literate programming approach for authoring explorable multi-stage tutorials. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. 1–22.
+- \[61\] April Yi Wang, Andrew Head, Ashley Ge Zhang, Steve Oney, and Christopher Brooks. 2023. Colaroid: A literate programming approach for authoring explorable multi-stage tutorials. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. 1–22.
 
-\[62\] Jeffrey Wong and Jason I Hong. 2007. Making mashups with marmite: towards end-user programming for the web. In Proceedings of the SIGCHI conference on Human factors in computing systems. 1435–1444.
+- \[62\] Jeffrey Wong and Jason I Hong. 2007. Making mashups with marmite: towards end-user programming for the web. In Proceedings of the SIGCHI conference on Human factors in computing systems. 1435–1444.
 
-\[63\] Jason Wu, Rebecca Krosnick, Eldon Schoop, Amanda Swearngin, Jeffrey P Bigham, and Jeffrey Nichols. 2023. Never-ending learning of user interfaces. In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 1–13.
+- \[63\] Jason Wu, Rebecca Krosnick, Eldon Schoop, Amanda Swearngin, Jeffrey P Bigham, and Jeffrey Nichols. 2023. Never-ending learning of user interfaces. In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology. 1–13.
 
-\[64\] Jason Wu, Xiaoyi Zhang, Jeff Nichols, and Jeffrey P Bigham. 2021. Screen parsing: Towards reverse engineering of ui models from screenshots. In The 34th Annual ACM Symposium on User Interface Software and Technology. 470–483.
+- \[64\] Jason Wu, Xiaoyi Zhang, Jeff Nichols, and Jeffrey P Bigham. 2021. Screen parsing: Towards reverse engineering of ui models from screenshots. In The 34th Annual ACM Symposium on User Interface Software and Technology. 470–483.
 
-\[65\] Jibin Yin and Xiangshi Ren. 2007. Investigation to Line-Based Techniques for Multi-target Selection. In Human-Computer Interaction – INTERACT 2007, Cécilia Baranauskas, Philippe Palanque, Julio Abascal, and Simone Diniz Junqueira Barbosa (Eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 507–510.
+- \[65\] Jibin Yin and Xiangshi Ren. 2007. Investigation to Line-Based Techniques for Multi-target Selection. In Human-Computer Interaction – INTERACT 2007, Cécilia Baranauskas, Philippe Palanque, Julio Abascal, and Simone Diniz Junqueira Barbosa (Eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 507–510.
 
-\[66\] Boyuan Zheng, Boyu Gou, Jihyung Kil, Huan Sun, and Yu Su. 2024. Gpt-4v (ision) is a generalist web agent, if grounded. arXiv preprint arXiv:2401.01614 (2024).
+- \[66\] Boyuan Zheng, Boyu Gou, Jihyung Kil, Huan Sun, and Yu Su. 2024. Gpt-4v (ision) is a generalist web agent, if grounded. arXiv preprint arXiv:2401.01614 (2024).
